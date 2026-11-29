@@ -1,5 +1,15 @@
 [
   {
+    "title": "Critical NoSQL Injection in Password Reset endpoint leading to Full ATO",
+    "url": "https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5",
+    "summary": "Hi guys,Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 29 Nov 2026 09:47:53",
+    "score": 19,
+    "uid": "3cd6a6601f1ff8a9"
+  },
+  {
     "title": "GhostTiles: How a Stale Frame ID Turned FreeRDP’s Progressive Codec into a Resource Amplifier",
     "url": "https://medium.com/@ts247091/ghosttiles-how-a-stale-frame-id-turned-freerdps-progressive-codec-into-a-resource-amplifier-427e8091f9f3?source=rss------bug_bounty-5",
     "summary": "A coordinated-disclosure write-up of GHSA-v7hr-xh82&#x2013;79p7, a High-severity flaw in FreeRDP&#x2019;s RDP Graphics pipeline.Continue reading on Medium »",
@@ -128,6 +138,16 @@
     "published": "Sat, 28 Nov 2026 08:10:42",
     "score": 11,
     "uid": "25bc3df501dd84ac"
+  },
+  {
+    "title": "A Valid Signature on the Wrong Person: The $100,000 “Sign in with Apple” Bug",
+    "url": "https://medium.com/@t4nv1/a-valid-signature-on-the-wrong-person-the-100-000-sign-in-with-apple-bug-6f67b803da7a?source=rss------bug_bounty-5",
+    "summary": "Why a cryptographically perfect token can still log an attacker into someone else&#x2019;s account, and what every OAuth/OIDC integrator should&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 29 Nov 2026 11:56:01",
+    "score": 11,
+    "uid": "077882a8e9856d76"
   },
   {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
@@ -778,6 +798,26 @@
     "published": "Sat, 28 Nov 2026 19:40:22",
     "score": 9,
     "uid": "41510bfab8a27369"
+  },
+  {
+    "title": "The Invite Nobody Approved: Turning a Low-Severity Bug into Account Takeover",
+    "url": "https://medium.com/@arshiashokoufezamir/the-invite-nobody-approved-turning-a-low-severity-bug-into-account-takeover-b8365d6b0fc8?source=rss------bug_bounty-5",
+    "summary": "How an instant, unverified team invite combined with an unvalidated OAuth redirect URL to produce full account takeover.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 29 Nov 2026 13:32:47",
+    "score": 9,
+    "uid": "57deef7bbf5fdebe"
+  },
+  {
+    "title": "The $100 IDOR: One Missing Authorization Check in a Multi-Tenant App",
+    "url": "https://medium.com/@yaliyanto97/the-100-idor-one-missing-authorization-check-in-a-multi-tenant-app-90eaa827ea9b?source=rss------bug_bounty-5",
+    "summary": "Continue the journey of bug bounty, I wanna share about my experience to get the bounties.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 29 Nov 2026 10:32:56",
+    "score": 9,
+    "uid": "d8c8630e6ac5187a"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1958,45 +1998,5 @@
     "published": "Sun, 25 Oct 2026 13:43:36",
     "score": 5,
     "uid": "37d28586f1671beb"
-  },
-  {
-    "title": "Chained Information Disclosure and Broken Object-Level Authorization Leading to Cross-Account Data…",
-    "url": "https://medium.com/@akashmotkar001/chained-information-disclosure-and-broken-object-level-authorization-leading-to-cross-account-data-4fceb2b92c16?source=rss------bug_bounty_writeup-5",
-    "summary": "Severity: High &#x2014; P2 Status: Confirmed CWE: CWE-200 &#x2014; Exposure of Sensitive Information to an Unauthorized Actor Related CWE: CWE-862 &#x2014;&#x2026;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Tue, 27 Oct 2026 06:56:54",
-    "score": 5,
-    "uid": "b689ed9b284ebac0"
-  },
-  {
-    "title": "Chained Information Disclosure and Broken Object-Level Authorization Leading to Cross-Account Data…",
-    "url": "https://medium.com/@akashmotkar001/chained-information-disclosure-and-broken-object-level-authorization-leading-to-cross-account-data-4fceb2b92c16?source=rss------bug_bounty-5",
-    "summary": "Severity: High &#x2014; P2 Status: Confirmed CWE: CWE-200 &#x2014; Exposure of Sensitive Information to an Unauthorized Actor Related CWE: CWE-862 &#x2014;&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 27 Oct 2026 06:56:54",
-    "score": 5,
-    "uid": "0ff0973cb609078f"
-  },
-  {
-    "title": "Understanding and Mitigating Log4Shell CVE-2021–44228",
-    "url": "https://masimshahzad.medium.com/understanding-and-mitigating-log4shell-cve-2021-44228-13bf7fec8057?source=rss------bug_bounty_writeup-5",
-    "summary": "A logging library trusted a lookup hidden inside user input, and defenders had to find every copy of that library. Here is the concept&#x2026;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Tue, 27 Oct 2026 12:56:25",
-    "score": 5,
-    "uid": "8cc11d8075f8857a"
-  },
-  {
-    "title": "How a Shopping Filter Led to a $4,000 Bug Bounty",
-    "url": "https://medium.com/@salahezzat120/how-a-shopping-filter-led-to-a-4-000-bug-bounty-9b29a2a3c7e0?source=rss------bug_bounty-5",
-    "summary": "I followed a version match from a public advisory to a live application, then came back to verify the patch.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 28 Nov 2026 18:33:46",
-    "score": 4,
-    "uid": "4bb1c80c2de83a00"
   }
 ]
