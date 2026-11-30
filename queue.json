@@ -20,6 +20,16 @@
     "uid": "ed1065c1438504ac"
   },
   {
+    "title": "7 Open-Source Tools I Use to Find Hidden API Endpoints on Bug Bounty Targets",
+    "url": "https://infosecwriteups.com/7-open-source-tools-i-use-to-find-hidden-api-endpoints-on-bug-bounty-targets-d2e74388a1c5?source=rss------bug_bounty-5",
+    "summary": "Most organisations are running about a third more API endpoints than they think they are. On a bug bounty target, those forgotten routes&#x2026;Continue reading on InfoSec Write-ups »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 30 Nov 2026 09:48:31",
+    "score": 13,
+    "uid": "4720d2bd04fd7296"
+  },
+  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -28,6 +38,26 @@
     "published": "Sat, 28 Nov 2026 22:05:16",
     "score": 12,
     "uid": "edcc4f195c9d2589"
+  },
+  {
+    "title": "OAuth Authorization Code Interception via Custom URL Scheme Bypass in Android App",
+    "url": "https://medium.com/@mr.abdulbasithk.p/oauth-authorization-code-interception-via-custom-url-scheme-bypass-in-android-app-b3d1ad77f418?source=rss------bug_bounty-5",
+    "summary": "Hello hackers,Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 30 Nov 2026 10:25:16",
+    "score": 12,
+    "uid": "7ed911e07f309192"
+  },
+  {
+    "title": "I Automated My Entire Bug Bounty Recon Workflow Into One Open-Source CLI -Here’s How It Works",
+    "url": "https://medium.com/@n.saivishwaa/i-automated-my-entire-bug-bounty-recon-workflow-into-one-open-source-cli-heres-how-it-works-f858779be3bb?source=rss------bug_bounty-5",
+    "summary": "I Automated My Entire Bug Bounty Recon Workflow Into One Open-Source CLI &#x2014; Here&#x2019;s How It WorksContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 30 Nov 2026 06:54:00",
+    "score": 12,
+    "uid": "381c15a338d13bcf"
   },
   {
     "title": "How an Unhandled Unicode Normalization Mismatch Led to a $5,000 Account Takeover",
@@ -248,6 +278,16 @@
     "published": "Sat, 28 Nov 2026 08:10:42",
     "score": 10,
     "uid": "f330387fccfa5e75"
+  },
+  {
+    "title": "I Built a 23-Module Automated Recon Framework for Bug Bounty Hunting (Open Source)",
+    "url": "https://dev.to/sai_vishwaa/i-built-a-23-module-automated-recon-framework-for-bug-bounty-hunting-open-source-3kc8",
+    "summary": "SaiRecon: I Built a 23-Module Automated Recon Framework for Bug Bounty Hunting (Open Source) If you do bug bounty hunting or penetration testing, you know the pain. Before you even touch a vulnerability, you spend hours — sometimes days — running the same tools in the same order. Subfinder for subdomains. httpx to find what's alive. naabu for ports. Katana for URLs. WhatWeb for tech stack. Then you stitch all the outputs together manually in a text file, hoping you didn't miss anything. I got tired of it. So I built SaiRecon. What is SaiRecon? SaiRecon is an open-source, Python-based automated",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Mon, 30 Nov 2026 06:50:36",
+    "score": 10,
+    "uid": "fc888e4fdebb5138"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1958,45 +1998,5 @@
     "published": "Thu, 22 Oct 2026 14:10:19",
     "score": 5,
     "uid": "47fd7231b090be35"
-  },
-  {
-    "title": "Breaking BigBlueButton’s API With One Query Parameter — Inside CVE-2026–46353",
-    "url": "https://medium.com/@0xTa7on/breaking-bigbluebuttons-api-with-one-query-parameter-inside-cve-2026-46353-2a166bde13e6?source=rss------bug_bounty-5",
-    "summary": "A single undocumented parameter turned every call to a video-conferencing platform&#x2019;s API into an unauthenticated one.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 23 Oct 2026 23:30:11",
-    "score": 5,
-    "uid": "bbdee50b6b975aaa"
-  },
-  {
-    "title": "How Find IDOR & Broken Access Control Bugs: Using Endpoints Found From JS Files",
-    "url": "https://osintteam.blog/how-find-idor-broken-access-control-bugs-using-endpoints-found-from-js-files-6ab11af7562a?source=rss------bug_bounty-5",
-    "summary": "A practical, step-by-step guide to turning &#x201C;boring&#x201D; endpoints into real valid bugsContinue reading on OSINT Team »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 24 Oct 2026 01:01:53",
-    "score": 5,
-    "uid": "e65e05f3ad15e86f"
-  },
-  {
-    "title": "P2 Vulnerability : IDOR Exposes Other Users’ Personal Data",
-    "url": "https://medium.com/@akashmotkar001/p2-vulnerability-idor-exposes-other-users-personal-data-69eaeeeb6b97?source=rss------bug_bounty-5",
-    "summary": "TitleContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 25 Oct 2026 06:45:40",
-    "score": 5,
-    "uid": "67da2503f80609c6"
-  },
-  {
-    "title": "Open Redirect in Employer OAuth Flow via Backslash Validation Bypass",
-    "url": "https://medium.com/@apop69166/open-redirect-in-employer-oauth-flow-via-backslash-validation-bypass-0fe571e0d9cf?source=rss------bug_bounty-5",
-    "summary": "A client-side URL validation weakness that allows navigation away from a trusted Employer origin.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 25 Oct 2026 14:02:28",
-    "score": 5,
-    "uid": "0f3a63b539921305"
   }
 ]
