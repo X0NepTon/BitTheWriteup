@@ -1,15 +1,5 @@
 [
   {
-    "title": "Critical NoSQL Injection in Password Reset endpoint leading to Full ATO",
-    "url": "https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5",
-    "summary": "Hi guys,Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 29 Nov 2026 09:47:53",
-    "score": 19,
-    "uid": "3cd6a6601f1ff8a9"
-  },
-  {
     "title": "GhostTiles: How a Stale Frame ID Turned FreeRDP’s Progressive Codec into a Resource Amplifier",
     "url": "https://medium.com/@ts247091/ghosttiles-how-a-stale-frame-id-turned-freerdps-progressive-codec-into-a-resource-amplifier-427e8091f9f3?source=rss------bug_bounty-5",
     "summary": "A coordinated-disclosure write-up of GHSA-v7hr-xh82&#x2013;79p7, a High-severity flaw in FreeRDP&#x2019;s RDP Graphics pipeline.Continue reading on Medium »",
@@ -1030,6 +1020,26 @@
     "uid": "37c506492fd8639f"
   },
   {
+    "title": "How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…",
+    "url": "https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty_writeup-5",
+    "summary": "By w0lf3ense &#x2014; November 2026Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 30 Nov 2026 00:29:40",
+    "score": 8,
+    "uid": "e84befa49f373b3f"
+  },
+  {
+    "title": "How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…",
+    "url": "https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty-5",
+    "summary": "By w0lf3ense &#x2014; November 2026Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 30 Nov 2026 00:29:40",
+    "score": 8,
+    "uid": "6750316043ac297b"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Sun, 25 Oct 2026 14:02:28",
     "score": 5,
     "uid": "0f3a63b539921305"
-  },
-  {
-    "title": "How I Use AI to Find Potential IDOR Vulnerabilities: A Practical 6-Step Guide | by Samadhan Shimple",
-    "url": "https://samadhanshimple.medium.com/how-i-use-ai-to-find-potential-idor-vulnerabilities-a-practical-6-step-guide-by-samadhan-shimple-54b873c7d560?source=rss------bug_bounty-5",
-    "summary": "Finding an IDOR vulnerability is not always as simple as changing a number in a URL.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 25 Oct 2026 13:43:36",
-    "score": 5,
-    "uid": "37d28586f1671beb"
   }
 ]
