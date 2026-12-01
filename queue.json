@@ -1,15 +1,5 @@
 [
   {
-    "title": "GhostTiles: How a Stale Frame ID Turned FreeRDP’s Progressive Codec into a Resource Amplifier",
-    "url": "https://medium.com/@ts247091/ghosttiles-how-a-stale-frame-id-turned-freerdps-progressive-codec-into-a-resource-amplifier-427e8091f9f3?source=rss------bug_bounty-5",
-    "summary": "A coordinated-disclosure write-up of GHSA-v7hr-xh82&#x2013;79p7, a High-severity flaw in FreeRDP&#x2019;s RDP Graphics pipeline.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 23 Nov 2026 06:47:00",
-    "score": 13,
-    "uid": "9370aa1af2496fcf"
-  },
-  {
     "title": "How a PostMessage Origin Bypass Led to a $5,500 Cross-Origin Account Takeover",
     "url": "https://medium.com/@t4nv1/how-a-postmessage-origin-bypass-led-to-a-5-500-cross-origin-account-takeover-b23125b2fe6e?source=rss------bug_bounty-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -58,6 +48,16 @@
     "published": "Mon, 30 Nov 2026 06:54:00",
     "score": 12,
     "uid": "381c15a338d13bcf"
+  },
+  {
+    "title": "Google Phone Number Leak: A $5,000 Brute-Force Bug",
+    "url": "https://masimshahzad.medium.com/google-phone-number-leak-a-5-000-brute-force-bug-e11e860e7ce6?source=rss------bug_bounty-5",
+    "summary": "A forgotten no-JavaScript recovery form let one researcher confirm any Google user&#x2019;s phone number in minutes, using a name and two digitsContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 04:39:58",
+    "score": 12,
+    "uid": "70e6ac680c089218"
   },
   {
     "title": "How an Unhandled Unicode Normalization Mismatch Led to a $5,000 Account Takeover",
@@ -168,6 +168,16 @@
     "published": "Sun, 29 Nov 2026 11:56:01",
     "score": 11,
     "uid": "077882a8e9856d76"
+  },
+  {
+    "title": "ChatGPT Account Takeover: The Cache Rule That Kept Tokens",
+    "url": "https://masimshahzad.medium.com/chatgpt-account-takeover-the-cache-rule-that-kept-tokens-1940de55a5cc?source=rss------bug_bounty-5",
+    "summary": "OpenAI fixed one web cache deception bug in 2023. A year later, an encoded path made its CDN cache session tokens again, for a $6,500&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 04:47:03",
+    "score": 11,
+    "uid": "e8c5cfd92d1b37b4"
   },
   {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
@@ -1080,6 +1090,16 @@
     "uid": "6750316043ac297b"
   },
   {
+    "title": "My First $$ Bounty: An OAuth CSRF Vulnerability",
+    "url": "https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty_writeup-5",
+    "summary": "How I discovered and reproduced a Discord account-linking vulnerability in Instant Gaming and earned my first $50 reward.Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 30 Nov 2026 15:04:39",
+    "score": 8,
+    "uid": "26e56fc0703ea559"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1328,6 +1348,26 @@
     "published": "Sat, 21 Nov 2026 02:13:41",
     "score": 7,
     "uid": "16e6bd3e9ee6c509"
+  },
+  {
+    "title": "How a Dotted Key Led to Privilege Escalation",
+    "url": "https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5",
+    "summary": "&#x628;&#x650;&#x633;&#x652;&#x645;&#x650; &#x627;&#x644;&#x644;&#x651;&#x64E;&#x640;&#x647;&#x650; &#x627;&#x644;&#x631;&#x651;&#x64E;&#x62D;&#x652;&#x645;&#x64E;&#x640;&#x670;&#x646;&#x650; &#x627;&#x644;&#x631;&#x651;&#x64E;&#x62D;&#x650;&#x64A;&#x645;&#x650;Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 30 Nov 2026 15:59:31",
+    "score": 7,
+    "uid": "836e92f12837d20f"
+  },
+  {
+    "title": "Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp",
+    "url": "https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty_writeup-5",
+    "summary": "Doing bug bounty can sometimes be a roller coaster. The first vulnerability i got payed for, was 4 weeks after of my starting with bug&#x2026;Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 30 Nov 2026 15:50:04",
+    "score": 7,
+    "uid": "3cec512ee1f35043"
   },
   {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
@@ -1958,45 +1998,5 @@
     "published": "Wed, 21 Oct 2026 06:40:54",
     "score": 5,
     "uid": "244ca98e0511241c"
-  },
-  {
-    "title": "🔓 IDOR / BOLA: How to Find the #1 API Vulnerability — and Actually Prove It",
-    "url": "https://dev.to/krishna_kumar_75bdf350b26/idor-bola-how-to-find-the-1-api-vulnerability-and-actually-prove-it-56dn",
-    "summary": "Broken Object Level Authorization — IDOR, to most of us — is the single most common serious bug in modern APIs. It sits at #1 on the OWASP API Security Top 10 (2023), and it's the one I watch sail past a scanner, past a code review, and straight into production, where it lives for years. Not because it's clever. Because it's boring: the application carefully checks who you are, and then forgets to check whether the thing you just asked for is actually yours. This guide walks the whole path — what IDOR/BOLA is, how it works, how to find it, and the part most write-ups skip entirely: how to prov",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Wed, 21 Oct 2026 04:08:22",
-    "score": 5,
-    "uid": "f5a62f1d7f6cca16"
-  },
-  {
-    "title": "🔓 IDOR / BOLA: How to Find the #1 API Vulnerability — and Actually Prove It",
-    "url": "https://dev.to/krishna_kumar_75bdf350b26/idor-bola-how-to-find-the-1-api-vulnerability-and-actually-prove-it-29e",
-    "summary": "Broken Object Level Authorization — IDOR, to most of us — is the single most common serious bug in modern APIs. It sits at #1 on the OWASP API Security Top 10 (2023), and it's the one I watch sail past a scanner, past a code review, and straight into production, where it lives for years. Not because it's clever. Because it's boring: the application carefully checks who you are, and then forgets to check whether the thing you just asked for is actually yours. This guide walks the whole path — what IDOR/BOLA is, how it works, how to find it, and the part most write-ups skip entirely: how to prov",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Wed, 21 Oct 2026 03:57:40",
-    "score": 5,
-    "uid": "805122d051399b53"
-  },
-  {
-    "title": "$19,500 for a Package Name That Didn’t Exist Yet: A Dependency Confusion Supply Chain Takeover",
-    "url": "https://medium.com/@t4nv1/19-500-for-a-package-name-that-didnt-exist-yet-a-dependency-confusion-supply-chain-takeover-b6c0be37ea78?source=rss------bug_bounty-5",
-    "summary": "This bug never touched Hartwell&#x2019;s actual application code, their servers, or anything resembling a traditional request-response exploit&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 22 Oct 2026 06:41:01",
-    "score": 5,
-    "uid": "bc3c704c2409a923"
-  },
-  {
-    "title": "When a “Secret” S3 Link Isn’t So Secret: IDOR in a Whistleblowing System",
-    "url": "https://medium.com/@prabaswaradaffa2/when-a-secret-s3-link-isnt-so-secret-idor-in-a-whistleblowing-system-4e6b47471435?source=rss------bug_bounty_writeup-5",
-    "summary": "A whistleblowing channel exists for exactly one reason: so a reporter can say what happened without fear of being identified. So what&#x2026;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Thu, 22 Oct 2026 14:10:19",
-    "score": 5,
-    "uid": "47fd7231b090be35"
   }
 ]
