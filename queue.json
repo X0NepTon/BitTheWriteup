@@ -20,6 +20,16 @@
     "uid": "4720d2bd04fd7296"
   },
   {
+    "title": "Bug Bounty Series Part 3: Burp Suite Study Notes — Proxy, Repeater & Intruder",
+    "url": "https://dev.to/hrlpavan/bug-bounty-series-part-3-burp-suite-study-notes-proxy-repeater-intruder-1ofi",
+    "summary": "In Part 1 and Part 2, we picked Adobe Public on Intigriti and set up our rate-limited Kali toolchain. Before touching live targets, here are structured study notes from Foothold's beginner walkthrough: Burp Suite for Beginners — Proxy, Repeater & Intruder (9 min, with a free hands-on lab at footholdinit.com). Video Overview Title: Burp Suite for Beginners — Proxy, Repeater & Intruder Channel: Foothold Watch: https://youtu.be/7hc2DKjMjsU Practice Lab: https://footholdinit.com (fictional \"FieldKit\" lab) 1. Burp Proxy — Intercept & Tamper What it does: Sits as a man-in-the-middle proxy (127.0.0.1",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 18:39:47",
+    "score": 13,
+    "uid": "4aa0e17270c56b90"
+  },
+  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -860,6 +870,16 @@
     "uid": "d8c8630e6ac5187a"
   },
   {
+    "title": "$500 Bounty: A LinkedIn IDOR That Exposed Advertising Account Balances and Transaction History",
+    "url": "https://meetcyber.net/500-bounty-a-linkedin-idor-that-exposed-advertising-account-balances-and-transaction-history-ccb3829b5771?source=rss------bug_bounty-5",
+    "summary": "One missing authorization check was enough to expose private campaign wallet details. A real-world bug bounty report explained.Continue reading on MeetCyber »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 17:03:35",
+    "score": 9,
+    "uid": "c17ba3ed18fc55fd"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1098,6 +1118,16 @@
     "published": "Mon, 30 Nov 2026 15:04:39",
     "score": 8,
     "uid": "26e56fc0703ea559"
+  },
+  {
+    "title": "The “Preview” Button That Let Me Walk Into a Private Network",
+    "url": "https://medium.com/@SilentN0va/the-preview-button-that-let-me-walk-into-a-private-network-df7877a22244?source=rss------bug_bounty-5",
+    "summary": "How an unauthenticated SSRF in a single JSON-preview endpoint quietly defeated an internal access-control wall &#x2014; no login, no leaked&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 16:11:14",
+    "score": 8,
+    "uid": "fcdf333fad034da0"
   },
   {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
@@ -1478,6 +1508,16 @@
     "published": "Thu, 26 Nov 2026 15:11:37",
     "score": 6,
     "uid": "e95d70f08577d3ad"
+  },
+  {
+    "title": "Microsoft offers up to $100.000 for identifying critical security issues",
+    "url": "https://dev.to/hacksgr/microsoft-offers-up-to-100000-for-identifying-critical-security-issues-294j",
+    "summary": "Microsoft restructured its Azure and Identity bug bounty programs, integrating Entra ID into Identity and offering up to $100,000 for critical findings. The updated guidelines organize award tables by root cause, including code injection and auth issues. According to a company announcement on November 30, the program for identification systems now includes the Entra ID service. The maximum amount of $100.000 applies to selected, critical findings in this category. How the method of calculating fees is changing The most significant change is that the amount of the reward is now determined prima",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 09:14:19",
+    "score": 6,
+    "uid": "c5ab8be133dc064d"
   },
   {
     "title": "HTTP Request Smuggling: The Silent Killer Hiding in Your Proxy Chain",
@@ -1958,45 +1998,5 @@
     "published": "Fri, 16 Oct 2026 16:24:54",
     "score": 5,
     "uid": "72df7553830e05c8"
-  },
-  {
-    "title": "The User Changed One ID. I Tested What the Server Actually Trusted.",
-    "url": "https://medium.com/@clipp3r/the-user-changed-one-id-i-tested-what-the-server-actually-trusted-6bbf3c5e821f?source=rss------bug_bounty-5",
-    "summary": "An IDOR investigation that started with one HTTP request and ended with a much better question.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 19 Oct 2026 11:48:42",
-    "score": 5,
-    "uid": "f7cb06da22f9b530"
-  },
-  {
-    "title": "WorldWAP — TryHackMe Writeup",
-    "url": "https://shahadatfahim.medium.com/worldwap-tryhackme-writeup-f2fccab78cd3?source=rss------bug_bounty-5",
-    "summary": "Category: Client-Side Exploitation (Stored XSS &#xB7; Cookie Theft &#xB7; CORS/CSRF &#xB7; Same-Origin Exfiltration)Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 20 Oct 2026 09:05:37",
-    "score": 5,
-    "uid": "830eccad53934a2f"
-  },
-  {
-    "title": "IDOR / BOLA: How to Find the #1 API Vulnerability — and Actually Prove It",
-    "url": "https://xalgord.medium.com/idor-bola-how-to-find-the-1-api-vulnerability-and-actually-prove-it-cfb5cff0ba80?source=rss------bug_bounty-5",
-    "summary": "Broken Object Level Authorization &#x2014; IDOR, to most of us &#x2014; is the single most common serious bug in modern APIs. It sits at #1 on the OWASP&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 21 Oct 2026 04:09:01",
-    "score": 5,
-    "uid": "f112a5d653f26ec0"
-  },
-  {
-    "title": "🔓 IDOR / BOLA: How to Find the #1 API Vulnerability — and Actually Prove It",
-    "url": "https://dev.to/krishna_kumar_75bdf350b26/idor-bola-how-to-find-the-1-api-vulnerability-and-actually-prove-it-41h4",
-    "summary": "Broken Object Level Authorization — IDOR, to most of us — is the single most common serious bug in modern APIs. It sits at #1 on the OWASP API Security Top 10 (2023), and it's the one I watch sail past a scanner, past a code review, and straight into production, where it lives for years. Not because it's clever. Because it's boring: the application carefully checks who you are, and then forgets to check whether the thing you just asked for is actually yours. This guide walks the whole path — what IDOR/BOLA is, how it works, how to find it, and the part most write-ups skip entirely: how to prov",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Wed, 21 Oct 2026 06:40:54",
-    "score": 5,
-    "uid": "244ca98e0511241c"
   }
 ]
