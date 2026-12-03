@@ -190,6 +190,16 @@
     "uid": "e8c5cfd92d1b37b4"
   },
   {
+    "title": "P3 Missing Rate Limiting on Authentication-Related API Endpoints",
+    "url": "https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5",
+    "summary": "Vulnerability Type: Insufficient Rate Limiting / Unrestricted Resource ConsumptionContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Wed, 02 Dec 2026 07:30:13",
+    "score": 11,
+    "uid": "0430630e49ce16b3"
+  },
+  {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
     "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
     "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
@@ -878,6 +888,16 @@
     "published": "Tue, 01 Dec 2026 17:03:35",
     "score": 9,
     "uid": "c17ba3ed18fc55fd"
+  },
+  {
+    "title": "How I Hacked Into a Snack App With One \\",
+    "url": "https://medium.com/@indudharindu7/how-i-hacked-into-a-snack-app-with-one-961262b18c3c?source=rss------bug_bounty-5",
+    "summary": "One lonely backslash turned a &#x201C;working as intended&#x201D; OAuth login into a full account takeover on a big snack-delivery platform. A story&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 02 Dec 2026 17:40:17",
+    "score": 9,
+    "uid": "0ee72ac1ead4d10a"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1978,25 +1998,5 @@
     "published": "Wed, 14 Oct 2026 21:11:55",
     "score": 5,
     "uid": "160233403237a331"
-  },
-  {
-    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
-    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
-    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. What has changed Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the poi…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 15 Oct 2026 00:00:00",
-    "score": 5,
-    "uid": "1ddf1fafa8c86db5"
-  },
-  {
-    "title": "How a 56KB PNG Brought Down a Library with Millions of Downloads (CVE-2026–109398)",
-    "url": "https://medium.com/@shaikikram2005/how-a-56kb-png-brought-down-a-library-with-millions-of-downloads-cve-2026-109398-b7826d4f38a0?source=rss------bug_bounty-5",
-    "summary": "By Ikram (@Ikram-4)Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 16 Oct 2026 16:24:54",
-    "score": 5,
-    "uid": "72df7553830e05c8"
   }
 ]
