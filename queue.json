@@ -20,16 +20,6 @@
     "uid": "4720d2bd04fd7296"
   },
   {
-    "title": "Bug Bounty Series Part 3: Burp Suite Study Notes — Proxy, Repeater & Intruder",
-    "url": "https://dev.to/hrlpavan/bug-bounty-series-part-3-burp-suite-study-notes-proxy-repeater-intruder-1ofi",
-    "summary": "In Part 1 and Part 2, we picked Adobe Public on Intigriti and set up our rate-limited Kali toolchain. Before touching live targets, here are structured study notes from Foothold's beginner walkthrough: Burp Suite for Beginners — Proxy, Repeater & Intruder (9 min, with a free hands-on lab at footholdinit.com). Video Overview Title: Burp Suite for Beginners — Proxy, Repeater & Intruder Channel: Foothold Watch: https://youtu.be/7hc2DKjMjsU Practice Lab: https://footholdinit.com (fictional \"FieldKit\" lab) 1. Burp Proxy — Intercept & Tamper What it does: Sits as a man-in-the-middle proxy (127.0.0.1",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Tue, 01 Dec 2026 18:39:47",
-    "score": 13,
-    "uid": "4aa0e17270c56b90"
-  },
-  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Sun, 11 Oct 2026 13:12:29",
     "score": 5,
     "uid": "e33bf658154eb7be"
+  },
+  {
+    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
+    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
+    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 15 Oct 2026 00:00:00",
+    "score": 5,
+    "uid": "1ddf1fafa8c86db5"
   }
 ]
