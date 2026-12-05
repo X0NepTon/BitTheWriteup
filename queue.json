@@ -1,15 +1,5 @@
 [
   {
-    "title": "How a PostMessage Origin Bypass Led to a $5,500 Cross-Origin Account Takeover",
-    "url": "https://medium.com/@t4nv1/how-a-postmessage-origin-bypass-led-to-a-5-500-cross-origin-account-takeover-b23125b2fe6e?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 26 Nov 2026 11:46:01",
-    "score": 13,
-    "uid": "ed1065c1438504ac"
-  },
-  {
     "title": "7 Open-Source Tools I Use to Find Hidden API Endpoints on Bug Bounty Targets",
     "url": "https://infosecwriteups.com/7-open-source-tools-i-use-to-find-hidden-api-endpoints-on-bug-bounty-targets-d2e74388a1c5?source=rss------bug_bounty-5",
     "summary": "Most organisations are running about a third more API endpoints than they think they are. On a bug bounty target, those forgotten routes&#x2026;Continue reading on InfoSec Write-ups »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 15 Oct 2026 00:00:00",
     "score": 5,
     "uid": "1ddf1fafa8c86db5"
+  },
+  {
+    "title": "Bug Bounty Series Part 2: Targeting Adobe Public ($15k Max) — Scope, Tools & YouTube Tutorials",
+    "url": "https://dev.to/hrlpavan/bug-bounty-series-part-2-targeting-adobe-public-15k-max-scope-tools-youtube-tutorials-31hf",
+    "summary": "In Part 1, we mapped out our Kali Linux + Antigravity workflow. Before firing a single packet, we checked live program statuses on Intigriti—and caught an important lesson: always verify that a program is Open before investing recon time. Both Grafana Labs BBP and Yahoo Bug Bounty are currently Suspended, so we pivoted to one of the highest-paying Open programs on the platform: Adobe Public. 1. Why Adobe Public? Status: Public & Open on Intigriti Bounty Range: Up to $15,000 (Tier 1) | $2,264 average payout | 226+ accepted reports High-Value Targets in Scope: Tier 1 (up to $15,000): Adobe AI fe",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Tue, 01 Dec 2026 18:15:01",
+    "score": 5,
+    "uid": "f2caeb1f2b18c630"
   }
 ]
