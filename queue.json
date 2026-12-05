@@ -1,5 +1,15 @@
 [
   {
+    "title": "Range-Header TOCTOU: How One HTTP Header Difference Bypassed a Cloud SSRF Validator",
+    "url": "https://medium.com/@gemsabdul/range-header-toctou-how-one-http-header-difference-bypassed-a-cloud-ssrf-validator-79b135e61b93?source=rss------bug_bounty-5",
+    "summary": "When a URL validator probes with Range: bytes=0-0 and the background worker fetches with a plain GET, attackers can serve a clean file to&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 11:29:18",
+    "score": 19,
+    "uid": "21cca761944138cb"
+  },
+  {
     "title": "7 Open-Source Tools I Use to Find Hidden API Endpoints on Bug Bounty Targets",
     "url": "https://infosecwriteups.com/7-open-source-tools-i-use-to-find-hidden-api-endpoints-on-bug-bounty-targets-d2e74388a1c5?source=rss------bug_bounty-5",
     "summary": "Most organisations are running about a third more API endpoints than they think they are. On a bug bounty target, those forgotten routes&#x2026;Continue reading on InfoSec Write-ups »",
@@ -910,6 +920,26 @@
     "uid": "f3e889d3ac0e9256"
   },
   {
+    "title": "Beyond the Alert Box: From Stored XSS to Account Takeover Through Session Fixation",
+    "url": "https://medium.com/@hikmatnoun14/beyond-the-alert-box-from-stored-xss-to-account-takeover-through-session-fixation-2d86cde94a54?source=rss------bug_bounty-5",
+    "summary": "What if an XSS vulnerability could lead to Account Takeover without stealing the victim&#x2019;s password or even their existing authenticated&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 09:14:45",
+    "score": 9,
+    "uid": "b62ed7055d6a0301"
+  },
+  {
+    "title": "A Story of Zero-click Complete Account Takeover Via Response Manipulation",
+    "url": "https://medium.com/@kaivalyagurav8291/a-story-of-zero-click-complete-account-takeover-via-response-manipulation-7781da0fd041?source=rss------bug_bounty-5",
+    "summary": "And how about you start working on your own dreams instead of others?Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 08:07:13",
+    "score": 9,
+    "uid": "9fadc1090cd14b64"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1168,6 +1198,16 @@
     "published": "Fri, 04 Dec 2026 13:15:36",
     "score": 8,
     "uid": "2170fa62ae835455"
+  },
+  {
+    "title": "The Redirect Loop That Makes Blind SSRF Talk",
+    "url": "https://kd-200.medium.com/the-redirect-loop-that-makes-blind-ssrf-talk-6f4ad777aaed?source=rss------bug_bounty-5",
+    "summary": "A three-piece lab for the redirect-loop SSRF technique, a harness you can reuse from your VPS, and how to prove impact without touching&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 11:31:01",
+    "score": 8,
+    "uid": "60e95801df1f7f90"
   },
   {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
@@ -1448,6 +1488,36 @@
     "published": "Fri, 04 Dec 2026 09:12:58",
     "score": 7,
     "uid": "aaa03ded2721e8cf"
+  },
+  {
+    "title": "How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program",
+    "url": "https://medium.com/@sebasvargas2/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss------bug_bounty_writeup-5",
+    "summary": "UI-Level Privilege Escalation & Internal Information Disclosure via Cookie and response ManipulationContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Sat, 05 Dec 2026 12:31:45",
+    "score": 7,
+    "uid": "ff8cd54b4e53d23c"
+  },
+  {
+    "title": "P2 Broken Access Control Allows Unauthorized Access to Sensitive User Information (IDOR)",
+    "url": "https://medium.com/@akashmotkar001/p2-broken-access-control-allows-unauthorized-access-to-sensitive-user-information-idor-2cd0196cd297?source=rss------bug_bounty_writeup-5",
+    "summary": "Severity: P2 &#x2014; HighContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Sat, 05 Dec 2026 06:45:45",
+    "score": 7,
+    "uid": "ff3f66aee8445298"
+  },
+  {
+    "title": "P2 Broken Access Control Allows Unauthorized Access to Sensitive User Information (IDOR)",
+    "url": "https://medium.com/@akashmotkar001/p2-broken-access-control-allows-unauthorized-access-to-sensitive-user-information-idor-2cd0196cd297?source=rss------bug_bounty-5",
+    "summary": "Severity: P2 &#x2014; HighContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 06:45:45",
+    "score": 7,
+    "uid": "0001ff8b5ddacfaa"
   },
   {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
@@ -1928,75 +1998,5 @@
     "published": "Fri, 09 Oct 2026 13:58:07",
     "score": 5,
     "uid": "a10f956aa9e06e20"
-  },
-  {
-    "title": "PortSwigger Access Control Notes: Mass Assignment and IDOR Variants",
-    "url": "https://medium.com/@furkannyildiizz05/portswigger-access-control-notes-mass-assignment-and-idor-variants-c10b2a70cd50?source=rss------bug_bounty-5",
-    "summary": "&#x1F1F9;&#x1F1F7; T&#xFC;rk&#xE7;e okumak i&#xE7;in t&#x131;klay&#x131;n:Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 09 Oct 2026 17:41:01",
-    "score": 5,
-    "uid": "9478a81aa36613c9"
-  },
-  {
-    "title": "PortSwigger Access Control Masterclass: Mass Assignment ve IDOR Çeşitleri",
-    "url": "https://medium.com/@furkannyildiizz05/portswigger-access-control-masterclass-mass-assignment-ve-idor-%C3%A7e%C5%9Fitleri-440255ab46e4?source=rss------bug_bounty-5",
-    "summary": "&#x1F1EC;&#x1F1E7; Read this article in English:Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 09 Oct 2026 17:36:42",
-    "score": 5,
-    "uid": "88c63ec9a043dc2a"
-  },
-  {
-    "title": "CVE-2026–93485 Explained: How One WordPress Comment Can Hand Over the Server",
-    "url": "https://medium.com/@guidancewhite/cve-2026-93485-explained-how-one-wordpress-comment-can-hand-over-the-server-e3e3725e7d88?source=rss------bug_bounty-5",
-    "summary": "OverviewContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 10 Oct 2026 01:05:13",
-    "score": 5,
-    "uid": "37820f8d9f1b4de8"
-  },
-  {
-    "title": "PortSwigger Access Control Notes: Data Leakage, Password Disclosure, and File-Based IDOR",
-    "url": "https://medium.com/@furkannyildiizz05/portswigger-access-control-notes-data-leakage-password-disclosure-and-file-based-idor-e1728925bba0?source=rss------bug_bounty-5",
-    "summary": "&#x1F1F9;&#x1F1F7; T&#xFC;rk&#xE7;e okumak i&#xE7;in t&#x131;klay&#x131;n:Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 11 Oct 2026 13:20:50",
-    "score": 5,
-    "uid": "28d5e89c430da2c8"
-  },
-  {
-    "title": "PortSwigger Access Control Masterclass: Veri Sızıntıları, Şifre İfşası ve Dosya IDOR Zafiyetleri",
-    "url": "https://medium.com/@furkannyildiizz05/portswigger-access-control-masterclass-veri-s%C4%B1z%C4%B1nt%C4%B1lar%C4%B1-%C5%9Fifre-i%CC%87f%C5%9Fas%C4%B1-ve-dosya-idor-zafiyetleri-cfa51d445481?source=rss------bug_bounty-5",
-    "summary": "&#x1F1EC;&#x1F1E7; Read this article in English:Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 11 Oct 2026 13:12:29",
-    "score": 5,
-    "uid": "e33bf658154eb7be"
-  },
-  {
-    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
-    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
-    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 15 Oct 2026 00:00:00",
-    "score": 5,
-    "uid": "1ddf1fafa8c86db5"
-  },
-  {
-    "title": "Bug Bounty Series Part 2: Targeting Adobe Public ($15k Max) — Scope, Tools & YouTube Tutorials",
-    "url": "https://dev.to/hrlpavan/bug-bounty-series-part-2-targeting-adobe-public-15k-max-scope-tools-youtube-tutorials-31hf",
-    "summary": "In Part 1, we mapped out our Kali Linux + Antigravity workflow. Before firing a single packet, we checked live program statuses on Intigriti—and caught an important lesson: always verify that a program is Open before investing recon time. Both Grafana Labs BBP and Yahoo Bug Bounty are currently Suspended, so we pivoted to one of the highest-paying Open programs on the platform: Adobe Public. 1. Why Adobe Public? Status: Public & Open on Intigriti Bounty Range: Up to $15,000 (Tier 1) | $2,264 average payout | 226+ accepted reports High-Value Targets in Scope: Tier 1 (up to $15,000): Adobe AI fe",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Tue, 01 Dec 2026 18:15:01",
-    "score": 5,
-    "uid": "f2caeb1f2b18c630"
   }
 ]
