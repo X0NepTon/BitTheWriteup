@@ -1,15 +1,5 @@
 [
   {
-    "title": "Range-Header TOCTOU: How One HTTP Header Difference Bypassed a Cloud SSRF Validator",
-    "url": "https://medium.com/@gemsabdul/range-header-toctou-how-one-http-header-difference-bypassed-a-cloud-ssrf-validator-79b135e61b93?source=rss------bug_bounty-5",
-    "summary": "When a URL validator probes with Range: bytes=0-0 and the background worker fetches with a plain GET, attackers can serve a clean file to&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 05 Dec 2026 11:29:18",
-    "score": 19,
-    "uid": "21cca761944138cb"
-  },
-  {
     "title": "7 Open-Source Tools I Use to Find Hidden API Endpoints on Bug Bounty Targets",
     "url": "https://infosecwriteups.com/7-open-source-tools-i-use-to-find-hidden-api-endpoints-on-bug-bounty-targets-d2e74388a1c5?source=rss------bug_bounty-5",
     "summary": "Most organisations are running about a third more API endpoints than they think they are. On a bug bounty target, those forgotten routes&#x2026;Continue reading on InfoSec Write-ups »",
@@ -940,6 +930,26 @@
     "uid": "9fadc1090cd14b64"
   },
   {
+    "title": "Account Takeover: When a Password Reset Trusts the Wrong Field",
+    "url": "https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty_writeup-5",
+    "summary": "Dec 5, 2026 &#xB7; @chandruContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Sat, 05 Dec 2026 17:03:14",
+    "score": 9,
+    "uid": "89a947631ea1e964"
+  },
+  {
+    "title": "Account Takeover: When a Password Reset Trusts the Wrong Field",
+    "url": "https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty-5",
+    "summary": "Dec 5, 2026 &#xB7; @chandruContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 17:03:14",
+    "score": 9,
+    "uid": "b6117e5cb19b5927"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1520,6 +1530,26 @@
     "uid": "0001ff8b5ddacfaa"
   },
   {
+    "title": "Microsoft Azure API Vulnerability (CVE-2026-139934) Explained",
+    "url": "https://rahulbodha.medium.com/microsoft-azure-api-vulnerability-cve-2026-139934-explained-0389043805c1?source=rss------bug_bounty-5",
+    "summary": "Learn how CVE-2026-139934 exposes API security risks and what ethical hackers and bug bounty hunters can learn from it.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 15:32:41",
+    "score": 7,
+    "uid": "d35dfcb8f72f57b5"
+  },
+  {
+    "title": "Lab #6 SQL injection UNION attack, retrieving multiple values in a single column",
+    "url": "https://m-abdullah-lab.medium.com/lab-6-sql-injection-union-attack-retrieving-multiple-values-in-a-single-column-a0547f77c89d?source=rss------bug_bounty-5",
+    "summary": "Post OverviewContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 14:01:41",
+    "score": 7,
+    "uid": "05ae0406bdfc726b"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Tue, 06 Oct 2026 17:36:04",
     "score": 5,
     "uid": "e662ab5ae8134c10"
-  },
-  {
-    "title": "IDOR Trick Leads to Damage Across the Entire Business",
-    "url": "https://medium.com/@mahmoudfarag.rm4/idor-trick-leads-to-damage-across-the-entire-business-3ef86b1507aa?source=rss------bug_bounty-5",
-    "summary": "Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 07 Oct 2026 01:28:46",
-    "score": 5,
-    "uid": "9a9b90c73b110b24"
-  },
-  {
-    "title": "Unauthenticated IDOR in Marketing Consent Management: From Enumerable IDs to Unauthorized…",
-    "url": "https://medium.com/@redhunter01/unauthenticated-idor-in-marketing-consent-management-from-enumerable-ids-to-unauthorized-f1ef66dda8ce?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 07 Oct 2026 06:57:32",
-    "score": 5,
-    "uid": "1d137b2f8678307d"
-  },
-  {
-    "title": "UUIDs vs Sequential IDs: Which One Actually Stops IDOR?",
-    "url": "https://medium.com/@haroon_shahid/uuids-vs-sequential-ids-which-one-actually-stops-idor-7fdba11e722e?source=rss------bug_bounty-5",
-    "summary": "Making an ID harder to guess isn&#x2019;t the same as protecting the data behind it.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 09 Oct 2026 13:58:07",
-    "score": 5,
-    "uid": "a10f956aa9e06e20"
   }
 ]
