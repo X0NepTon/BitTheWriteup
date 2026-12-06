@@ -1,15 +1,5 @@
 [
   {
-    "title": "7 Open-Source Tools I Use to Find Hidden API Endpoints on Bug Bounty Targets",
-    "url": "https://infosecwriteups.com/7-open-source-tools-i-use-to-find-hidden-api-endpoints-on-bug-bounty-targets-d2e74388a1c5?source=rss------bug_bounty-5",
-    "summary": "Most organisations are running about a third more API endpoints than they think they are. On a bug bounty target, those forgotten routes&#x2026;Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 30 Nov 2026 09:48:31",
-    "score": 13,
-    "uid": "4720d2bd04fd7296"
-  },
-  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -1550,6 +1540,36 @@
     "uid": "05ae0406bdfc726b"
   },
   {
+    "title": "IDOR and Broken Access Control: A Complete Guide for Bug Bounty Hunters | By Samadhan Shimple",
+    "url": "https://samadhanshimple.medium.com/idor-and-broken-access-control-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-8e4e7c16cb70?source=rss------bug_bounty-5",
+    "summary": "Learn how IDOR and Broken Access Control vulnerabilities work, how to identify them using Burp Suite, understand their impact, and report&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 06 Dec 2026 02:31:01",
+    "score": 7,
+    "uid": "c7cb4bbefc0d8489"
+  },
+  {
+    "title": "When Notification Preferences Became an Access Control Problem",
+    "url": "https://medium.com/@marwanmedhat0001/when-notification-preferences-became-an-access-control-problem-938f042a7840?source=rss------bug_bounty-5",
+    "summary": "How a seemingly harmless notification feature led to unauthorized access and privilege escalation.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 23:14:25",
+    "score": 7,
+    "uid": "42d3f851464661a3"
+  },
+  {
+    "title": "CSRF is Dead? Only if You Believe the Marketing: Bypassing SameSite in 2026",
+    "url": "https://dev.to/shady_farouk_29a336d2aa9f/csrf-is-dead-only-if-you-believe-the-marketing-bypassing-samesite-in-2026-4g73",
+    "summary": "CSRF is Dead? Only if You Believe the Marketing: Bypassing SameSite in 2026 Published 2026-12-05 | Bug Bounty Series The Quick Takeaway SameSite cookies didn't kill CSRF; they just raised the barrier to entry. If you’re still looking for classic <form> submissions on modern apps, you’re failing—the real money is in finding GET-based state changes, SameSite=None misconfigurations in microservices, and exploiting top-level navigation quirks that \"Lax\" cookies still allow. Why This Still Matters in 2026 I remember back in 2020 when Chrome pushed the \"Lax by default\" update. Half the bug bounty co",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sat, 05 Dec 2026 22:04:59",
+    "score": 7,
+    "uid": "9f70bafe956d685c"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1978,25 +1998,5 @@
     "published": "Mon, 05 Oct 2026 16:29:34",
     "score": 5,
     "uid": "8f50f9b25f0942bd"
-  },
-  {
-    "title": "CVE-2024–48914_Attack",
-    "url": "https://medium.com/@SilentExploit/cve-2024-48914-attack-abad5f01229b?source=rss------bug_bounty-5",
-    "summary": "Box: CVE-2024&#x2013;48914 Difficulty: EasyContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 05 Oct 2026 20:57:36",
-    "score": 5,
-    "uid": "6a64e74ad0b9e80b"
-  },
-  {
-    "title": "Uncovering CVE-2026–105692: Why No Security Flaw Is Too Small to Ignore",
-    "url": "https://medium.com/@jsrini96/uncovering-cve-2026-105692-why-no-security-flaw-is-too-small-to-ignore-c50b9f5b6437?source=rss------bug_bounty-5",
-    "summary": "I wasn&#x2019;t running an intentional penetration test or actively hunting for bugs. I was simply using Penpot for standard work. As security&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 06 Oct 2026 17:36:04",
-    "score": 5,
-    "uid": "e662ab5ae8134c10"
   }
 ]
