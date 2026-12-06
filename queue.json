@@ -1,5 +1,15 @@
 [
   {
+    "title": "Best Burp Suite Alternative Mobile APKs for Android in 2026 (No Root & On-Device Pentesting)",
+    "url": "https://dev.to/rootshell76/best-burp-suite-alternative-mobile-apks-for-android-in-2026-no-root-on-device-pentesting-4ojl",
+    "summary": "Burp Suite is the industry gold standard for web and API penetration testing—but it requires a desktop PC, heavy RAM overhead, and manual Wi-Fi proxy chaining when you want to test on the go. For bug bounty hunters, mobile penetration testers, security researchers, and Android developers, carrying a laptop everywhere is not always practical. Whether you want to intercept live HTTP/HTTPS traffic, tamper with requests inline, replay raw payloads in a mobile Repeater, or inspect API responses directly on your phone without root privileges, choosing the right Burp Suite alternative mobile APK make",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 06 Dec 2026 16:31:38",
+    "score": 13,
+    "uid": "70f8f658919801ea"
+  },
+  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -298,6 +308,16 @@
     "published": "Thu, 03 Dec 2026 19:12:42",
     "score": 10,
     "uid": "a010ce0e60b28461"
+  },
+  {
+    "title": "Beyond the Image Tag: Hunting RCE via File Uploads in 2026",
+    "url": "https://dev.to/shady_farouk_29a336d2aa9f/beyond-the-image-tag-hunting-rce-via-file-uploads-in-2026-2pp1",
+    "summary": "Beyond the Image Tag: Hunting RCE via File Uploads in 2026 Published 2026-12-06 | Bug Bounty Series The Quick Takeaway File upload vulnerabilities aren't just about getting a .php file onto a server anymore. In 2026, it’s about exploiting the friction between modern cloud storage, legacy parsing libraries, and the desperate struggle of WAFs to understand \"polyglot\" files that look like images but act like code. Why This Still Matters in 2026 You’d think we would’ve solved \"uploading a script\" by now, right? It’s 2026. We have AI-driven code reviews and \"secure-by-default\" frameworks. Yet, here",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 06 Dec 2026 18:47:16",
+    "score": 10,
+    "uid": "84c5d79d0b457c30"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1570,6 +1590,26 @@
     "uid": "9f70bafe956d685c"
   },
   {
+    "title": "Lab #7 SQL injection UNION attack, querying the database type and version on Oracle",
+    "url": "https://m-abdullah-lab.medium.com/lab-7-sql-injection-union-attack-querying-the-database-type-and-version-on-oracle-ec9388e84223?source=rss------bug_bounty-5",
+    "summary": "Post OverviewContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 06 Dec 2026 15:01:01",
+    "score": 7,
+    "uid": "c4b1301068a81ca4"
+  },
+  {
+    "title": "SQL Injection di Portal Pajak Nganjuk: Saat Satu Kolom NOP Membuka 55.479 Data Wajib Pajak",
+    "url": "https://medium.com/@galangrevolusi35/sql-injection-di-portal-pajak-nganjuk-saat-satu-kolom-nop-membuka-55-479-data-wajib-pajak-3d63875d4b4f?source=rss------bug_bounty-5",
+    "summary": "Penulis: Wisnandra&#xA0;Galang. Target: ebphtb.nganjukkab.go.id & esppt.nganjukkab.go.id (Badan Pendapatan Daerah Kabupaten Nganjuk). Endpoint&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 06 Dec 2026 13:55:50",
+    "score": 7,
+    "uid": "a76bf170948e4fc1"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1958,45 +1998,5 @@
     "published": "Thu, 01 Oct 2026 14:53:23",
     "score": 5,
     "uid": "94a9b1790b5e29f4"
-  },
-  {
-    "title": "Web3 Smart Contract Bug Bounty Hunting: How to Become an Ethical Hacker in the Blockchain World",
-    "url": "https://osintteam.blog/web3-smart-contract-bug-bounty-hunting-how-to-become-an-ethical-hacker-in-the-blockchain-world-2708a767b39f?source=rss------bug_bounty-5",
-    "summary": "Break No Code, Break No Law &#x2014; How to Get Paid for Finding Crypto BugsContinue reading on OSINT Team »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 02 Oct 2026 01:10:40",
-    "score": 5,
-    "uid": "10e741cd2df34b77"
-  },
-  {
-    "title": "CVE-2026–103648: How a Decoding Bug Breaks image-downloader",
-    "url": "https://eternull.medium.com/cve-2026-103648-how-a-decoding-bug-breaks-image-downloader-77aece722ab0?source=rss------bug_bounty-5",
-    "summary": "TL;DR: A path traversal vulnerability in the npm package image-downloader (< 4.3.1, ~38,000 downloads/month) lets an attacker write files&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 03 Oct 2026 15:07:06",
-    "score": 5,
-    "uid": "0ae96becfcb8d1be"
-  },
-  {
-    "title": "How I Discovered CVE-2026–102628 — From a WHOIS Lookup to a CISA CVE",
-    "url": "https://xhunter101.medium.com/how-i-discovered-cve-2026-102628-from-a-whois-lookup-to-a-cisa-cve-635835fa3971?source=rss------bug_bounty-5",
-    "summary": "By Dibyataru Chakraborty (Xhunter)Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 04 Oct 2026 07:55:32",
-    "score": 5,
-    "uid": "93f2680e9167c1df"
-  },
-  {
-    "title": "Easy to find but hard to exploit IDOR",
-    "url": "https://medium.com/@coder_mohammed/easy-to-find-but-hard-to-exploit-idor-3264519b293d?source=rss------bug_bounty-5",
-    "summary": "Background:Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 05 Oct 2026 16:29:34",
-    "score": 5,
-    "uid": "8f50f9b25f0942bd"
   }
 ]
