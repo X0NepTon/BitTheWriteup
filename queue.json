@@ -1,15 +1,5 @@
 [
   {
-    "title": "Best Burp Suite Alternative Mobile APKs for Android in 2026 (No Root & On-Device Pentesting)",
-    "url": "https://dev.to/rootshell76/best-burp-suite-alternative-mobile-apks-for-android-in-2026-no-root-on-device-pentesting-4ojl",
-    "summary": "Burp Suite is the industry gold standard for web and API penetration testing—but it requires a desktop PC, heavy RAM overhead, and manual Wi-Fi proxy chaining when you want to test on the go. For bug bounty hunters, mobile penetration testers, security researchers, and Android developers, carrying a laptop everywhere is not always practical. Whether you want to intercept live HTTP/HTTPS traffic, tamper with requests inline, replay raw payloads in a mobile Repeater, or inspect API responses directly on your phone without root privileges, choosing the right Burp Suite alternative mobile APK make",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Sun, 06 Dec 2026 16:31:38",
-    "score": 13,
-    "uid": "70f8f658919801ea"
-  },
-  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 01 Oct 2026 14:53:23",
     "score": 5,
     "uid": "94a9b1790b5e29f4"
+  },
+  {
+    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
+    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
+    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 15 Oct 2026 00:00:00",
+    "score": 5,
+    "uid": "1ddf1fafa8c86db5"
   }
 ]
