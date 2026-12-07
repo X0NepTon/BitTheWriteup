@@ -1,5 +1,15 @@
 [
   {
+    "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
+    "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
+    "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that bring together the world’s top ethical hackers to test a single company’s systems. But there’s another way to bring hackers together in person: a lighter-touch option that suits a different set of goals: conference hacking events. This article explores what a conf…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Mon, 07 Dec 2026 00:00:00",
+    "score": 13,
+    "uid": "359f129f35d7191c"
+  },
+  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Thu, 01 Oct 2026 14:53:23",
     "score": 5,
     "uid": "94a9b1790b5e29f4"
-  },
-  {
-    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
-    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
-    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 15 Oct 2026 00:00:00",
-    "score": 5,
-    "uid": "1ddf1fafa8c86db5"
   }
 ]
