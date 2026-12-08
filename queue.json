@@ -1,13 +1,13 @@
 [
   {
-    "title": "Beyond the Read: Turning LFI into RCE via Log Poisoning and Procfs",
-    "url": "https://dev.to/shady_farouk_29a336d2aa9f/beyond-the-read-turning-lfi-into-rce-via-log-poisoning-and-procfs-hpo",
-    "summary": "Beyond the Read: Turning LFI into RCE via Log Poisoning and Procfs Published 2026-12-07 | Bug Bounty Series The Quick Takeaway Local File Inclusion (LFI) is often dismissed as a \"low-impact\" information disclosure bug by junior hunters. But if you can pivot from reading /etc/passwd to poisoning a log file or environment variable, you’ve just turned a $500 bug into a $10,000 Critical RCE. Why This Still Matters in 2026 You’d think that by 2026, we’d have moved past basic path traversal. We’ve got memory-safe languages, hardened containers, and WAFs that can sniff out a ../ from a mile away. So ",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Mon, 07 Dec 2026 21:52:06",
+    "title": "Racing past HTTPS-First",
+    "url": "https://portswigger.net/research/racing-past-https-first",
+    "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
+    "source_id": "portswigger",
+    "source_name": "PortSwigger Research",
+    "published": "Tue, 08 Dec 2026 14:28:00",
     "score": 15,
-    "uid": "a663d9f72e853d1c"
+    "uid": "24c416c8b39bc53a"
   },
   {
     "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
@@ -1810,6 +1810,16 @@
     "uid": "b5dd11c4020885f7"
   },
   {
+    "title": "My First Critical Bug: Bypassing Intercom Identity Verification via Hardcoded HMAC Key on Android",
+    "url": "https://medium.com/@a0xtrojan/my-first-critical-bug-bypassing-intercom-identity-verification-via-hardcoded-hmac-key-on-android-c52050503cf4?source=rss------bug_bounty-5",
+    "summary": "Hello Hunters! I&#x2019;m Abdelrahman (A0xtrojan), and I&#x2019;m excited to share my write-up with you&#x2014;found in a private program on Intigriti. After&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 08 Dec 2026 19:33:13",
+    "score": 6,
+    "uid": "6cdc503b905b8693"
+  },
+  {
     "title": "HTTP Request Smuggling: The Silent Killer Hiding in Your Proxy Chain",
     "url": "https://jerrome1.medium.com/http-request-smuggling-the-silent-killer-hiding-in-your-proxy-chain-5337e665fb32?source=rss------bug_bounty_writeup-5",
     "summary": "How a decades-old ambiguity in the HTTP specification still lets attackers hijack sessions, poison caches, and bypass security controls.Continue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Sat, 19 Sep 2026 13:01:04",
     "score": 5,
     "uid": "a10467068987cad5"
-  },
-  {
-    "title": "Hunting TOCTOU Races and Memory-Safety Bugs in NVIDIA’s Native Toolchain",
-    "url": "https://medium.com/@titsecop/hunting-toctou-races-and-memory-safety-bugs-in-nvidias-native-toolchain-922df7617d93?source=rss------bug_bounty-5",
-    "summary": "Titsec&#x2019;s log from the NVIDIA Public Bug Bounty (via Intigriti): what I actually ran, what happened when I filed it, and the methodology&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 20 Sep 2026 10:33:32",
-    "score": 5,
-    "uid": "b11dfd9e530e6962"
   }
 ]
