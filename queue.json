@@ -1,5 +1,15 @@
 [
   {
+    "title": "Beyond the Read: Turning LFI into RCE via Log Poisoning and Procfs",
+    "url": "https://dev.to/shady_farouk_29a336d2aa9f/beyond-the-read-turning-lfi-into-rce-via-log-poisoning-and-procfs-hpo",
+    "summary": "Beyond the Read: Turning LFI into RCE via Log Poisoning and Procfs Published 2026-12-07 | Bug Bounty Series The Quick Takeaway Local File Inclusion (LFI) is often dismissed as a \"low-impact\" information disclosure bug by junior hunters. But if you can pivot from reading /etc/passwd to poisoning a log file or environment variable, you’ve just turned a $500 bug into a $10,000 Critical RCE. Why This Still Matters in 2026 You’d think that by 2026, we’d have moved past basic path traversal. We’ve got memory-safe languages, hardened containers, and WAFs that can sniff out a ../ from a mile away. So ",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Mon, 07 Dec 2026 21:52:06",
+    "score": 15,
+    "uid": "a663d9f72e853d1c"
+  },
+  {
     "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
     "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
     "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that bring together the world’s top ethical hackers to test a single company’s systems. But there’s another way to bring hackers together in person: a lighter-touch option that suits a different set of goals: conference hacking events. This article explores what a conf…",
@@ -960,6 +970,16 @@
     "uid": "b6117e5cb19b5927"
   },
   {
+    "title": "How i found mass zero click ATO",
+    "url": "https://medium.com/@hadytobeeeee/how-i-found-mass-zero-click-ato-845dbae6e39a?source=rss------bug_bounty-5",
+    "summary": "Hi everyone, my name is Hady (seckillua0) you can find me on Twitter:Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 07 Dec 2026 17:19:59",
+    "score": 9,
+    "uid": "da24313592a2e217"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1610,6 +1630,16 @@
     "uid": "a76bf170948e4fc1"
   },
   {
+    "title": "SQL Injection in a Windows Application Exposing Millions of Records",
+    "url": "https://medium.com/@dreadpacket/sql-injection-in-a-windows-application-exposing-millions-of-records-3814dda58b27?source=rss------bug_bounty-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 07 Dec 2026 13:09:23",
+    "score": 7,
+    "uid": "141c6c0ea1af069d"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1728,6 +1758,26 @@
     "published": "Tue, 01 Dec 2026 09:14:19",
     "score": 6,
     "uid": "c5ab8be133dc064d"
+  },
+  {
+    "title": "Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding",
+    "url": "https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty_writeup-5",
+    "summary": "Most of us tend to think that running standard recon tools in bug bounty is pointless nowadays. With everyone scanning the same attack&#x2026;Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 07 Dec 2026 20:28:32",
+    "score": 6,
+    "uid": "5129ab7a0dbc7478"
+  },
+  {
+    "title": "Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding",
+    "url": "https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty-5",
+    "summary": "Most of us tend to think that running standard recon tools in bug bounty is pointless nowadays. With everyone scanning the same attack&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 07 Dec 2026 20:28:32",
+    "score": 6,
+    "uid": "c9af3ce325fb8f51"
   },
   {
     "title": "HTTP Request Smuggling: The Silent Killer Hiding in Your Proxy Chain",
@@ -1948,55 +1998,5 @@
     "published": "Thu, 24 Sep 2026 17:02:37",
     "score": 5,
     "uid": "374b8ebe5c9773f3"
-  },
-  {
-    "title": "Bug Bounty Essentials: 5 Things I Wish I’d Done Before Starting Bug Bounty",
-    "url": "https://medium.com/@Matthew202/bug-bounty-essentials-5-things-i-wish-id-done-before-starting-bug-bounty-5a304e72e1a5?source=rss------bug_bounty-5",
-    "summary": "When I first heard about bug bounty programs, I pictured myself finding a critical vulnerability in my first week, collecting a&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 25 Sep 2026 04:41:47",
-    "score": 5,
-    "uid": "aca39ca0a3148a59"
-  },
-  {
-    "title": "One ID Was All It Took: How I Found an Unauthenticated IDOR",
-    "url": "https://medium.com/@anchalrajawat009/one-id-was-all-it-took-how-i-found-an-unauthenticated-idor-826256195b2e?source=rss------bug_bounty-5",
-    "summary": "Hello Guyzzzzzzzz, It&#x2019;s me again&#x2026; your Chota-mota H@ck3r :)Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 26 Sep 2026 07:06:47",
-    "score": 5,
-    "uid": "334ce1b89cfd6b5e"
-  },
-  {
-    "title": "Broken Object Level Authorization (BOLA / IDOR) in Linktree GraphQL API Allows Unauthorized…",
-    "url": "https://medium.com/@apop69166/broken-object-level-authorization-bola-idor-in-linktree-graphql-api-allows-unauthorized-93c233e5a357?source=rss------bug_bounty_writeup-5",
-    "summary": "OverviewContinue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Thu, 01 Oct 2026 14:53:23",
-    "score": 5,
-    "uid": "8a608aefeccf03f0"
-  },
-  {
-    "title": "The Bug That Needs No Hacking: IDOR and Broken Access Control",
-    "url": "https://medium.com/@faizan8717/the-bug-that-needs-no-hacking-idor-and-broken-access-control-3232ecc2108d?source=rss------bug_bounty-5",
-    "summary": "One number. Someone else&#x2019;s data.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 01 Oct 2026 19:15:09",
-    "score": 5,
-    "uid": "249473dd6de188d1"
-  },
-  {
-    "title": "Broken Object Level Authorization (BOLA / IDOR) in Linktree GraphQL API Allows Unauthorized…",
-    "url": "https://medium.com/@apop69166/broken-object-level-authorization-bola-idor-in-linktree-graphql-api-allows-unauthorized-93c233e5a357?source=rss------bug_bounty-5",
-    "summary": "OverviewContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 01 Oct 2026 14:53:23",
-    "score": 5,
-    "uid": "94a9b1790b5e29f4"
   }
 ]
