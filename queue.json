@@ -980,6 +980,26 @@
     "uid": "da24313592a2e217"
   },
   {
+    "title": "How Does SQL Injection Bypass Authentication?",
+    "url": "https://medium.com/@madhan21901/how-does-sql-injection-bypass-authentication-042eb58a7ff0?source=rss------bug_bounty-5",
+    "summary": "Vulnerable API Endpoint in OWASP Juice Shop:Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 08 Dec 2026 11:17:35",
+    "score": 9,
+    "uid": "574d8c549c691490"
+  },
+  {
+    "title": "OAuth Account Takeover at Grammarly via Token Reuse",
+    "url": "https://masimshahzad.medium.com/oauth-account-takeover-at-grammarly-via-token-reuse-179fab2a25a9?source=rss------bug_bounty-5",
+    "summary": "Salt Labs found Grammarly, Vidio and Bukalapak trusted Facebook tokens issued to other apps, letting one rogue app log in as their usersContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 08 Dec 2026 04:39:48",
+    "score": 9,
+    "uid": "e81f503b987edba0"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1780,6 +1800,16 @@
     "uid": "c9af3ce325fb8f51"
   },
   {
+    "title": "Bypassing Proton Mail’s Android App-Lock with a Single mailto: Intent ($250 Bounty)",
+    "url": "https://medium.com/@kenjisubagja/bypassing-proton-mails-android-app-lock-with-a-single-mailto-intent-250-bounty-20b8958c70e1?source=rss------bug_bounty-5",
+    "summary": "Bypassing Proton Mail&#x2019;s Android App-Lock with a Single mailto: Intent ($250 Bounty)Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 08 Dec 2026 10:19:06",
+    "score": 6,
+    "uid": "b5dd11c4020885f7"
+  },
+  {
     "title": "HTTP Request Smuggling: The Silent Killer Hiding in Your Proxy Chain",
     "url": "https://jerrome1.medium.com/http-request-smuggling-the-silent-killer-hiding-in-your-proxy-chain-5337e665fb32?source=rss------bug_bounty_writeup-5",
     "summary": "How a decades-old ambiguity in the HTTP specification still lets attackers hijack sessions, poison caches, and bypass security controls.Continue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Sun, 20 Sep 2026 10:33:32",
     "score": 5,
     "uid": "b11dfd9e530e6962"
-  },
-  {
-    "title": "I Found an Unauthenticated XSS in a WordPress Hotel Plugin — Then Someone Beat Me to It by a Week",
-    "url": "https://osintteam.blog/i-found-an-unauthenticated-xss-in-a-wordpress-hotel-plugin-then-someone-beat-me-to-it-by-a-week-580906008ac5?source=rss------bug_bounty-5",
-    "summary": "A reflected XSS in nd-booking, a display:none trap that fools most PoCs, and an honest look at what &#x201C;duplicate&#x201D; really means in bug bounty.Continue reading on OSINT Team »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Sep 2026 07:47:00",
-    "score": 5,
-    "uid": "bd1ca62c116954ec"
-  },
-  {
-    "title": "Why Security Headers Matter — And What Happens When They’re Missing",
-    "url": "https://medium.com/@shrutishinde1319/why-security-headers-matter-and-what-happens-when-theyre-missing-25ec91881094?source=rss------bug_bounty-5",
-    "summary": "You&#x2019;ve tested the login form, checked the API, maybe even found an IDOR or two.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 24 Sep 2026 07:10:30",
-    "score": 5,
-    "uid": "09d0a8d51762b321"
-  },
-  {
-    "title": "Bypassing AI Quotas: How a Null Value Led to Infinite AI Generation on RebelMouse",
-    "url": "https://medium.com/@ziadabdo1255/bypassing-ai-quotas-how-a-null-value-led-to-infinite-ai-generation-on-rebelmouse-ebc56c386328?source=rss------bug_bounty-5",
-    "summary": "&#x200B;A deep dive into a critical Business Logic vulnerability that bypassed billing checks and allowed unrestricted AI access.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 24 Sep 2026 17:02:37",
-    "score": 5,
-    "uid": "374b8ebe5c9773f3"
   }
 ]
