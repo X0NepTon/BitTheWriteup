@@ -60,6 +60,16 @@
     "uid": "70e6ac680c089218"
   },
   {
+    "title": "Overview of CVE‑2026‑137844 — Zimbra Collaboration Suite Two‑Factor Authentication Bypass",
+    "url": "https://srimant999.medium.com/overview-of-cve-2026-137844-zimbra-collaboration-suite-two-factor-authentication-bypass-87c9ee8f4d4e?source=rss------bug_bounty-5",
+    "summary": "CVE&#x2011;2026&#x2011;137844 is a critical cross&#x2011;account authorization flaw in Zimbra Collaboration Suite (ZCS) 10.1.0&#x2013;10.1.21. It allows an ordinary&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 09 Dec 2026 06:53:37",
+    "score": 12,
+    "uid": "8fc3817216ad6fc4"
+  },
+  {
     "title": "How an Unhandled Unicode Normalization Mismatch Led to a $5,000 Account Takeover",
     "url": "https://medium.com/@t4nv1/how-an-unhandled-unicode-normalization-mismatch-led-to-a-5-000-account-takeover-acb4869c225f?source=rss------bug_bounty-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -1270,6 +1280,26 @@
     "uid": "60e95801df1f7f90"
   },
   {
+    "title": "API-P-10:Localhost Returned 400, So I Sent My Own Webhook — Here’s How I Exploited SSRF in crAPI",
+    "url": "https://bilal423.medium.com/api-p-10-localhost-returned-400-so-i-sent-my-own-webhook-heres-how-i-exploited-ssrf-in-crapi-2a93909d7ced?source=rss------bug_bounty-5",
+    "summary": "Most people test for SSRF by throwing http://127.0.0.1 into a parameter. When the API spits back a 400 Bad Request, they mark the endpoint&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 09 Dec 2026 04:36:47",
+    "score": 8,
+    "uid": "6a5b83fb51cc080e"
+  },
+  {
+    "title": "One Backslash, Two Interpretations: Readable SSRF in an Apple Pay Integration",
+    "url": "https://medium.com/@redhunter01/one-backslash-two-interpretations-readable-ssrf-in-an-apple-pay-integration-ed51a102b9d5?source=rss------bug_bounty-5",
+    "summary": "Private disclosure draft. The program name and identifying details are confidential. Application domains, schema identifiers, merchant&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 09 Dec 2026 02:03:43",
+    "score": 8,
+    "uid": "38f50528c03a9d44"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Thu, 17 Sep 2026 19:45:38",
     "score": 5,
     "uid": "355d00a5ffb8bf10"
-  },
-  {
-    "title": "From IDOR to Fraud: Breaking Access Control in a Travel Booking Platform",
-    "url": "https://medium.com/@romene.mohtadi.it/from-idor-to-fraud-breaking-access-control-in-a-travel-booking-platform-ef63f6b0bb2b?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 17 Sep 2026 18:32:59",
-    "score": 5,
-    "uid": "efbb7a82fc583555"
-  },
-  {
-    "title": "CVE-2026–2619: How a Read-Only GitLab Auditor Could Modify Vulnerability Flags",
-    "url": "https://medium.com/@dahalkabish/cve-2026-2619-how-a-read-only-gitlab-auditor-could-modify-vulnerability-flags-768c33ab8cbb?source=rss------bug_bounty_writeup-5",
-    "summary": "An authorization flaw in GitLab&#x2019;s AI detection API, the evidence behind my report, and the permission change that fixed it.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Fri, 18 Sep 2026 06:51:38",
-    "score": 5,
-    "uid": "3036d48938fcb1cd"
-  },
-  {
-    "title": "From a Blocked Login Screen to Full Data Chain — How I Exploited Broken Access Control on Schneider…",
-    "url": "https://medium.com/@ahmed1sedeeq/from-a-blocked-login-screen-to-full-data-chain-how-i-exploited-broken-access-control-on-schneider-39d31132b2ce?source=rss------bug_bounty-5",
-    "summary": "Can a broken login screen with zero access lead to an 8.2 High vulnerability?Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 19 Sep 2026 13:01:04",
-    "score": 5,
-    "uid": "a10467068987cad5"
   }
 ]
