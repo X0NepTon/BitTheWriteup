@@ -20,6 +20,16 @@
     "uid": "359f129f35d7191c"
   },
   {
+    "title": "Broken Authentication & Session Flaws Testing Workflow for Beginners",
+    "url": "https://dev.to/techtrainer20/broken-authentication-session-flaws-testing-workflow-for-beginners-140g",
+    "summary": "Understanding Broken Authentication Broken authentication remains one of the most critical security vulnerabilities on web applications. Automated scanners often miss session management flaws because they require state tracking and manual logic checks. Ethical Disclaimer: Always ensure you have explicit written authorization or are operating strictly within the defined scope of a bug bounty program before testing any application. Practical 3-Step Testing Workflow Server-Side Session Termination Check Intercept a valid request using Burp Suite and send it to Repeater. Click Logout in your web a",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Thu, 10 Dec 2026 10:45:44",
+    "score": 13,
+    "uid": "55c69eafdafbdb32"
+  },
+  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -198,6 +208,16 @@
     "published": "Wed, 02 Dec 2026 07:30:13",
     "score": 11,
     "uid": "0430630e49ce16b3"
+  },
+  {
+    "title": "CSRF Beyond Missing Tokens: Beating SameSite Cookies and Content-Type Bypasses",
+    "url": "https://dev.to/techtrainer20/csrf-beyond-missing-tokens-beating-samesite-cookies-and-content-type-bypasses-2211",
+    "summary": "Many bug bounty hunters throw in the towel the moment they spot a custom anti-CSRF token in a request header, marking the endpoint as secure and missing out on critical state-changing vulnerabilities. In reality, misconfigured SameSite cookie flags and lax Content-Type parsing on JSON endpoints routinely allow attackers to completely bypass these standard defenses. This tutorial equips you with advanced techniques to uncover high-impact Cross-Site Request Forgery bugs that automated scanners and lazy security reviews completely miss. Why Most Beginners Struggle With This When testing modern we",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Thu, 10 Dec 2026 14:50:40",
+    "score": 11,
+    "uid": "8460b8e78bc18d8a"
   },
   {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
@@ -1020,6 +1040,26 @@
     "uid": "e81f503b987edba0"
   },
   {
+    "title": "Breaking the 30-Second Barrier: How an OTP Vulnerability Could Lead to Account Takeover",
+    "url": "https://medium.com/@firco40/breaking-the-30-second-barrier-how-an-otp-vulnerability-could-lead-to-account-takeover-293c1075183d?source=rss------bug_bounty-5",
+    "summary": "By Adham Qurbonov Lead Cybersecurity Specialist | Data Protection CenterContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 10 Dec 2026 10:05:15",
+    "score": 9,
+    "uid": "f4f1a45c3081eabc"
+  },
+  {
+    "title": "Account Takeover Through a Password Recovery Vulnerability in a Financial Mobile Application",
+    "url": "https://medium.com/@firco40/account-takeover-through-a-password-recovery-vulnerability-in-a-financial-mobile-application-7d998426a264?source=rss------bug_bounty-5",
+    "summary": "How improper phone-number validation during OTP-based password recovery exposed customer accounts and sensitive financial information.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 10 Dec 2026 09:57:42",
+    "score": 9,
+    "uid": "2021217ca07c69df"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1700,6 +1740,26 @@
     "uid": "141c6c0ea1af069d"
   },
   {
+    "title": "How I Found My First Paid Bug ($250 IDOR): A Lesson in Persistence",
+    "url": "https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty_writeup-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Thu, 10 Dec 2026 12:36:20",
+    "score": 7,
+    "uid": "c9060ad79d027bd4"
+  },
+  {
+    "title": "How I Found My First Paid Bug ($250 IDOR): A Lesson in Persistence",
+    "url": "https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 10 Dec 2026 12:36:20",
+    "score": 7,
+    "uid": "19390e81bd9ad1ec"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1938,65 +1998,5 @@
     "published": "Sat, 12 Sep 2026 11:38:09",
     "score": 5,
     "uid": "62caae7d52a662a8"
-  },
-  {
-    "title": "OTP IDOR: When One Code Verifies the Wrong Phone Number",
-    "url": "https://scriptjacker.medium.com/otp-idor-when-one-code-verifies-the-wrong-phone-number-df0d2b6475f8?source=rss------bug_bounty_writeup-5",
-    "summary": "Hey Hackers, I am Parth Narula. A penetration tester, bug hunter, red teamer and overall a security researcher. I live for those moments&#x2026;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Sun, 13 Sep 2026 07:54:31",
-    "score": 5,
-    "uid": "a7c3289ab6559f81"
-  },
-  {
-    "title": "OTP IDOR: When One Code Verifies the Wrong Phone Number",
-    "url": "https://scriptjacker.medium.com/otp-idor-when-one-code-verifies-the-wrong-phone-number-df0d2b6475f8?source=rss------bug_bounty-5",
-    "summary": "Hey Hackers, I am Parth Narula. A penetration tester, bug hunter, red teamer and overall a security researcher. I live for those moments&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 13 Sep 2026 07:54:31",
-    "score": 5,
-    "uid": "eacadda5c935a027"
-  },
-  {
-    "title": "Django Unchained — Breaking the Intended Path with Django SSTI",
-    "url": "https://medium.com/@or0to/django-unchained-breaking-the-intended-path-with-django-ssti-c00b1eff51b0?source=rss------bug_bounty-5",
-    "summary": "A Django SSTI chain that completely bypasses the intended approval and bot workflowContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 13 Sep 2026 20:06:00",
-    "score": 5,
-    "uid": "76ced778ca72e3db"
-  },
-  {
-    "title": "Sensitive Customer Data Exposure Through a Reservation XLSX Export",
-    "url": "https://medium.com/@0xfalcon7/sensitive-customer-data-exposure-through-a-reservation-xlsx-export-9e643666fd14?source=rss------bug_bounty_writeup-5",
-    "summary": "An IDOR allowed unauthorized access to another restaurant&#x2019;s reservation data.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Wed, 16 Sep 2026 10:33:01",
-    "score": 5,
-    "uid": "47a485ada8deab64"
-  },
-  {
-    "title": "How I Found My First CVE: CVE-2026–79630: Unauthenticated Price Manipulation in WPFunnels",
-    "url": "https://medium.com/@adityagurav1712/how-i-found-my-first-cve-cve-2026-79630-unauthenticated-price-manipulation-in-wpfunnels-d1dbba5ae5ec?source=rss------bug_bounty-5",
-    "summary": "I spend a lot of time testing WordPress plugins for security issues. I usually check plugins which are newly released or recently updated&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 16 Sep 2026 10:43:52",
-    "score": 5,
-    "uid": "522772a13c2756f5"
-  },
-  {
-    "title": "Sensitive Customer Data Exposure Through a Reservation XLSX Export",
-    "url": "https://medium.com/@0xfalcon7/sensitive-customer-data-exposure-through-a-reservation-xlsx-export-9e643666fd14?source=rss------bug_bounty-5",
-    "summary": "An IDOR allowed unauthorized access to another restaurant&#x2019;s reservation data.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 16 Sep 2026 10:33:01",
-    "score": 5,
-    "uid": "d3fb628cf253e6da"
   }
 ]
