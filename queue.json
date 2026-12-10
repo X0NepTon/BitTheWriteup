@@ -340,6 +340,16 @@
     "uid": "84c5d79d0b457c30"
   },
   {
+    "title": "Remote Code Execution via Web Shell Upload Explained: PortSwigger File Upload Lab Walkthrough",
+    "url": "https://medium.com/@majid.404.pk/remote-code-execution-via-web-shell-upload-explained-portswigger-file-upload-lab-walkthrough-2181ecbfa848?source=rss------bug_bounty-5",
+    "summary": "Platform: PortSwigger Web Security Academy Category: File Upload Difficulty: Apprentice Status: &#x2705; SolvedContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 09 Dec 2026 15:21:07",
+    "score": 10,
+    "uid": "11c0b2d8f0960fc9"
+  },
+  {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
     "url": "https://medium.com/@rdennisius/catatan-tentang-penetrasi-keamanan-sistem-oracle-identity-manager-di-u-s-c7bfb97e37fe?source=rss------bug_bounty_writeup-5",
     "summary": "Bagian 1: Anatomi Celah &#x2014; Dua Kelemahan yang DirangkaiContinue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Wed, 16 Sep 2026 10:33:01",
     "score": 5,
     "uid": "d3fb628cf253e6da"
-  },
-  {
-    "title": "Modern IDOR Hunting Techniques That Still Work",
-    "url": "https://medium.com/@espadar.julian/modern-idor-hunting-techniques-that-still-work-b39c78f64345?source=rss------bug_bounty-5",
-    "summary": "Most people learn IDOR with the same example.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 17 Sep 2026 19:45:38",
-    "score": 5,
-    "uid": "355d00a5ffb8bf10"
   }
 ]
