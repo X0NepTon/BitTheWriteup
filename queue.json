@@ -1,15 +1,5 @@
 [
   {
-    "title": "Racing past HTTPS-First",
-    "url": "https://portswigger.net/research/racing-past-https-first",
-    "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
-    "source_id": "portswigger",
-    "source_name": "PortSwigger Research",
-    "published": "Tue, 08 Dec 2026 14:28:00",
-    "score": 15,
-    "uid": "24c416c8b39bc53a"
-  },
-  {
     "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
     "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
     "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that bring together the world’s top ethical hackers to test a single company’s systems. But there’s another way to bring hackers together in person: a lighter-touch option that suits a different set of goals: conference hacking events. This article explores what a conf…",
@@ -28,6 +18,16 @@
     "published": "Thu, 10 Dec 2026 10:45:44",
     "score": 13,
     "uid": "55c69eafdafbdb32"
+  },
+  {
+    "title": "Facebook CSRF: Full Account Takeover via Contact Import",
+    "url": "https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5",
+    "summary": "Josip Franjkovi&#x107; found that one replayable request could attach an attacker&#x2019;s email to any Facebook account, then reset the passwordContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 11 Dec 2026 04:51:03",
+    "score": 13,
+    "uid": "62011885c4cc5400"
   },
   {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
@@ -1060,6 +1060,26 @@
     "uid": "2021217ca07c69df"
   },
   {
+    "title": "20 Authentication Bypass Techniques in Modern Web Applications: Step-by-Step Guide for Ethical…",
+    "url": "https://medium.com/@verylazytech/20-authentication-bypass-techniques-in-modern-web-applications-step-by-step-guide-for-ethical-0aa518c65d90?source=rss------bug_bounty-5",
+    "summary": "Ever wondered how attackers really slip past those &#x201C;secure&#x201D; login forms? More than 70% of today&#x2019;s web application breaches start with an&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 11 Dec 2026 07:31:06",
+    "score": 9,
+    "uid": "6a97be287b88c142"
+  },
+  {
+    "title": "17-Year-Old Security Researcher Reports LNMU Authentication Bypass, Putting 4.5",
+    "url": "https://medium.com/@nitn11344/17-year-old-security-researcher-reports-lnmu-authentication-bypass-putting-4-5-9682532a8b16?source=rss------bug_bounty-5",
+    "summary": "Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 10 Dec 2026 21:14:53",
+    "score": 9,
+    "uid": "cbbac0bcb4e5ebe1"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1920,6 +1940,16 @@
     "uid": "6cdc503b905b8693"
   },
   {
+    "title": "TryHackMe Advent of Cyber 2026 Day 9 Writeup: Next Door Neighbour (IDOR)",
+    "url": "https://dorbiter.medium.com/tryhackme-advent-of-cyber-2026-day-9-writeup-next-door-neighbour-idor-ead79aacb4f3?source=rss------bug_bounty-5",
+    "summary": "Room: Next Door Neighbour | Difficulty: Easy | Topic: IDOR (Insecure Direct Object Reference) | Time: about 60 minutesContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 11 Dec 2026 03:32:50",
+    "score": 6,
+    "uid": "4fb6a059a6b4e399"
+  },
+  {
     "title": "HTTP Request Smuggling: The Silent Killer Hiding in Your Proxy Chain",
     "url": "https://jerrome1.medium.com/http-request-smuggling-the-silent-killer-hiding-in-your-proxy-chain-5337e665fb32?source=rss------bug_bounty_writeup-5",
     "summary": "How a decades-old ambiguity in the HTTP specification still lets attackers hijack sessions, poison caches, and bypass security controls.Continue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Tue, 08 Sep 2026 13:11:21",
     "score": 5,
     "uid": "669eafecd63cb2b1"
-  },
-  {
-    "title": "HackerOne Paid Out $81 Million Last Year. The Median Disclosed Bounty Is $500.",
-    "url": "https://rajnamdev.medium.com/hackerone-paid-out-81-million-last-year-the-median-disclosed-bounty-is-500-35cc010244d7?source=rss------bug_bounty-5",
-    "summary": "30-Second Version: HackerOne&#x2019;s latest annual report claims $81 million in bounties paid over twelve months, a growing club of 22 lifetime&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 09 Sep 2026 02:51:00",
-    "score": 5,
-    "uid": "c5939aa3d7cc1b70"
-  },
-  {
-    "title": "I Wasn’t Looking for PII. I Just Cancelled an Invite. (IDOR → PII)",
-    "url": "https://medium.com/@ma6632174/i-wasnt-looking-for-pii-i-just-cancelled-an-invite-idor-pii-41d1df546edf?source=rss------bug_bounty-5",
-    "summary": "Hi, I&#x2019;m El7xoot, a Bug Hunter and Security Researcher focused on web applications and APIs.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 10 Sep 2026 14:28:21",
-    "score": 5,
-    "uid": "f582e84254a150db"
-  },
-  {
-    "title": "CVE-2026–82019: How a Random Ad Led to DOM XSS While Testing chess.com",
-    "url": "https://hussein-mahmoud7.medium.com/cve-2026-82019-how-a-random-ad-led-to-dom-xss-while-testing-chess-com-f043584e1e68?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 12 Sep 2026 11:38:09",
-    "score": 5,
-    "uid": "62caae7d52a662a8"
   }
 ]
