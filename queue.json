@@ -1370,6 +1370,26 @@
     "uid": "38f50528c03a9d44"
   },
   {
+    "title": "How a CV Upload Let Me Read Files From the Server (Unauthenticated XXE)",
+    "url": "https://medium.com/@abdulluuuu/how-a-cv-upload-let-me-read-files-from-the-server-unauthenticated-xxe-5329a15695da?source=rss------bug_bounty_writeup-5",
+    "summary": "From a simple &#x201C;Apply for this job&#x201D; form to SSRF and local file readContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Fri, 11 Dec 2026 15:35:19",
+    "score": 8,
+    "uid": "88351bb90a62eed4"
+  },
+  {
+    "title": "How a CV Upload Let Me Read Files From the Server (Unauthenticated XXE)",
+    "url": "https://medium.com/@abdulluuuu/how-a-cv-upload-let-me-read-files-from-the-server-unauthenticated-xxe-5329a15695da?source=rss------bug_bounty-5",
+    "summary": "From a simple &#x201C;Apply for this job&#x201D; form to SSRF and local file readContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 11 Dec 2026 15:35:19",
+    "score": 8,
+    "uid": "e959e10e01c54dfb"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1978,25 +1998,5 @@
     "published": "Sun, 06 Sep 2026 14:05:43",
     "score": 5,
     "uid": "3b0c71771f9cd441"
-  },
-  {
-    "title": "CVE-2024–1086 Explained | Linux Kernel Exploitation with Chimera Linux",
-    "url": "https://medium.com/@pentesterclubpvtltd/cve-2024-1086-explained-linux-kernel-exploitation-with-chimera-linux-19396734edf1?source=rss------bug_bounty-5",
-    "summary": "Linux kernel vulnerabilities are among the most interesting subjects in offensive security because a seemingly small memory-management bug&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 07 Sep 2026 13:20:12",
-    "score": 5,
-    "uid": "b72c3ac638a01651"
-  },
-  {
-    "title": "The Victim Paid. The Attacker Used Their Subscription (IDOR).",
-    "url": "https://medium.com/@ma6632174/the-victim-paid-the-attacker-used-their-subscription-41364e379a22?source=rss------bug_bounty-5",
-    "summary": "Hi, I&#x2019;m el7xoot, a Bug Hunter and Security Researcher focused on web applications and APIs.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 08 Sep 2026 13:11:21",
-    "score": 5,
-    "uid": "669eafecd63cb2b1"
   }
 ]
