@@ -1,5 +1,15 @@
 [
   {
+    "title": "How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty",
+    "url": "https://medium.com/@r3dd404/how-a-storefront-theme-editor-turned-into-ssti-and-a-xxxx-bounty-d0bd31fb95d5?source=rss------bug_bounty-5",
+    "summary": "An e-commerce SaaS platform let every merchant upload their own storefront templates. Those templates were rendered by the platform&#x2019;s&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 12 Dec 2026 13:13:40",
+    "score": 14,
+    "uid": "99e18f64f9b6a2b9"
+  },
+  {
     "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
     "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
     "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that bring together the world’s top ethical hackers to test a single company’s systems. But there’s another way to bring hackers together in person: a lighter-touch option that suits a different set of goals: conference hacking events. This article explores what a conf…",
@@ -1988,15 +1998,5 @@
     "published": "Sat, 05 Sep 2026 14:26:41",
     "score": 5,
     "uid": "37cb41cb5ff72006"
-  },
-  {
-    "title": "—",
-    "url": "https://medium.com/@may.hack/-1b5ba6a42f88?source=rss------bug_bounty-5",
-    "summary": "IDORium is a web application security lab from ThunderCipher where the goal is to identify insecure object references and access data that&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 06 Sep 2026 14:05:43",
-    "score": 5,
-    "uid": "3b0c71771f9cd441"
   }
 ]
