@@ -1,15 +1,5 @@
 [
   {
-    "title": "How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty",
-    "url": "https://medium.com/@r3dd404/how-a-storefront-theme-editor-turned-into-ssti-and-a-xxxx-bounty-d0bd31fb95d5?source=rss------bug_bounty-5",
-    "summary": "An e-commerce SaaS platform let every merchant upload their own storefront templates. Those templates were rendered by the platform&#x2019;s&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 12 Dec 2026 13:13:40",
-    "score": 14,
-    "uid": "99e18f64f9b6a2b9"
-  },
-  {
     "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
     "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
     "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that bring together the world’s top ethical hackers to test a single company’s systems. But there’s another way to bring hackers together in person: a lighter-touch option that suits a different set of goals: conference hacking events. This article explores what a conf…",
@@ -1998,5 +1988,15 @@
     "published": "Sun, 13 Dec 2026 04:06:49",
     "score": 6,
     "uid": "03ba8045a4a8b50a"
+  },
+  {
+    "title": "How a Pasted cURL Command Led to a $20,000 Bounty on HackerOne",
+    "url": "https://meetcyber.net/how-a-pasted-curl-command-led-to-a-20-000-bounty-on-hackerone-002853cb0bfe?source=rss------bug_bounty-5",
+    "summary": "A human mistake, a leaked session cookie, and the single highest bug bounty HackerOne has ever paid for a report on its own platform.Continue reading on MeetCyber »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 13 Dec 2026 12:32:31",
+    "score": 6,
+    "uid": "1e38809fb8db2917"
   }
 ]
