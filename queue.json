@@ -1,15 +1,5 @@
 [
   {
-    "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
-    "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
-    "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that bring together the world’s top ethical hackers to test a single company’s systems. But there’s another way to bring hackers together in person: a lighter-touch option that suits a different set of goals: conference hacking events. This article explores what a conf…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Mon, 07 Dec 2026 00:00:00",
-    "score": 13,
-    "uid": "359f129f35d7191c"
-  },
-  {
     "title": "Facebook CSRF: Full Account Takeover via Contact Import",
     "url": "https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5",
     "summary": "Josip Franjkovi&#x107; found that one replayable request could attach an attacker&#x2019;s email to any Facebook account, then reset the passwordContinue reading on Medium »",
@@ -398,6 +388,26 @@
     "published": "Mon, 14 Dec 2026 09:44:39",
     "score": 10,
     "uid": "a0853d8543bbdbb8"
+  },
+  {
+    "title": "Hidden Privilege Escalation Paths",
+    "url": "https://medium.com/@Rakeshjoshi7/hidden-privilege-escalation-paths-aa641c75fe2b?source=rss------bug_bounty-5",
+    "summary": "Most serious privilege escalations are not clever exploits. They are ordinary permissions that, once chained, add up to far more than&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 15 Dec 2026 07:43:15",
+    "score": 10,
+    "uid": "3e423e79ab19833c"
+  },
+  {
+    "title": "Google SSRF: The $13,337 Script Fetch Into Borg",
+    "url": "https://masimshahzad.medium.com/google-ssrf-the-13-337-script-fetch-into-borg-e3fad6f8457c?source=rss------bug_bounty-5",
+    "summary": "Engue Gillier found a Google Sites script fetcher running inside Google&#x2019;s network, and it answered with internal cluster status pagesContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 15 Dec 2026 04:39:28",
+    "score": 10,
+    "uid": "d1d657461cc7d3f2"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1108,6 +1118,16 @@
     "published": "Thu, 10 Dec 2026 21:14:53",
     "score": 9,
     "uid": "cbbac0bcb4e5ebe1"
+  },
+  {
+    "title": "Slack Account Takeover: postMessage Stole the Token",
+    "url": "https://masimshahzad.medium.com/slack-account-takeover-postmessage-stole-the-token-8c31b9261ba6?source=rss------bug_bounty-5",
+    "summary": "Frans Ros&#xE9;n showed how one malicious page could redirect Slack&#x2019;s WebSocket and capture a full-access session tokenContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 15 Dec 2026 04:43:52",
+    "score": 9,
+    "uid": "a271f0aea4e192ec"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1978,25 +1998,5 @@
     "published": "Tue, 08 Dec 2026 10:19:06",
     "score": 6,
     "uid": "b5dd11c4020885f7"
-  },
-  {
-    "title": "My First Critical Bug: Bypassing Intercom Identity Verification via Hardcoded HMAC Key on Android",
-    "url": "https://medium.com/@a0xtrojan/my-first-critical-bug-bypassing-intercom-identity-verification-via-hardcoded-hmac-key-on-android-c52050503cf4?source=rss------bug_bounty-5",
-    "summary": "Hello Hunters! I&#x2019;m Abdelrahman (A0xtrojan), and I&#x2019;m excited to share my write-up with you&#x2014;found in a private program on Intigriti. After&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 08 Dec 2026 19:33:13",
-    "score": 6,
-    "uid": "6cdc503b905b8693"
-  },
-  {
-    "title": "TryHackMe Advent of Cyber 2026 Day 9 Writeup: Next Door Neighbour (IDOR)",
-    "url": "https://dorbiter.medium.com/tryhackme-advent-of-cyber-2026-day-9-writeup-next-door-neighbour-idor-ead79aacb4f3?source=rss------bug_bounty-5",
-    "summary": "Room: Next Door Neighbour | Difficulty: Easy | Topic: IDOR (Insecure Direct Object Reference) | Time: about 60 minutesContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 11 Dec 2026 03:32:50",
-    "score": 6,
-    "uid": "4fb6a059a6b4e399"
   }
 ]
