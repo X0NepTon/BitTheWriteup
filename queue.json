@@ -1,15 +1,5 @@
 [
   {
-    "title": "Pwned as intended: weaponizing documentation at scale",
-    "url": "https://portswigger.net/research/pwned-as-intended",
-    "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
-    "source_id": "portswigger",
-    "source_name": "PortSwigger Research",
-    "published": "Sat, 12 Dec 2026 17:00:00",
-    "score": 13,
-    "uid": "d5e1d95befab7191"
-  },
-  {
     "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
     "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
     "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
@@ -398,6 +388,16 @@
     "published": "Tue, 15 Dec 2026 04:39:28",
     "score": 10,
     "uid": "d1d657461cc7d3f2"
+  },
+  {
+    "title": "How I Found a Critical SQL Injection in Software Used by 100+ Indian Governments…",
+    "url": "https://medium.com/@chauhansarthak3212/how-i-found-a-critical-sql-injection-in-software-used-by-100-indian-governments-48fcd2e9f166?source=rss------bug_bounty-5",
+    "summary": "What started as casual code reading on a Sunday ended up with a CERT-In advisory and my first CVEContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 16 Dec 2026 13:28:07",
+    "score": 10,
+    "uid": "aadf56074643f0aa"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1138,6 +1138,16 @@
     "published": "Tue, 15 Dec 2026 14:41:13",
     "score": 9,
     "uid": "79a2d55b3f05c79f"
+  },
+  {
+    "title": "GitHub Account Takeover: The Dotless ı Password Reset",
+    "url": "https://masimshahzad.medium.com/github-account-takeover-the-dotless-%C4%B1-password-reset-b7f7915921e0?source=rss------bug_bounty-5",
+    "summary": "John Gracey showed how Unicode case mapping let a look-alike email receive another GitHub user&#x2019;s password reset linkContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 16 Dec 2026 05:02:36",
+    "score": 9,
+    "uid": "007f5ab54877838a"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1988,15 +1998,5 @@
     "published": "Tue, 01 Dec 2026 09:14:19",
     "score": 6,
     "uid": "c5ab8be133dc064d"
-  },
-  {
-    "title": "Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding",
-    "url": "https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty_writeup-5",
-    "summary": "Most of us tend to think that running standard recon tools in bug bounty is pointless nowadays. With everyone scanning the same attack&#x2026;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Mon, 07 Dec 2026 20:28:32",
-    "score": 6,
-    "uid": "5129ab7a0dbc7478"
   }
 ]
