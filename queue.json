@@ -1,15 +1,5 @@
 [
   {
-    "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
-    "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5",
-    "summary": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT AuthenticationContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 28 Nov 2026 22:05:16",
-    "score": 12,
-    "uid": "edcc4f195c9d2589"
-  },
-  {
     "title": "OAuth Authorization Code Interception via Custom URL Scheme Bypass in Android App",
     "url": "https://medium.com/@mr.abdulbasithk.p/oauth-authorization-code-interception-via-custom-url-scheme-bypass-in-android-app-b3d1ad77f418?source=rss------bug_bounty-5",
     "summary": "Hello hackers,Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Tue, 01 Dec 2026 09:14:19",
     "score": 6,
     "uid": "c5ab8be133dc064d"
+  },
+  {
+    "title": "AI-assisted bug hunting is changing triage before it changes the vulnerability count",
+    "url": "https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c",
+    "summary": "AI-assisted bug hunting is changing triage before it changes the vulnerability count GitHub paid $967,280 in bug bounties between January 1 and November 30, 2026, up from $756,278 for all of 2025. It received 4,100 submissions across its public and invite-only programs, more than double the prior year. GitHub attributes part of the change to more researchers and to AI reshaping vulnerability research. The operational consequence is already visible in submission quality rules and triage priorities. The largest single reward, $100,000, went to Wiz researchers for CVE-2026-3854. The flaw affected",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 13 Dec 2026 04:06:49",
+    "score": 6,
+    "uid": "03ba8045a4a8b50a"
   }
 ]
