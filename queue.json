@@ -1,15 +1,5 @@
 [
   {
-    "title": "Facebook CSRF: Full Account Takeover via Contact Import",
-    "url": "https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5",
-    "summary": "Josip Franjkovi&#x107; found that one replayable request could attach an attacker&#x2019;s email to any Facebook account, then reset the passwordContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 11 Dec 2026 04:51:03",
-    "score": 13,
-    "uid": "62011885c4cc5400"
-  },
-  {
     "title": "Pwned as intended: weaponizing documentation at scale",
     "url": "https://portswigger.net/research/pwned-as-intended",
     "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
@@ -1130,6 +1120,26 @@
     "uid": "a271f0aea4e192ec"
   },
   {
+    "title": "I Found an Authentication Bypass in Sony Pictures Entertainment. Got Swags :)",
+    "url": "https://osintteam.blog/i-found-an-authentication-bypass-in-sony-pictures-entertainment-got-swags-11fea32020fb?source=rss------bug_bounty-5",
+    "summary": "An unauthenticated API endpoint was issuing valid JWTs. Those tokens opened access to an internal Digital Asset Management platform, and&#x2026;Continue reading on OSINT Team »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 16 Dec 2026 01:03:20",
+    "score": 9,
+    "uid": "ae3cd7cb01c19684"
+  },
+  {
+    "title": "I Found an Authentication Bypass in Sony Pictures Entertainment. Got Swags :)",
+    "url": "https://medium.com/@tumaradost69/i-found-an-authentication-bypass-in-sony-pictures-entertainment-got-swags-4ff1397ba532?source=rss------bug_bounty-5",
+    "summary": "Author &#x2014; Me , Satyam PathaniaContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 15 Dec 2026 14:41:13",
+    "score": 9,
+    "uid": "79a2d55b3f05c79f"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1850,6 +1860,16 @@
     "uid": "19390e81bd9ad1ec"
   },
   {
+    "title": "Local Privilege Escalation in CyberGhost VPN for macOS",
+    "url": "https://medium.com/@diego.caridei/local-privilege-escalation-in-cyberghost-vpn-for-macos-d11f8e2e3743?source=rss------bug_bounty-5",
+    "summary": "Background: privileged helpers and the authentication problemContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 15 Dec 2026 15:30:59",
+    "score": 7,
+    "uid": "56fda164ae0d76d3"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1978,25 +1998,5 @@
     "published": "Mon, 07 Dec 2026 20:28:32",
     "score": 6,
     "uid": "5129ab7a0dbc7478"
-  },
-  {
-    "title": "Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding",
-    "url": "https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474?source=rss------bug_bounty-5",
-    "summary": "Most of us tend to think that running standard recon tools in bug bounty is pointless nowadays. With everyone scanning the same attack&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 07 Dec 2026 20:28:32",
-    "score": 6,
-    "uid": "c9af3ce325fb8f51"
-  },
-  {
-    "title": "Bypassing Proton Mail’s Android App-Lock with a Single mailto: Intent ($250 Bounty)",
-    "url": "https://medium.com/@kenjisubagja/bypassing-proton-mails-android-app-lock-with-a-single-mailto-intent-250-bounty-20b8958c70e1?source=rss------bug_bounty-5",
-    "summary": "Bypassing Proton Mail&#x2019;s Android App-Lock with a Single mailto: Intent ($250 Bounty)Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 08 Dec 2026 10:19:06",
-    "score": 6,
-    "uid": "b5dd11c4020885f7"
   }
 ]
