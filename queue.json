@@ -1,15 +1,5 @@
 [
   {
-    "title": "Overview of CVE‑2026‑137844 — Zimbra Collaboration Suite Two‑Factor Authentication Bypass",
-    "url": "https://srimant999.medium.com/overview-of-cve-2026-137844-zimbra-collaboration-suite-two-factor-authentication-bypass-87c9ee8f4d4e?source=rss------bug_bounty-5",
-    "summary": "CVE&#x2011;2026&#x2011;137844 is a critical cross&#x2011;account authorization flaw in Zimbra Collaboration Suite (ZCS) 10.1.0&#x2013;10.1.21. It allows an ordinary&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 09 Dec 2026 06:53:37",
-    "score": 12,
-    "uid": "8fc3817216ad6fc4"
-  },
-  {
     "title": "DNS Rebinding Beat Three Bug Bounty Programs in Twelve Days",
     "url": "https://meetcyber.net/dns-rebinding-beat-three-bug-bounty-programs-in-twelve-days-267f9784ccdf?source=rss------bug_bounty-5",
     "summary": "The webhook pointed at a cloud metadata address, the machine that hands credentials to whatever asks. Vercel&#x2019;s server walked over and sat&#x2026;Continue reading on MeetCyber »",
@@ -1998,5 +1988,15 @@
     "published": "Sun, 13 Dec 2026 04:06:49",
     "score": 6,
     "uid": "03ba8045a4a8b50a"
+  },
+  {
+    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
+    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
+    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 15 Oct 2026 00:00:00",
+    "score": 5,
+    "uid": "1ddf1fafa8c86db5"
   }
 ]
