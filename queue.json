@@ -130,16 +130,6 @@
     "uid": "0430630e49ce16b3"
   },
   {
-    "title": "CSRF Beyond Missing Tokens: Beating SameSite Cookies and Content-Type Bypasses",
-    "url": "https://dev.to/techtrainer20/csrf-beyond-missing-tokens-beating-samesite-cookies-and-content-type-bypasses-2211",
-    "summary": "Many bug bounty hunters throw in the towel the moment they spot a custom anti-CSRF token in a request header, marking the endpoint as secure and missing out on critical state-changing vulnerabilities. In reality, misconfigured SameSite cookie flags and lax Content-Type parsing on JSON endpoints routinely allow attackers to completely bypass these standard defenses. This tutorial equips you with advanced techniques to uncover high-impact Cross-Site Request Forgery bugs that automated scanners and lazy security reviews completely miss. Why Most Beginners Struggle With This When testing modern we",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Thu, 10 Dec 2026 14:50:40",
-    "score": 11,
-    "uid": "8460b8e78bc18d8a"
-  },
-  {
     "title": "Google Auth Bypass to LFI: $13,337 on Production Servers",
     "url": "https://masimshahzad.medium.com/google-auth-bypass-to-lfi-13-337-on-production-servers-d3d352852c50?source=rss------bug_bounty-5",
     "summary": "Omar Espino turned an unrewarded debug-page finding on a Google subdomain into file reads on production machinesContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 15 Oct 2026 00:00:00",
     "score": 5,
     "uid": "1ddf1fafa8c86db5"
+  },
+  {
+    "title": "One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding",
+    "url": "https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty_writeup-5",
+    "summary": "A Bug Bounty Story About a Critical Exposure, Internal Cloud Infrastructure, and an Unexpected Ending.Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 14 Dec 2026 22:28:23",
+    "score": 5,
+    "uid": "fc976fcf3c28b69f"
   }
 ]
