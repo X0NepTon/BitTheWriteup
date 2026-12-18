@@ -1,15 +1,5 @@
 [
   {
-    "title": "Mozilla AWS RCE: WebPageTest Header Spoof & Zip Race",
-    "url": "https://masimshahzad.medium.com/mozilla-aws-rce-webpagetest-header-spoof-zip-race-8c65004c3b7b?source=rss------bug_bounty-5",
-    "summary": "How Assetnote chained a spoofed Fastly IP header and a post-extraction cleanup race into RCE on Mozilla&#x2019;s AWS network.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 18 Dec 2026 04:45:49",
-    "score": 13,
-    "uid": "c059e2d4bd90bb53"
-  },
-  {
     "title": "€1,500 Bug Bounty Offer — The Upload That Turned Into Remote Code Execution",
     "url": "https://medium.com/@madhavanrayzz/1-500-bug-bounty-offer-the-upload-that-turned-into-remote-code-execution-c263f45a4f6d?source=rss------bug_bounty-5",
     "summary": "The program offered me &#x20AC;1,500 after I reported that its application had executed a file I uploaded.Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Tue, 01 Dec 2026 09:14:19",
     "score": 6,
     "uid": "c5ab8be133dc064d"
+  },
+  {
+    "title": "AI-assisted bug hunting is changing triage before it changes the vulnerability count",
+    "url": "https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c",
+    "summary": "AI-assisted bug hunting is changing triage before it changes the vulnerability count GitHub paid $967,280 in bug bounties between January 1 and November 30, 2026, up from $756,278 for all of 2025. It received 4,100 submissions across its public and invite-only programs, more than double the prior year. GitHub attributes part of the change to more researchers and to AI reshaping vulnerability research. The operational consequence is already visible in submission quality rules and triage priorities. The largest single reward, $100,000, went to Wiz researchers for CVE-2026-3854. The flaw affected",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 13 Dec 2026 04:06:49",
+    "score": 6,
+    "uid": "03ba8045a4a8b50a"
   }
 ]
