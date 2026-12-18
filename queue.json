@@ -1,5 +1,25 @@
 [
   {
+    "title": "Mozilla AWS RCE: WebPageTest Header Spoof & Zip Race",
+    "url": "https://masimshahzad.medium.com/mozilla-aws-rce-webpagetest-header-spoof-zip-race-8c65004c3b7b?source=rss------bug_bounty-5",
+    "summary": "How Assetnote chained a spoofed Fastly IP header and a post-extraction cleanup race into RCE on Mozilla&#x2019;s AWS network.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 18 Dec 2026 04:45:49",
+    "score": 13,
+    "uid": "c059e2d4bd90bb53"
+  },
+  {
+    "title": "€1,500 Bug Bounty Offer — The Upload That Turned Into Remote Code Execution",
+    "url": "https://medium.com/@madhavanrayzz/1-500-bug-bounty-offer-the-upload-that-turned-into-remote-code-execution-c263f45a4f6d?source=rss------bug_bounty-5",
+    "summary": "The program offered me &#x20AC;1,500 after I reported that its application had executed a file I uploaded.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 18 Dec 2026 06:36:24",
+    "score": 12,
+    "uid": "4ea76c0ab221a4d4"
+  },
+  {
     "title": "How an Unhandled Unicode Normalization Mismatch Led to a $5,000 Account Takeover",
     "url": "https://medium.com/@t4nv1/how-an-unhandled-unicode-normalization-mismatch-led-to-a-5-000-account-takeover-acb4869c225f?source=rss------bug_bounty-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -1110,6 +1130,16 @@
     "uid": "007f5ab54877838a"
   },
   {
+    "title": "Google Monorail XS-Search: $9,400 Timing Side-Channel",
+    "url": "https://masimshahzad.medium.com/google-monorail-xs-search-9-400-timing-side-channel-cb4d308e6509?source=rss------bug_bounty-5",
+    "summary": "How Luan Herrera chained a CSV export CSRF and column inflation to leak private Chromium bug paths via browser timing.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 18 Dec 2026 04:37:52",
+    "score": 9,
+    "uid": "ad06ccd36365b277"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Tue, 01 Dec 2026 09:14:19",
     "score": 6,
     "uid": "c5ab8be133dc064d"
-  },
-  {
-    "title": "AI-assisted bug hunting is changing triage before it changes the vulnerability count",
-    "url": "https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c",
-    "summary": "AI-assisted bug hunting is changing triage before it changes the vulnerability count GitHub paid $967,280 in bug bounties between January 1 and November 30, 2026, up from $756,278 for all of 2025. It received 4,100 submissions across its public and invite-only programs, more than double the prior year. GitHub attributes part of the change to more researchers and to AI reshaping vulnerability research. The operational consequence is already visible in submission quality rules and triage priorities. The largest single reward, $100,000, went to Wiz researchers for CVE-2026-3854. The flaw affected",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Sun, 13 Dec 2026 04:06:49",
-    "score": 6,
-    "uid": "03ba8045a4a8b50a"
-  },
-  {
-    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
-    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
-    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 15 Oct 2026 00:00:00",
-    "score": 5,
-    "uid": "1ddf1fafa8c86db5"
-  },
-  {
-    "title": "One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding",
-    "url": "https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty_writeup-5",
-    "summary": "A Bug Bounty Story About a Critical Exposure, Internal Cloud Infrastructure, and an Unexpected Ending.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Mon, 14 Dec 2026 22:28:23",
-    "score": 5,
-    "uid": "fc976fcf3c28b69f"
   }
 ]
