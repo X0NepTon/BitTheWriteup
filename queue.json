@@ -1,15 +1,5 @@
 [
   {
-    "title": "How an Unhandled Unicode Normalization Mismatch Led to a $5,000 Account Takeover",
-    "url": "https://medium.com/@t4nv1/how-an-unhandled-unicode-normalization-mismatch-led-to-a-5-000-account-takeover-acb4869c225f?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 16 Nov 2026 08:21:01",
-    "score": 11,
-    "uid": "e9fef596723515ff"
-  },
-  {
     "title": "P2 Broken Access Control Allowing Unauthorized Account Email Modification and Account Takeover",
     "url": "https://medium.com/@akashmotkar001/p2-broken-access-control-allowing-unauthorized-account-email-modification-and-account-takeover-dea75b86edf1?source=rss------bug_bounty-5",
     "summary": "Severity: P2 &#x2014; High Vulnerability Type: Broken Access Control / Account Takeover Bugcrowd VRT: Broken Access Control &#x2192; Privilege&#x2026;Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Mon, 14 Dec 2026 22:28:23",
     "score": 5,
     "uid": "fc976fcf3c28b69f"
+  },
+  {
+    "title": "How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations",
+    "url": "https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty_writeup-5",
+    "summary": "How weak authorization controls in a third-party messaging integration allowed unauthorized access to private user conversations.Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Sun, 13 Dec 2026 06:17:04",
+    "score": 5,
+    "uid": "e10305fcb156bc89"
   }
 ]
