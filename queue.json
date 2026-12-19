@@ -1,15 +1,5 @@
 [
   {
-    "title": "Facebook OAuth Account Takeover: The $44,250 Redirect",
-    "url": "https://masimshahzad.medium.com/facebook-oauth-account-takeover-the-44-250-redirect-9c6fa5b235ed?source=rss------bug_bounty-5",
-    "summary": "How a trusted Oculus login endpoint stopped guarding its redirects after a migration and let a first-party access token walk out the doorContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 18 Nov 2026 05:11:37",
-    "score": 11,
-    "uid": "4b3776e3f434c459"
-  },
-  {
     "title": "How a 1 MB Image Caused a Denial of Service",
     "url": "https://medium.com/@clocktower011/how-a-1-mb-image-caused-a-denial-of-service-dce8641fed79?source=rss------bug_bounty_writeup-5",
     "summary": "A technical breakdown of image decompression, resource exhaustion, and an availability vulnerability in a ticketing application.Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Sun, 13 Dec 2026 06:17:04",
     "score": 5,
     "uid": "e10305fcb156bc89"
+  },
+  {
+    "title": "How I Found a $500 Android Vulnerability Through Deep-Link Exploitation",
+    "url": "https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5",
+    "summary": "Investigating an Android application&#x2019;s deep-link functionality led me to discover a privacy vulnerability that earned a $500 bug bounty.Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Tue, 15 Dec 2026 08:22:02",
+    "score": 4,
+    "uid": "421c05482a92147d"
   }
 ]
