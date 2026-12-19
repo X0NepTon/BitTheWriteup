@@ -10,16 +10,6 @@
     "uid": "71b943c1c56216b4"
   },
   {
-    "title": "How I Discovered a Session Management Vulnerability That Could Lead to Account Takeover | By…",
-    "url": "https://samadhanshimple.medium.com/how-i-discovered-a-session-management-vulnerability-that-could-lead-to-account-takeover-by-887ba9f199de?source=rss------bug_bounty-5",
-    "summary": "While testing a web application during my bug bounty research, I came across an interesting weakness in its session management mechanism.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 21 Nov 2026 07:43:48",
-    "score": 11,
-    "uid": "8dc6b37da87e10b5"
-  },
-  {
     "title": "I built a free, open-source Burp Suite alternative with an AI agent inside",
     "url": "https://infosecwriteups.com/i-built-a-free-open-source-burp-suite-alternative-with-an-ai-agent-inside-9df89971f8c9?source=rss------bug_bounty-5",
     "summary": "If you&#x2019;ve done any web security testing, you&#x2019;ve used Burp Suite. It&#x2019;s the standard for good reason. But if you&#x2019;re on the free Community&#x2026;Continue reading on InfoSec Write-ups »",
@@ -1998,5 +1988,15 @@
     "published": "Tue, 15 Dec 2026 08:22:02",
     "score": 4,
     "uid": "421c05482a92147d"
+  },
+  {
+    "title": "Change One Number, See Someone Else's Data: How IDOR Works (and How to Stop It)",
+    "url": "https://dev.to/cyberthought/change-one-number-see-someone-elses-data-how-idor-works-and-how-to-stop-it-53d",
+    "summary": "Imagine you are logged into a shopping site and open your latest order. The address bar shows /api/orders/1001. Now change one digit — /api/orders/1002 — and suddenly you are reading another customer's name, address and purchase. No password was cracked. No malware was used. The server simply never asked the one question that matters: does this order belong to the person asking for it? That flaw is called IDOR — Insecure Direct Object Reference — and it is one of the most common ways real user data leaks from real websites. Why it happens Most apps check that you are logged in (authentication)",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Thu, 17 Dec 2026 06:38:26",
+    "score": 4,
+    "uid": "a399ad7c696aec9f"
   }
 ]
