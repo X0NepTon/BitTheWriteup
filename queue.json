@@ -10,16 +10,6 @@
     "uid": "71b943c1c56216b4"
   },
   {
-    "title": "HackerOne Account Takeover: The $20K Leaked Cookie",
-    "url": "https://masimshahzad.medium.com/hackerone-account-takeover-the-20k-leaked-cookie-4e97e094b7e7?source=rss------bug_bounty-5",
-    "summary": "A HackerOne analyst pasted a live session cookie into a report reply. A hacker reused it, saw customer reports, and earned $20,000Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 25 Nov 2026 05:06:33",
-    "score": 11,
-    "uid": "ba2c706f31bb085f"
-  },
-  {
     "title": "GitHub OAuth Bypass: The $25K HEAD Request",
     "url": "https://masimshahzad.medium.com/github-oauth-bypass-the-25k-head-request-e9a666059615?source=rss------bug_bounty-5",
     "summary": "Teddy Katz found GitHub&#x2019;s router treated HEAD like GET while its code treated it like POST, approving OAuth apps without a click. $25KContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Mon, 30 Nov 2026 15:41:06",
     "score": 3,
     "uid": "501381efffa226dd"
+  },
+  {
+    "title": "Scalable Vector Grief",
+    "url": "https://portswigger.net/research/scalable-vector-grief",
+    "summary": "I tested eight popular SVG sanitizers and bypassed six of them. In this post, I'll show you how a response header can run JavaScript in Firefox even when the response body is completely harmless XML.",
+    "source_id": "portswigger",
+    "source_name": "PortSwigger Research",
+    "published": "Tue, 27 Oct 2026 14:29:26",
+    "score": 3,
+    "uid": "5b81921bfa962d75"
   }
 ]
