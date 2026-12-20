@@ -10,16 +10,6 @@
     "uid": "71b943c1c56216b4"
   },
   {
-    "title": "How a JWT Algorithm Confusion Vulnerability Allowed a $4,500 Authentication Bypass",
-    "url": "https://medium.com/@t4nv1/how-a-jwt-algorithm-confusion-vulnerability-allowed-a-4-500-authentication-bypass-4710f1f46b44?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 22 Nov 2026 11:36:01",
-    "score": 11,
-    "uid": "01111421db19854e"
-  },
-  {
     "title": "HackerOne Account Takeover: The $20K Leaked Cookie",
     "url": "https://masimshahzad.medium.com/hackerone-account-takeover-the-20k-leaked-cookie-4e97e094b7e7?source=rss------bug_bounty-5",
     "summary": "A HackerOne analyst pasted a live session cookie into a report reply. A hacker reused it, saw customer reports, and earned $20,000Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Tue, 15 Dec 2026 23:38:41",
     "score": 4,
     "uid": "5164e375b61618a2"
+  },
+  {
+    "title": "The bug bounty website that tried to hack me",
+    "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+    "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover",
+    "source_id": "portswigger",
+    "source_name": "PortSwigger Research",
+    "published": "Mon, 30 Nov 2026 15:41:06",
+    "score": 3,
+    "uid": "501381efffa226dd"
   }
 ]
