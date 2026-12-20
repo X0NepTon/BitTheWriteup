@@ -1,5 +1,15 @@
 [
   {
+    "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
+    "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5",
+    "summary": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human.Continue reading on InfoSec Write-ups »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Sun, 20 Dec 2026 14:40:42",
+    "score": 12,
+    "uid": "866d660b6687c675"
+  },
+  {
     "title": "How a 1 MB Image Caused a Denial of Service",
     "url": "https://medium.com/@clocktower011/how-a-1-mb-image-caused-a-denial-of-service-dce8641fed79?source=rss------bug_bounty_writeup-5",
     "summary": "A technical breakdown of image decompression, resource exhaustion, and an availability vulnerability in a ticketing application.Continue reading on Medium »",
@@ -78,6 +88,16 @@
     "published": "Thu, 17 Dec 2026 10:59:34",
     "score": 11,
     "uid": "cf3ead6687733ed7"
+  },
+  {
+    "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
+    "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty-5",
+    "summary": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human.Continue reading on InfoSec Write-ups »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 20 Dec 2026 14:40:42",
+    "score": 11,
+    "uid": "5dbf0f88f6439517"
   },
   {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
@@ -278,6 +298,16 @@
     "published": "Thu, 17 Dec 2026 16:06:50",
     "score": 10,
     "uid": "53d789a3d1ae2597"
+  },
+  {
+    "title": "BrutJS: Find Every JavaScript File on Any Target Website!",
+    "url": "https://medium.com/@pentesterclubpvtltd/brutjs-find-every-javascript-file-on-any-target-website-7fc55a1a5ec2?source=rss------bug_bounty-5",
+    "summary": "Discover hidden JavaScript files, uncover exposed API endpoints, identify leaked secrets, and find source maps with one powerful&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 20 Dec 2026 15:32:09",
+    "score": 10,
+    "uid": "802100302dc40835"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1968,35 +1998,5 @@
     "published": "Thu, 17 Dec 2026 06:38:26",
     "score": 4,
     "uid": "a399ad7c696aec9f"
-  },
-  {
-    "title": "Stop Getting N/A: How to Write Triage-Ready Bug Bounty Reports That Get Paid",
-    "url": "https://dev.to/techtrainer20/stop-getting-na-how-to-write-triage-ready-bug-bounty-reports-that-get-paid-40n",
-    "summary": "நீங்கள் ஒரு முக்கியமான Vulnerability-ஐ கண்டுபிடித்தும், உங்கள் ரிப்போர்ட் \"N/A\" (Not Applicable) அல்லது \"Duplicate\" என்று க்ளோஸ் செய்யப்படுகிறதா? பல புதிய ஹேக்கர்கள் செய்யும் மிகப்பெரிய தவறு, ஒரு வலுவான Proof-of-Concept (PoC) இல்லாமல் வெறும் ஸ்கேனர் அவுட்புட்களை அப்படியே காப்பி-பேஸ்ட் செய்வதுதான். ஒரு ரிப்போர்ட் என்பது வெறும் மெயில் அல்ல; அது ஒரு பிசினஸ் டாக்குமெண்ட். Why Most Beginners Struggle With This பெரும்பாலான ரிப்போர்ட்கள் நிராகரிக்கப்பட முக்கிய காரணம், \"Context\" இல்லாததுதான். செக்யூரிட்டி டீமிற்கு உங்கள் ரிப்போர்ட் புரியவில்லை என்றால், அவர்கள் அதைத் தரம் குறைந்ததாகக் கருதி நிராகரிப்பா",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Tue, 15 Dec 2026 23:38:41",
-    "score": 4,
-    "uid": "5164e375b61618a2"
-  },
-  {
-    "title": "The bug bounty website that tried to hack me",
-    "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
-    "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover",
-    "source_id": "portswigger",
-    "source_name": "PortSwigger Research",
-    "published": "Mon, 30 Nov 2026 15:41:06",
-    "score": 3,
-    "uid": "501381efffa226dd"
-  },
-  {
-    "title": "Scalable Vector Grief",
-    "url": "https://portswigger.net/research/scalable-vector-grief",
-    "summary": "I tested eight popular SVG sanitizers and bypassed six of them. In this post, I'll show you how a response header can run JavaScript in Firefox even when the response body is completely harmless XML.",
-    "source_id": "portswigger",
-    "source_name": "PortSwigger Research",
-    "published": "Tue, 27 Oct 2026 14:29:26",
-    "score": 3,
-    "uid": "5b81921bfa962d75"
   }
 ]
