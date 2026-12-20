@@ -1,15 +1,5 @@
 [
   {
-    "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
-    "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty_writeup-5",
-    "summary": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human.Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Sun, 20 Dec 2026 14:40:42",
-    "score": 12,
-    "uid": "866d660b6687c675"
-  },
-  {
     "title": "How a 1 MB Image Caused a Denial of Service",
     "url": "https://medium.com/@clocktower011/how-a-1-mb-image-caused-a-denial-of-service-dce8641fed79?source=rss------bug_bounty_writeup-5",
     "summary": "A technical breakdown of image decompression, resource exhaustion, and an availability vulnerability in a ticketing application.Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 17 Dec 2026 06:38:26",
     "score": 4,
     "uid": "a399ad7c696aec9f"
+  },
+  {
+    "title": "Devlog 004: First real bug bounty target",
+    "url": "https://dev.to/perimprobe/devlog-004-first-real-bug-bounty-target-3n3i",
+    "summary": "After wiring the toolchain and adding a scope guardrail, I pointed perimprobe at a real program: Shopify's public HackerOne program. I checked their policy first. It does not ban automated scanning outright, but it restricts hands-on testing to stores you create yourself, and the wildcard scope includes third-party developer apps. So this run stayed passive plus light probing: enumeration, DNS, one GET per live host. No nuclei, no dirsearch, no port scan. Scope file was two lines: shopify.com and shop.com. What came back 26,479 subdomains from subfinder and friends. Only 90 resolved in DNS. 89",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 20 Dec 2026 19:03:54",
+    "score": 4,
+    "uid": "8cb0f00e394e42c0"
   }
 ]
