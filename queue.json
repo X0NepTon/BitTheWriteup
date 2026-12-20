@@ -10,16 +10,6 @@
     "uid": "71b943c1c56216b4"
   },
   {
-    "title": "I built a free, open-source Burp Suite alternative with an AI agent inside",
-    "url": "https://infosecwriteups.com/i-built-a-free-open-source-burp-suite-alternative-with-an-ai-agent-inside-9df89971f8c9?source=rss------bug_bounty-5",
-    "summary": "If you&#x2019;ve done any web security testing, you&#x2019;ve used Burp Suite. It&#x2019;s the standard for good reason. But if you&#x2019;re on the free Community&#x2026;Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 22 Nov 2026 03:50:01",
-    "score": 11,
-    "uid": "2c9313553348f0a7"
-  },
-  {
     "title": "How a JWT Algorithm Confusion Vulnerability Allowed a $4,500 Authentication Bypass",
     "url": "https://medium.com/@t4nv1/how-a-jwt-algorithm-confusion-vulnerability-allowed-a-4-500-authentication-bypass-4710f1f46b44?source=rss------bug_bounty-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 17 Dec 2026 06:38:26",
     "score": 4,
     "uid": "a399ad7c696aec9f"
+  },
+  {
+    "title": "Stop Getting N/A: How to Write Triage-Ready Bug Bounty Reports That Get Paid",
+    "url": "https://dev.to/techtrainer20/stop-getting-na-how-to-write-triage-ready-bug-bounty-reports-that-get-paid-40n",
+    "summary": "நீங்கள் ஒரு முக்கியமான Vulnerability-ஐ கண்டுபிடித்தும், உங்கள் ரிப்போர்ட் \"N/A\" (Not Applicable) அல்லது \"Duplicate\" என்று க்ளோஸ் செய்யப்படுகிறதா? பல புதிய ஹேக்கர்கள் செய்யும் மிகப்பெரிய தவறு, ஒரு வலுவான Proof-of-Concept (PoC) இல்லாமல் வெறும் ஸ்கேனர் அவுட்புட்களை அப்படியே காப்பி-பேஸ்ட் செய்வதுதான். ஒரு ரிப்போர்ட் என்பது வெறும் மெயில் அல்ல; அது ஒரு பிசினஸ் டாக்குமெண்ட். Why Most Beginners Struggle With This பெரும்பாலான ரிப்போர்ட்கள் நிராகரிக்கப்பட முக்கிய காரணம், \"Context\" இல்லாததுதான். செக்யூரிட்டி டீமிற்கு உங்கள் ரிப்போர்ட் புரியவில்லை என்றால், அவர்கள் அதைத் தரம் குறைந்ததாகக் கருதி நிராகரிப்பா",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Tue, 15 Dec 2026 23:38:41",
+    "score": 4,
+    "uid": "5164e375b61618a2"
   }
 ]
