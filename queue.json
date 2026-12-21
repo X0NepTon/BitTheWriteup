@@ -10,16 +10,6 @@
     "uid": "71b943c1c56216b4"
   },
   {
-    "title": "GitHub OAuth Bypass: The $25K HEAD Request",
-    "url": "https://masimshahzad.medium.com/github-oauth-bypass-the-25k-head-request-e9a666059615?source=rss------bug_bounty-5",
-    "summary": "Teddy Katz found GitHub&#x2019;s router treated HEAD like GET while its code treated it like POST, approving OAuth apps without a click. $25KContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 27 Nov 2026 05:17:48",
-    "score": 11,
-    "uid": "33c5df67fcab69f3"
-  },
-  {
     "title": "P3 Weak Password Policy Enforcement Through Direct API Requests",
     "url": "https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5",
     "summary": "Severity: P3 Medium Vulnerability Type: Improper Input Validation / Weak Authentication ControlsContinue reading on Medium »",
@@ -1968,6 +1958,16 @@
     "published": "Sun, 13 Dec 2026 06:17:04",
     "score": 5,
     "uid": "e10305fcb156bc89"
+  },
+  {
+    "title": "IDOR Vulnerabilities: How to Find Broken Access Control Before Attackers Do",
+    "url": "https://nitingavhane.medium.com/idor-vulnerabilities-how-to-find-broken-access-control-before-attackers-do-47f8b1b8c01b?source=rss------bug_bounty-5",
+    "summary": "My current IDOR testing method, six years after my first find &#x2014; including the API checks I used to miss.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 21 Dec 2026 03:31:01",
+    "score": 5,
+    "uid": "668265ed821960c1"
   },
   {
     "title": "How I Found a $500 Android Vulnerability Through Deep-Link Exploitation",
