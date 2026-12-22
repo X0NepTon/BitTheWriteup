@@ -80,6 +80,16 @@
     "uid": "5dbf0f88f6439517"
   },
   {
+    "title": "The Page IIS compiles for you",
+    "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5",
+    "summary": "An unauthenticated request made IIS compile source I controlled. Three hosts answered.Continue reading on OSINT Team »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 21 Dec 2026 21:35:22",
+    "score": 11,
+    "uid": "9ca3f955a5d55a28"
+  },
+  {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
     "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
     "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
@@ -288,6 +298,16 @@
     "published": "Sun, 20 Dec 2026 15:32:09",
     "score": 10,
     "uid": "802100302dc40835"
+  },
+  {
+    "title": "The Page IIS compiles for you",
+    "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty-5",
+    "summary": "An unauthenticated request made IIS compile source I controlled. Three hosts answered.Continue reading on OSINT Team »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 21 Dec 2026 21:35:22",
+    "score": 10,
+    "uid": "4e494d19c876208b"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1978,25 +1998,5 @@
     "published": "Mon, 21 Dec 2026 03:31:01",
     "score": 5,
     "uid": "668265ed821960c1"
-  },
-  {
-    "title": "How I Found a $500 Android Vulnerability Through Deep-Link Exploitation",
-    "url": "https://medium.com/@0x7Nulll/how-i-found-a-500-android-vulnerability-through-deep-link-exploitation-ff6947671959?source=rss------bug_bounty_writeup-5",
-    "summary": "Investigating an Android application&#x2019;s deep-link functionality led me to discover a privacy vulnerability that earned a $500 bug bounty.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Tue, 15 Dec 2026 08:22:02",
-    "score": 4,
-    "uid": "421c05482a92147d"
-  },
-  {
-    "title": "Change One Number, See Someone Else's Data: How IDOR Works (and How to Stop It)",
-    "url": "https://dev.to/cyberthought/change-one-number-see-someone-elses-data-how-idor-works-and-how-to-stop-it-53d",
-    "summary": "Imagine you are logged into a shopping site and open your latest order. The address bar shows /api/orders/1001. Now change one digit — /api/orders/1002 — and suddenly you are reading another customer's name, address and purchase. No password was cracked. No malware was used. The server simply never asked the one question that matters: does this order belong to the person asking for it? That flaw is called IDOR — Insecure Direct Object Reference — and it is one of the most common ways real user data leaks from real websites. Why it happens Most apps check that you are logged in (authentication)",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Thu, 17 Dec 2026 06:38:26",
-    "score": 4,
-    "uid": "a399ad7c696aec9f"
   }
 ]
