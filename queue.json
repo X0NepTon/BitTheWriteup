@@ -20,16 +20,6 @@
     "uid": "25bc3df501dd84ac"
   },
   {
-    "title": "A Valid Signature on the Wrong Person: The $100,000 “Sign in with Apple” Bug",
-    "url": "https://medium.com/@t4nv1/a-valid-signature-on-the-wrong-person-the-100-000-sign-in-with-apple-bug-6f67b803da7a?source=rss------bug_bounty-5",
-    "summary": "Why a cryptographically perfect token can still log an attacker into someone else&#x2019;s account, and what every OAuth/OIDC integrator should&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 29 Nov 2026 11:56:01",
-    "score": 11,
-    "uid": "077882a8e9856d76"
-  },
-  {
     "title": "ChatGPT Account Takeover: The Cache Rule That Kept Tokens",
     "url": "https://masimshahzad.medium.com/chatgpt-account-takeover-the-cache-rule-that-kept-tokens-1940de55a5cc?source=rss------bug_bounty-5",
     "summary": "OpenAI fixed one web cache deception bug in 2023. A year later, an encoded path made its CDN cache session tokens again, for a $6,500&#x2026;Continue reading on Medium »",
@@ -88,6 +78,26 @@
     "published": "Mon, 21 Dec 2026 21:35:22",
     "score": 11,
     "uid": "9ca3f955a5d55a28"
+  },
+  {
+    "title": "Uber Account Takeover: $10K Reset Token Leak",
+    "url": "https://masimshahzad.medium.com/uber-account-takeover-10k-reset-token-leak-7f071b6e1162?source=rss------bug_bounty-5",
+    "summary": "How a password reset response that carried the reset token let anyone with a user&#x2019;s email take over the account.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 22 Dec 2026 04:53:29",
+    "score": 11,
+    "uid": "27d04a6612484850"
+  },
+  {
+    "title": "Shopify Store Takeover: $15K Email Race Condition",
+    "url": "https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a?source=rss------bug_bounty-5",
+    "summary": "How a race between changing and confirming a partner email unlocked collaborator access to stores, and why the first fix was not the last.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 22 Dec 2026 04:48:59",
+    "score": 11,
+    "uid": "7e25c3dda85443e3"
   },
   {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
@@ -308,6 +318,16 @@
     "published": "Mon, 21 Dec 2026 21:35:22",
     "score": 10,
     "uid": "4e494d19c876208b"
+  },
+  {
+    "title": "HubSpot RCE: HubL Expression Language Injection",
+    "url": "https://masimshahzad.medium.com/hubspot-rce-hubl-expression-language-injection-1b85ce928421?source=rss------bug_bounty-5",
+    "summary": "How a customer-editable template language exposed Java reflection, and why blocking one method was only the first layer of the fix.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 22 Dec 2026 04:44:58",
+    "score": 10,
+    "uid": "32136e3c1ad914cc"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1068,6 +1088,16 @@
     "published": "Fri, 18 Dec 2026 04:37:52",
     "score": 9,
     "uid": "ad06ccd36365b277"
+  },
+  {
+    "title": "Authentication vs Authorization Bugs: The Flaws That Lead to Account Takeover",
+    "url": "https://nitingavhane.medium.com/authentication-vs-authorization-bugs-the-flaws-that-lead-to-account-takeover-ed36983c450c?source=rss------bug_bounty-5",
+    "summary": "Authentication is proving who you are. Authorization is what you are allowed to do. Weakness in either can end in account takeover.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 22 Dec 2026 03:31:01",
+    "score": 9,
+    "uid": "d3a71e98550d066d"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1968,35 +1998,5 @@
     "published": "Thu, 15 Oct 2026 00:00:00",
     "score": 5,
     "uid": "1ddf1fafa8c86db5"
-  },
-  {
-    "title": "One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding",
-    "url": "https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606?source=rss------bug_bounty_writeup-5",
-    "summary": "A Bug Bounty Story About a Critical Exposure, Internal Cloud Infrastructure, and an Unexpected Ending.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Mon, 14 Dec 2026 22:28:23",
-    "score": 5,
-    "uid": "fc976fcf3c28b69f"
-  },
-  {
-    "title": "How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations",
-    "url": "https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty_writeup-5",
-    "summary": "How weak authorization controls in a third-party messaging integration allowed unauthorized access to private user conversations.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Sun, 13 Dec 2026 06:17:04",
-    "score": 5,
-    "uid": "e10305fcb156bc89"
-  },
-  {
-    "title": "IDOR Vulnerabilities: How to Find Broken Access Control Before Attackers Do",
-    "url": "https://nitingavhane.medium.com/idor-vulnerabilities-how-to-find-broken-access-control-before-attackers-do-47f8b1b8c01b?source=rss------bug_bounty-5",
-    "summary": "My current IDOR testing method, six years after my first find &#x2014; including the API checks I used to miss.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 21 Dec 2026 03:31:01",
-    "score": 5,
-    "uid": "668265ed821960c1"
   }
 ]
