@@ -20,16 +20,6 @@
     "uid": "25bc3df501dd84ac"
   },
   {
-    "title": "ChatGPT Account Takeover: The Cache Rule That Kept Tokens",
-    "url": "https://masimshahzad.medium.com/chatgpt-account-takeover-the-cache-rule-that-kept-tokens-1940de55a5cc?source=rss------bug_bounty-5",
-    "summary": "OpenAI fixed one web cache deception bug in 2023. A year later, an encoded path made its CDN cache session tokens again, for a $6,500&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 01 Dec 2026 04:47:03",
-    "score": 11,
-    "uid": "e8c5cfd92d1b37b4"
-  },
-  {
     "title": "P3 Missing Rate Limiting on Authentication-Related API Endpoints",
     "url": "https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5",
     "summary": "Vulnerability Type: Insufficient Rate Limiting / Unrestricted Resource ConsumptionContinue reading on Medium »",
@@ -1428,6 +1418,16 @@
     "published": "Mon, 21 Dec 2026 18:12:22",
     "score": 8,
     "uid": "8221e5f8927b7195"
+  },
+  {
+    "title": "Chaining IDOR, Verb Tampering and XXE in HTB Web Attacks Skill Assessment",
+    "url": "https://medium.com/@anaselgyar767/chaining-idor-verb-tampering-and-xxe-web-attacks-skill-assessment-25d0a568f93d?source=rss------bug_bounty-5",
+    "summary": "A walkthrough of Web Attacks skill assessment from a broken user API to reading file system.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 22 Dec 2026 20:06:43",
+    "score": 8,
+    "uid": "44f83c49c549c0cd"
   },
   {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
