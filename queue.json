@@ -30,16 +30,6 @@
     "uid": "0430630e49ce16b3"
   },
   {
-    "title": "Google Auth Bypass to LFI: $13,337 on Production Servers",
-    "url": "https://masimshahzad.medium.com/google-auth-bypass-to-lfi-13-337-on-production-servers-d3d352852c50?source=rss------bug_bounty-5",
-    "summary": "Omar Espino turned an unrewarded debug-page finding on a Google subdomain into file reads on production machinesContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 14 Dec 2026 04:41:02",
-    "score": 11,
-    "uid": "3ca5f3b719439637"
-  },
-  {
     "title": "Eight Requests: Finding a Blind SQL Injection in NASA's GLOBE Staging Server",
     "url": "https://arjunjaincs.medium.com/eight-requests-finding-a-blind-sql-injection-in-nasas-globe-staging-server-2b4117355f3c?source=rss------bug_bounty-5",
     "summary": "A late-night story about a NASA staging host, a free CSRF token, and the blind SQL injection that ended with a Letter of Recognition.Continue reading on Medium »",
@@ -1848,6 +1838,16 @@
     "published": "Tue, 15 Dec 2026 15:30:59",
     "score": 7,
     "uid": "56fda164ae0d76d3"
+  },
+  {
+    "title": "CVE-2026–105519: The IIS Auth-Bypass That Shipped Alongside NemesIIS",
+    "url": "https://medium.com/@vigneshkumaroffsec/cve-2026-105519-the-iis-auth-bypass-that-shipped-alongside-nemesiis-f9f971523fe0?source=rss------bug_bounty-5",
+    "summary": "By Vignesh Kumar | Security ResearcherContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 23 Dec 2026 02:24:48",
+    "score": 7,
+    "uid": "739c5f6d71d8ae55"
   },
   {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
