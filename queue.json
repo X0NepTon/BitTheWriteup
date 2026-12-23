@@ -1,13 +1,13 @@
 [
   {
-    "title": "Yahoo Root SQL Injection: Double URL Decoding Flaw",
-    "url": "https://masimshahzad.medium.com/yahoo-root-sql-injection-double-url-decoding-flaw-726fc581cdb2?source=rss------bug_bounty-5",
-    "summary": "How stripping single quotes between two URL-decoding passes handed a legacy Yahoo stock endpoint over to root@localhost SQLi.Continue reading on Medium »",
+    "title": "From a Simple Login Page Bypass to Full Account Takeover: How Two Bugs Led to One Critical Finding",
+    "url": "https://medium.com/@Mohamed-Elsayed/from-a-simple-login-page-bypass-to-full-account-takeover-how-two-bugs-led-to-one-critical-finding-a9ca8838e63d?source=rss------bug_bounty-5",
+    "summary": "_____________&#x628;&#x633;&#x645; &#x627;&#x644;&#x644;&#x647; &#x627;&#x644;&#x631;&#x62D;&#x645;&#x646; &#x627;&#x644;&#x631;&#x62D;&#x64A;&#x645;______________Continue reading on Medium »",
     "source_id": "medium_bb",
     "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Dec 2026 04:48:01",
+    "published": "Wed, 23 Dec 2026 15:57:10",
     "score": 14,
-    "uid": "c3214430cd55bb5b"
+    "uid": "9a860b1f0a7080b0"
   },
   {
     "title": "From Password Reset to Account Takeover: The Ultimate Bug Bounty Checklist",
@@ -1440,6 +1440,16 @@
     "uid": "44f83c49c549c0cd"
   },
   {
+    "title": "How SSRF Works — and Why Your Server Should Never Trust a URL",
+    "url": "https://medium.com/@jackbug/how-ssrf-works-and-why-your-server-should-never-trust-a-url-497d46a97947?source=rss------bug_bounty-5",
+    "summary": "Server-side request forgery turns a helpful feature into an internal-network proxy. Here are the layered defences that stop it.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 23 Dec 2026 17:25:07",
+    "score": 8,
+    "uid": "b759bddac3b34cac"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1870,6 +1880,16 @@
     "uid": "739c5f6d71d8ae55"
   },
   {
+    "title": "How a Simple IDOR Earned Me My First Bug Bounty (€920)",
+    "url": "https://medium.com/@ercenmelih/how-a-simple-idor-earned-me-my-first-bug-bounty-920-4581fe8053a3?source=rss------bug_bounty-5",
+    "summary": "Target: Redacted Enterprise Career PortalContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 23 Dec 2026 14:07:51",
+    "score": 7,
+    "uid": "8631b35e679c8a71"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1978,25 +1998,5 @@
     "published": "Thu, 26 Nov 2026 15:11:37",
     "score": 6,
     "uid": "e95d70f08577d3ad"
-  },
-  {
-    "title": "Microsoft offers up to $100.000 for identifying critical security issues",
-    "url": "https://dev.to/hacksgr/microsoft-offers-up-to-100000-for-identifying-critical-security-issues-294j",
-    "summary": "Microsoft restructured its Azure and Identity bug bounty programs, integrating Entra ID into Identity and offering up to $100,000 for critical findings. The updated guidelines organize award tables by root cause, including code injection and auth issues. According to a company announcement on November 30, the program for identification systems now includes the Entra ID service. The maximum amount of $100.000 applies to selected, critical findings in this category. How the method of calculating fees is changing The most significant change is that the amount of the reward is now determined prima",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Tue, 01 Dec 2026 09:14:19",
-    "score": 6,
-    "uid": "c5ab8be133dc064d"
-  },
-  {
-    "title": "AI-assisted bug hunting is changing triage before it changes the vulnerability count",
-    "url": "https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c",
-    "summary": "AI-assisted bug hunting is changing triage before it changes the vulnerability count GitHub paid $967,280 in bug bounties between January 1 and November 30, 2026, up from $756,278 for all of 2025. It received 4,100 submissions across its public and invite-only programs, more than double the prior year. GitHub attributes part of the change to more researchers and to AI reshaping vulnerability research. The operational consequence is already visible in submission quality rules and triage priorities. The largest single reward, $100,000, went to Wiz researchers for CVE-2026-3854. The flaw affected",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Sun, 13 Dec 2026 04:06:49",
-    "score": 6,
-    "uid": "03ba8045a4a8b50a"
   }
 ]
