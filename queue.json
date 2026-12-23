@@ -1,15 +1,5 @@
 [
   {
-    "title": "From a Simple Login Page Bypass to Full Account Takeover: How Two Bugs Led to One Critical Finding",
-    "url": "https://medium.com/@Mohamed-Elsayed/from-a-simple-login-page-bypass-to-full-account-takeover-how-two-bugs-led-to-one-critical-finding-a9ca8838e63d?source=rss------bug_bounty-5",
-    "summary": "_____________&#x628;&#x633;&#x645; &#x627;&#x644;&#x644;&#x647; &#x627;&#x644;&#x631;&#x62D;&#x645;&#x646; &#x627;&#x644;&#x631;&#x62D;&#x64A;&#x645;______________Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Dec 2026 15:57:10",
-    "score": 14,
-    "uid": "9a860b1f0a7080b0"
-  },
-  {
     "title": "From Password Reset to Account Takeover: The Ultimate Bug Bounty Checklist",
     "url": "https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54?source=rss------bug_bounty-5",
     "summary": "From basic to Advanced password reset vulnerabilities, real-world scenarios and practical examples, all in one comprehensive guide.Continue reading on InfoSec Write-ups »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 26 Nov 2026 15:11:37",
     "score": 6,
     "uid": "e95d70f08577d3ad"
+  },
+  {
+    "title": "AI-assisted bug hunting is changing triage before it changes the vulnerability count",
+    "url": "https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c",
+    "summary": "AI-assisted bug hunting is changing triage before it changes the vulnerability count GitHub paid $967,280 in bug bounties between January 1 and November 30, 2026, up from $756,278 for all of 2025. It received 4,100 submissions across its public and invite-only programs, more than double the prior year. GitHub attributes part of the change to more researchers and to AI reshaping vulnerability research. The operational consequence is already visible in submission quality rules and triage priorities. The largest single reward, $100,000, went to Wiz researchers for CVE-2026-3854. The flaw affected",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 13 Dec 2026 04:06:49",
+    "score": 6,
+    "uid": "03ba8045a4a8b50a"
   }
 ]
