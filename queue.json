@@ -30,16 +30,6 @@
     "uid": "0430630e49ce16b3"
   },
   {
-    "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
-    "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty-5",
-    "summary": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human.Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 20 Dec 2026 14:40:42",
-    "score": 11,
-    "uid": "5dbf0f88f6439517"
-  },
-  {
     "title": "The Page IIS compiles for you",
     "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5",
     "summary": "An unauthenticated request made IIS compile source I controlled. Three hosts answered.Continue reading on OSINT Team »",
@@ -1938,6 +1928,16 @@
     "published": "Thu, 24 Dec 2026 11:06:47",
     "score": 7,
     "uid": "3e71d33b05ee3b45"
+  },
+  {
+    "title": "How to Detect SQL Injection and Assess Database Exposure",
+    "url": "https://gentilsecurity.medium.com/how-to-detect-sql-injection-and-assess-database-exposure-7ed3d6486dd1?source=rss------bug_bounty-5",
+    "summary": "Learn how SQLMap automates SQL injection testing, identifies database technologies, and helps security researchers assess database&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 22:09:10",
+    "score": 7,
+    "uid": "76e9786490f761a0"
   },
   {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
