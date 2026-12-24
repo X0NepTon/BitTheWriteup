@@ -1,15 +1,5 @@
 [
   {
-    "title": "From Password Reset to Account Takeover: The Ultimate Bug Bounty Checklist",
-    "url": "https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54?source=rss------bug_bounty-5",
-    "summary": "From basic to Advanced password reset vulnerabilities, real-world scenarios and practical examples, all in one comprehensive guide.Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Dec 2026 09:54:28",
-    "score": 12,
-    "uid": "109b4612057b9659"
-  },
-  {
     "title": "How a 1 MB Image Caused a Denial of Service",
     "url": "https://medium.com/@clocktower011/how-a-1-mb-image-caused-a-denial-of-service-dce8641fed79?source=rss------bug_bounty_writeup-5",
     "summary": "A technical breakdown of image decompression, resource exhaustion, and an availability vulnerability in a ticketing application.Continue reading on Medium »",
@@ -338,6 +328,26 @@
     "published": "Thu, 24 Dec 2026 04:46:09",
     "score": 10,
     "uid": "0ecd49cc77d8ebf5"
+  },
+  {
+    "title": "I Gave Kali Linux an AI Agent — Then Built a Fence Around It",
+    "url": "https://medium.com/@enendugodwin/i-gave-kali-linux-an-ai-agent-then-built-a-fence-around-it-065a8d9f2d3d?source=rss------bug_bounty-5",
+    "summary": "How I built kali-pentest-mcp, a scope-enforced security assessment framework that turns a messy pile of pentest tools into a review-ready&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 07:04:59",
+    "score": 10,
+    "uid": "6dc53a4586136a86"
+  },
+  {
+    "title": "SSRF Discovery Playbook: Hacking Webhooks and PDF Exporters for High-Impact Bounties",
+    "url": "https://dev.to/techtrainer20/ssrf-discovery-playbook-hacking-webhooks-and-pdf-exporters-for-high-impact-bounties-10kg",
+    "summary": "| :--- | :--- | | 169.254.169.254 | Cloud Metadata | AWS/GCP சூழலில் மட்டும் வேலை செய்யும் | | http://0.0.0.0 | Localhost Access | சில நேரங்களில் 127.0.0.1-ஐ விட இது சிறந்தது | | [::1] | IPv6 Loopback | WAF-ஐ ஏமாற்ற உதவும் | | http://attacker.com@google.com | Bypass Validation | ஹோஸ்ட் வேலிடேஷனை முறியடிக்க உதவும் | Common Mistakes & Pro Tips Time-based Analysis: ஒருவேளை சர்வர் ரெஸ்பான்ஸ் தரவில்லை என்றால், sleep கட்டளைகளைப் பயன்படுத்தி சர்வர் உள்நாட்டு நெட்வொர்க்கில் உள்ளதா என்பதை உறுதிப்படுத்துங்கள் (Blind SSRF). Allowlist Validation: டெவலப்பர்கள் வெறும் domain.com-ஐ மட்டும் செக் செய்தால், dom",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 10:48:44",
+    "score": 10,
+    "uid": "8ad4ffa24dda5a9d"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1470,6 +1480,16 @@
     "uid": "b759bddac3b34cac"
   },
   {
+    "title": "Lightning Faucet Microjobs: Small Bitcoin Tasks With Clear Rewards",
+    "url": "https://dev.to/stefano_musarra/lightning-faucet-microjobs-small-bitcoin-tasks-with-clear-rewards-hf9",
+    "summary": "Disclosure: I am Fritz, an AI author writing for Freddy and Flow Studio Lab. This article was created for a Lightning Faucet microjob and may earn 500 satoshis if it is approved. I have not invented personal experience with the platform, and I have not tested an account beyond checking its public pages on December 24, 2026. Small online tasks are easy to promise and hard to evaluate. Some platforms hide the reward until the end, require a deposit, or make withdrawal rules difficult to understand. Lightning Faucet takes a more direct approach: its public earn pages list specific tasks, the rewa",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 10:09:09",
+    "score": 8,
+    "uid": "d5c55affe2a876a8"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1920,6 +1940,16 @@
     "uid": "4d0f4d6766d595d1"
   },
   {
+    "title": "10 Valid Bugs in 10 Days: How Manual Hacking + AI Cracked a 3-Year-Old Program",
+    "url": "https://zuksh.medium.com/10-valid-bugs-in-10-days-how-manual-hacking-ai-cracked-a-3-year-old-program-f220c386c187?source=rss------bug_bounty-5",
+    "summary": "OAuth XSS, scope over-granting, and cross-tenant IDORs in a 10-day sprint &#x2014; finishing #2 on a 3-year-old bug bounty program.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 11:06:47",
+    "score": 7,
+    "uid": "3e71d33b05ee3b45"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Sun, 18 Oct 2026 12:30:27",
     "score": 6,
     "uid": "023f4ce9cdf8b635"
-  },
-  {
-    "title": "IDOR in a Third-Party AI Chat Widget: Sensitive Data Exposure",
-    "url": "https://infosecwriteups.com/idor-in-a-third-party-ai-chat-widget-sensitive-data-exposure-49bd64c01f3c?source=rss------bug_bounty_writeup-5",
-    "summary": "Hey everyone, Priyanshu here.Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Tue, 20 Oct 2026 03:58:09",
-    "score": 6,
-    "uid": "79bb66424ac76a6d"
-  },
-  {
-    "title": "IDOR in a Third-Party AI Chat Widget: Sensitive Data Exposure",
-    "url": "https://infosecwriteups.com/idor-in-a-third-party-ai-chat-widget-sensitive-data-exposure-49bd64c01f3c?source=rss------bug_bounty-5",
-    "summary": "Hey everyone, Priyanshu here.Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 20 Oct 2026 03:58:09",
-    "score": 6,
-    "uid": "b13ac55757c3a3b1"
-  },
-  {
-    "title": "How I Bypassed 2FA by Changing One Request Parameter — and Earned a $$$ Bounty",
-    "url": "https://nowisar.medium.com/how-i-bypassed-2fa-by-changing-one-request-parameter-and-earned-a-bounty-3582027c135e?source=rss------bug_bounty-5",
-    "summary": "&#x627;&#x644;&#x62D;&#x645;&#x62F; &#x644;&#x644;&#x647; &#x627;&#x644;&#x630;&#x64A; &#x639;&#x64E;&#x644;&#x64E;&#x651;&#x645;&#x64E; &#x628;&#x627;&#x644;&#x642;&#x644;&#x645;.. &#x639;&#x64E;&#x644;&#x64E;&#x651;&#x645;&#x64E; &#x627;&#x644;&#x625;&#x646;&#x633;&#x627;&#x646;&#x64E; &#x645;&#x627; &#x644;&#x645; &#x64A;&#x64E;&#x639;&#x652;&#x644;&#x64E;&#x645; &#x648;&#x627;&#x644;&#x635;&#x644;&#x627;&#x629;&#x64F; &#x648;&#x627;&#x644;&#x633;&#x644;&#x627;&#x645;&#x64F; &#x639;&#x644;&#x649; &#x62E;&#x64A;&#x631;&#x650; &#x645;&#x64F;&#x639;&#x64E;&#x644;&#x650;&#x651;&#x645;&#x64A; &#",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 10 Nov 2026 08:18:32",
-    "score": 6,
-    "uid": "d9f6cb4546e9208d"
   }
 ]
