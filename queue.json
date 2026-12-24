@@ -30,16 +30,6 @@
     "uid": "0430630e49ce16b3"
   },
   {
-    "title": "Eight Requests: Finding a Blind SQL Injection in NASA's GLOBE Staging Server",
-    "url": "https://arjunjaincs.medium.com/eight-requests-finding-a-blind-sql-injection-in-nasas-globe-staging-server-2b4117355f3c?source=rss------bug_bounty-5",
-    "summary": "A late-night story about a NASA staging host, a free CSRF token, and the blind SQL injection that ended with a Letter of Recognition.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 17 Dec 2026 10:59:34",
-    "score": 11,
-    "uid": "cf3ead6687733ed7"
-  },
-  {
     "title": "Xalgorix: the AI pentester that has to prove a bug before it reports it",
     "url": "https://infosecwriteups.com/xalgorix-the-ai-pentester-that-has-to-prove-a-bug-before-it-reports-it-6aea64af801b?source=rss------bug_bounty-5",
     "summary": "How the open-source engine works, what its reports look like, where Xalgorix Cloud fits, and where it still needs a human.Continue reading on InfoSec Write-ups »",
@@ -1998,5 +1988,15 @@
     "published": "Sun, 18 Oct 2026 12:30:27",
     "score": 6,
     "uid": "023f4ce9cdf8b635"
+  },
+  {
+    "title": "Hacking with AI: How to prevent your AI from going rogue",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
+    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 19 Nov 2026 00:00:00",
+    "score": 6,
+    "uid": "36cee909776fc3e7"
   }
 ]
