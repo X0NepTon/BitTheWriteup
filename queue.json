@@ -320,6 +320,26 @@
     "uid": "32136e3c1ad914cc"
   },
   {
+    "title": "PlayStation Now RCE: Local WebSocket Origin Flaw",
+    "url": "https://masimshahzad.medium.com/playstation-now-rce-local-websocket-origin-flaw-f5939a12db7e?source=rss------bug_bounty-5",
+    "summary": "How a local WebSocket server that skipped Origin checks let any website run code on a PC running PlayStation Now.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 04:49:17",
+    "score": 10,
+    "uid": "9c7e8223b09343b0"
+  },
+  {
+    "title": "Dropbox SSRF: $27K URL Parser Confusion Flaw",
+    "url": "https://masimshahzad.medium.com/dropbox-ssrf-27k-url-parser-confusion-flaw-02fa84ac68e4?source=rss------bug_bounty-5",
+    "summary": "How two URL parsers that disagreed about a backslash let a branded-sharing logo fetch read internal Dropbox endpoints.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 04:46:09",
+    "score": 10,
+    "uid": "0ecd49cc77d8ebf5"
+  },
+  {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
     "url": "https://medium.com/@rdennisius/catatan-tentang-penetrasi-keamanan-sistem-oracle-identity-manager-di-u-s-c7bfb97e37fe?source=rss------bug_bounty_writeup-5",
     "summary": "Bagian 1: Anatomi Celah &#x2014; Dua Kelemahan yang DirangkaiContinue reading on Medium »",
@@ -1088,6 +1108,16 @@
     "published": "Tue, 22 Dec 2026 03:31:01",
     "score": 9,
     "uid": "d3a71e98550d066d"
+  },
+  {
+    "title": "GitLab Privilege Escalation: $12K Project Template Flaw",
+    "url": "https://masimshahzad.medium.com/gitlab-privilege-escalation-12k-project-template-flaw-4213970e100b?source=rss------bug_bounty-5",
+    "summary": "How custom project templates copied private repositories, confidential issues, and merge requests into an attacker&#x2019;s project.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 24 Dec 2026 04:52:26",
+    "score": 9,
+    "uid": "42df6dbdcbfd7086"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1880,6 +1910,16 @@
     "uid": "8631b35e679c8a71"
   },
   {
+    "title": "Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out",
+    "url": "https://z-cypher1337.medium.com/dead-on-arrival-my-first-sql-injection-was-hiding-in-the-subdomains-everyone-filters-out-8a3f63c08580?source=rss------bug_bounty-5",
+    "summary": "Everyone keeps the hosts that answer and throws the rest away. I did the opposite, and a login form that every scanner had written off&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 23 Dec 2026 23:55:38",
+    "score": 7,
+    "uid": "4d0f4d6766d595d1"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1958,45 +1998,5 @@
     "published": "Tue, 10 Nov 2026 08:18:32",
     "score": 6,
     "uid": "d9f6cb4546e9208d"
-  },
-  {
-    "title": "Twitter Privacy Bypass: Hidden Accounts Found by Email",
-    "url": "https://masimshahzad.medium.com/twitter-privacy-bypass-hidden-accounts-found-by-email-3d822e6961aa?source=rss------bug_bounty-5",
-    "summary": "How a login-flow duplicate check ignored discoverability settings and mapped phone numbers and emails to accounts, for a $5,040 bountyContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 18 Nov 2026 05:04:48",
-    "score": 6,
-    "uid": "dcced80cc874aebb"
-  },
-  {
-    "title": "Hacking with AI: How to prevent your AI from going rogue",
-    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
-    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 19 Nov 2026 00:00:00",
-    "score": 6,
-    "uid": "36cee909776fc3e7"
-  },
-  {
-    "title": "Subdomain takeover: the CNAME that outlived the thing it pointed at",
-    "url": "https://pingerahmed.medium.com/subdomain-takeover-the-cname-that-outlived-the-thing-it-pointed-at-6f7de6c1a7ba?source=rss------bug_bounty-5",
-    "summary": "You spin up a project on a hosting platform, point status.example.comContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 26 Nov 2026 15:11:37",
-    "score": 6,
-    "uid": "e95d70f08577d3ad"
-  },
-  {
-    "title": "AI-assisted bug hunting is changing triage before it changes the vulnerability count",
-    "url": "https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c",
-    "summary": "AI-assisted bug hunting is changing triage before it changes the vulnerability count GitHub paid $967,280 in bug bounties between January 1 and November 30, 2026, up from $756,278 for all of 2025. It received 4,100 submissions across its public and invite-only programs, more than double the prior year. GitHub attributes part of the change to more researchers and to AI reshaping vulnerability research. The operational consequence is already visible in submission quality rules and triage priorities. The largest single reward, $100,000, went to Wiz researchers for CVE-2026-3854. The flaw affected",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Sun, 13 Dec 2026 04:06:49",
-    "score": 6,
-    "uid": "03ba8045a4a8b50a"
   }
 ]
