@@ -60,6 +60,16 @@
     "uid": "b3573918a33f9414"
   },
   {
+    "title": "Advanced Authentication Bypass Detection",
+    "url": "https://medium.com/@shadyfarouk1986/advanced-authentication-bypass-detection-a3b8199a2b75?source=rss------bug_bounty-5",
+    "summary": "TL;DR. Authentication bypass means reaching an identity or a protected state without presenting valid credentials for it. The high-value&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 15:00:11",
+    "score": 11,
+    "uid": "8194d1d3a998a351"
+  },
+  {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
     "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
     "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
@@ -328,6 +338,16 @@
     "published": "Thu, 24 Dec 2026 10:48:44",
     "score": 10,
     "uid": "8ad4ffa24dda5a9d"
+  },
+  {
+    "title": "Advanced Information Disclosure Detection",
+    "url": "https://medium.com/@shadyfarouk1986/advanced-information-disclosure-detection-633b28c82e1d?source=rss------bug_bounty-5",
+    "summary": "TL;DR. Information disclosure is the app handing out data, source, secrets, or internal detail it shouldn&#x2019;t. On its own it can be low&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 15:10:20",
+    "score": 10,
+    "uid": "ebc9c9954e9f9f8e"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1118,6 +1138,16 @@
     "published": "Fri, 25 Dec 2026 04:45:33",
     "score": 9,
     "uid": "9e7036d1528ed273"
+  },
+  {
+    "title": "Advanced IDOR Detection: Finding Broken Object-Level Authorization",
+    "url": "https://medium.com/@shadyfarouk1986/advanced-idor-detection-finding-broken-object-level-authorization-1a9913ee5e2a?source=rss------bug_bounty-5",
+    "summary": "TL;DR. Insecure Direct Object Reference (IDOR) is still one of the highest-yield bug classes in bug bounty because authorization is hard&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 14:56:23",
+    "score": 9,
+    "uid": "5bb687ca5833eed5"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
@@ -1968,35 +1998,5 @@
     "published": "Fri, 25 Dec 2026 03:31:02",
     "score": 7,
     "uid": "9b70ec074ae6a737"
-  },
-  {
-    "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
-    "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
-    "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 09 Oct 2026 18:07:57",
-    "score": 6,
-    "uid": "8fdd05fb7a9778f3"
-  },
-  {
-    "title": "My First Bug Bounty: How I Found Leaked Credentials in NASA’s Git History",
-    "url": "https://infosecwriteups.com/my-first-bug-bounty-how-i-found-leaked-credentials-in-nasas-git-history-785316ba7eb8?source=rss------bug_bounty-5",
-    "summary": "Hardcoded secrets, CI/CD supply chains, and a lesson in writing reports that actually get triaged.Continue reading on InfoSec Write-ups »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 11 Oct 2026 09:01:24",
-    "score": 6,
-    "uid": "cbe0f9e0d09e48dc"
-  },
-  {
-    "title": "Cross-Account JavaScript Execution in Basecamp's Fizzy: How Pirikara Chained Five Quiet Bugs Into a One-Click Token Theft — Analysis & Lessons",
-    "url": "https://dev.to/iamfaizanakhtar/cross-account-javascript-execution-in-basecamps-fizzy-how-pirikara-chained-five-quiet-bugs-into-a-3p23",
-    "summary": "Original research by Pirikara — read the full writeup here: https://hackerone.com/reports/3943339 · Researcher's profile: https://hackerone.com/pirikara Analysis by Faizan Akhtar. One link. One click. A stranger's browser quietly mints an API token — and hands it to you. That is the shape of the finding independent researcher Pirikara disclosed against Basecamp's Fizzy application in early October 2026 (HackerOne report #3943339), rated CVSS 8.7 High. What makes it worth studying is not a single clever payload but the architecture of the attack: five small, individually unremarkable weaknesses",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Tue, 13 Oct 2026 06:57:49",
-    "score": 6,
-    "uid": "faa96e11e7e3eeb0"
   }
 ]
