@@ -40,16 +40,6 @@
     "uid": "9ca3f955a5d55a28"
   },
   {
-    "title": "Shopify Store Takeover: $15K Email Race Condition",
-    "url": "https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a?source=rss------bug_bounty-5",
-    "summary": "How a race between changing and confirming a partner email unlocked collaborator access to stores, and why the first fix was not the last.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 22 Dec 2026 04:48:59",
-    "score": 11,
-    "uid": "7e25c3dda85443e3"
-  },
-  {
     "title": "Slack SAML Auth Bypass: $3K Confused Deputy Flaw",
     "url": "https://masimshahzad.medium.com/slack-saml-auth-bypass-3k-confused-deputy-flaw-f5846dbf5c07?source=rss------bug_bounty-5",
     "summary": "How missing AudienceRestriction and expiry checks let an expired GitHub SAML assertion log straight into Slack.Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Fri, 25 Dec 2026 03:31:02",
     "score": 7,
     "uid": "9b70ec074ae6a737"
+  },
+  {
+    "title": "Hacking with AI: How to prevent your AI from going rogue",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
+    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 19 Nov 2026 00:00:00",
+    "score": 6,
+    "uid": "36cee909776fc3e7"
   }
 ]
