@@ -40,16 +40,6 @@
     "uid": "9ca3f955a5d55a28"
   },
   {
-    "title": "Uber Account Takeover: $10K Reset Token Leak",
-    "url": "https://masimshahzad.medium.com/uber-account-takeover-10k-reset-token-leak-7f071b6e1162?source=rss------bug_bounty-5",
-    "summary": "How a password reset response that carried the reset token let anyone with a user&#x2019;s email take over the account.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 22 Dec 2026 04:53:29",
-    "score": 11,
-    "uid": "27d04a6612484850"
-  },
-  {
     "title": "Shopify Store Takeover: $15K Email Race Condition",
     "url": "https://masimshahzad.medium.com/shopify-store-takeover-15k-email-race-condition-046f5295d44a?source=rss------bug_bounty-5",
     "summary": "How a race between changing and confirming a partner email unlocked collaborator access to stores, and why the first fix was not the last.Continue reading on Medium »",
@@ -1488,6 +1478,16 @@
     "published": "Thu, 24 Dec 2026 10:09:09",
     "score": 8,
     "uid": "d5c55affe2a876a8"
+  },
+  {
+    "title": "Google Cloud SSRF: Stealing OAuth Tokens via GET",
+    "url": "https://masimshahzad.medium.com/google-cloud-ssrf-stealing-oauth-tokens-via-get-37f55048d780?source=rss------bug_bounty-5",
+    "summary": "How an unvalidated Stackdriver Debug URL parameter forwarded users&#x2019; GitHub, GitLab, and Bitbucket tokens to any host.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 04:49:15",
+    "score": 8,
+    "uid": "76eee34731095f65"
   },
   {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
