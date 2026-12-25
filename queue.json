@@ -60,6 +60,16 @@
     "uid": "7e25c3dda85443e3"
   },
   {
+    "title": "Slack SAML Auth Bypass: $3K Confused Deputy Flaw",
+    "url": "https://masimshahzad.medium.com/slack-saml-auth-bypass-3k-confused-deputy-flaw-f5846dbf5c07?source=rss------bug_bounty-5",
+    "summary": "How missing AudienceRestriction and expiry checks let an expired GitHub SAML assertion log straight into Slack.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 04:41:49",
+    "score": 11,
+    "uid": "b3573918a33f9414"
+  },
+  {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
     "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
     "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
@@ -1110,6 +1120,16 @@
     "uid": "42df6dbdcbfd7086"
   },
   {
+    "title": "HackerOne Account Takeover via SCIM Provisioning",
+    "url": "https://masimshahzad.medium.com/hackerone-account-takeover-via-scim-provisioning-8639ca78d73f?source=rss------bug_bounty-5",
+    "summary": "How a username-versus-email split during Okta SCIM sync let a verified domain hijack external HackerOne accounts.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 04:45:33",
+    "score": 9,
+    "uid": "9e7036d1528ed273"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1940,6 +1960,16 @@
     "uid": "76e9786490f761a0"
   },
   {
+    "title": "SQL Injection Still Works: Modern Detection Techniques for Web Pentesters",
+    "url": "https://nitingavhane.medium.com/sql-injection-still-works-modern-detection-techniques-for-web-pentesters-3f7017e46ce0?source=rss------bug_bounty-5",
+    "summary": "ORMs and WAFs did not kill SQL injection. Here is where it hides now and how I detect it safely.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 25 Dec 2026 03:31:02",
+    "score": 7,
+    "uid": "9b70ec074ae6a737"
+  },
+  {
     "title": "From CSPT to DOM XSS: Chaining an Open Redirect with Malicious JSON",
     "url": "https://medium.com/@AstroKrypTech/from-cspt-to-dom-xss-chaining-an-open-redirect-with-malicious-json-71a58c462c2a?source=rss------bug_bounty-5",
     "summary": "Bonus: A webhook.site alternative for security testingContinue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Tue, 13 Oct 2026 06:57:49",
     "score": 6,
     "uid": "faa96e11e7e3eeb0"
-  },
-  {
-    "title": "$9,800 for Sending the Same Parameter Twice: An HTTP Parameter Pollution Story That Bypassed a…",
-    "url": "https://medium.com/@t4nv1/9-800-for-sending-the-same-parameter-twice-an-http-parameter-pollution-story-that-bypassed-a-4fe6c3e15209?source=rss------bug_bounty-5",
-    "summary": "I want to start with something that surprised me when I got back into bug hunting seriously this year: the 2026 bounty landscape has&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 18 Oct 2026 06:21:01",
-    "score": 6,
-    "uid": "c969a69e8bb72746"
-  },
-  {
-    "title": "The Open Redirect Hunter’s Guide: How URL Path Manipulation Leads to Critical Security Risks | by…",
-    "url": "https://samadhanshimple.medium.com/the-open-redirect-hunters-guide-how-url-path-manipulation-leads-to-critical-security-risks-by-6525c4eb0aea?source=rss------bug_bounty-5",
-    "summary": "During a web application security assessment, I investigated how an application handled unusual URL paths and whether its redirect logic&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 18 Oct 2026 12:30:27",
-    "score": 6,
-    "uid": "023f4ce9cdf8b635"
-  },
-  {
-    "title": "Hacking with AI: How to prevent your AI from going rogue",
-    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
-    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 19 Nov 2026 00:00:00",
-    "score": 6,
-    "uid": "36cee909776fc3e7"
   }
 ]
