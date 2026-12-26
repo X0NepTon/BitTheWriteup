@@ -1510,6 +1510,16 @@
     "uid": "76eee34731095f65"
   },
   {
+    "title": "From 401 to Critical IDOR Without Payload or type one code",
+    "url": "https://medium.com/@zodiak0x6/from-401-to-critical-idor-without-payload-or-type-one-code-4554024e2207?source=rss------bug_bounty-5",
+    "summary": "&#x628;&#x633;&#x645; &#x627;&#x644;&#x644;&#x647; &#x627;&#x644;&#x631;&#x62D;&#x645;&#x646; &#x627;&#x644;&#x631;&#x62D;&#x64A;&#x645; &#x648;&#x64E;&#x623;&#x64E;&#x646; &#x644;&#x651;&#x64E;&#x64A;&#x652;&#x633;&#x64E; &#x644;&#x650;&#x644;&#x652;&#x625;&#x650;&#x646;&#x633;&#x64E;&#x627;&#x646;&#x650; &#x625;&#x650;&#x644;&#x651;&#x64E;&#x627; &#x645;&#x64E;&#x627; &#x633;&#x64E;&#x639;&#x64E;&#x649;&#x670; &#x648;&#x64E;&#x623;&#x64E;&#x646;&#x651;&#x64E; &#x633;&#x64E;&#x639;&#x652;&#x64A;&#x64E;&#x647;&#x64F; &#x633;&#x64E;&#x648;&#x652;&#x641;&#x64E; &#x64A;&#x64F;&#x631;&#x64E;&#x649",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 26 Dec 2026 20:34:03",
+    "score": 8,
+    "uid": "15a39a5dff563452"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Fri, 25 Dec 2026 03:31:02",
     "score": 7,
     "uid": "9b70ec074ae6a737"
-  },
-  {
-    "title": "From HTML Injection to Privilege Escalation",
-    "url": "https://medium.com/@omerasraan/from-html-injection-to-privilege-escalation-9cc2f03030cb?source=rss------bug_bounty-5",
-    "summary": "&#x628;&#x633;&#x645; &#x627;&#x644;&#x644;&#x647; &#x627;&#x644;&#x631;&#x62D;&#x645;&#x646; &#x627;&#x644;&#x631;&#x62D;&#x64A;&#x645;&#x60C; &#x627;&#x644;&#x644;&#x647;&#x645; &#x635;&#x644; &#x648;&#x633;&#x644;&#x645; &#x648;&#x632;&#x62F; &#x648;&#x628;&#x627;&#x631;&#x643; &#x639;&#x644;&#x649; &#x633;&#x64A;&#x62F;&#x646;&#x627; &#x645;&#x62D;&#x645;&#x62F; &#x648;&#x639;&#x644;&#x649; &#x622;&#x644;&#x647; &#x648;&#x635;&#x62D;&#x628;&#x647; &#x648;&#x633;&#x644;&#x645;.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 26 Dec 2026 08:58:22",
-    "score": 7,
-    "uid": "be373c2a385a1976"
   }
 ]
