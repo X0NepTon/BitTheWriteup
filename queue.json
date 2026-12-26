@@ -40,16 +40,6 @@
     "uid": "9ca3f955a5d55a28"
   },
   {
-    "title": "Advanced Authentication Bypass Detection",
-    "url": "https://medium.com/@shadyfarouk1986/advanced-authentication-bypass-detection-a3b8199a2b75?source=rss------bug_bounty-5",
-    "summary": "TL;DR. Authentication bypass means reaching an identity or a protected state without presenting valid credentials for it. The high-value&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 25 Dec 2026 15:00:11",
-    "score": 11,
-    "uid": "8194d1d3a998a351"
-  },
-  {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
     "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
     "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
@@ -1140,6 +1130,16 @@
     "uid": "5bb687ca5833eed5"
   },
   {
+    "title": "How to Test JWT Authentication for the Mistakes That Still Lead to Account Takeover",
+    "url": "https://systemweakness.com/how-to-test-jwt-authentication-for-the-mistakes-that-still-lead-to-account-takeover-953929f24e58?source=rss------bug_bounty-5",
+    "summary": "The alg none trick is mostly gone, but weak secrets, key confusion and missing expiry checks keep showing up in real reports.Continue reading on System Weakness »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 26 Dec 2026 08:26:01",
+    "score": 9,
+    "uid": "99d2e1991fc5495e"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1990,13 +1990,13 @@
     "uid": "9b70ec074ae6a737"
   },
   {
-    "title": "Hacking with AI: How to prevent your AI from going rogue",
-    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
-    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 19 Nov 2026 00:00:00",
-    "score": 6,
-    "uid": "36cee909776fc3e7"
+    "title": "From HTML Injection to Privilege Escalation",
+    "url": "https://medium.com/@omerasraan/from-html-injection-to-privilege-escalation-9cc2f03030cb?source=rss------bug_bounty-5",
+    "summary": "&#x628;&#x633;&#x645; &#x627;&#x644;&#x644;&#x647; &#x627;&#x644;&#x631;&#x62D;&#x645;&#x646; &#x627;&#x644;&#x631;&#x62D;&#x64A;&#x645;&#x60C; &#x627;&#x644;&#x644;&#x647;&#x645; &#x635;&#x644; &#x648;&#x633;&#x644;&#x645; &#x648;&#x632;&#x62F; &#x648;&#x628;&#x627;&#x631;&#x643; &#x639;&#x644;&#x649; &#x633;&#x64A;&#x62F;&#x646;&#x627; &#x645;&#x62D;&#x645;&#x62F; &#x648;&#x639;&#x644;&#x649; &#x622;&#x644;&#x647; &#x648;&#x635;&#x62D;&#x628;&#x647; &#x648;&#x633;&#x644;&#x645;.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 26 Dec 2026 08:58:22",
+    "score": 7,
+    "uid": "be373c2a385a1976"
   }
 ]
