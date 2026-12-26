@@ -40,16 +40,6 @@
     "uid": "9ca3f955a5d55a28"
   },
   {
-    "title": "Slack SAML Auth Bypass: $3K Confused Deputy Flaw",
-    "url": "https://masimshahzad.medium.com/slack-saml-auth-bypass-3k-confused-deputy-flaw-f5846dbf5c07?source=rss------bug_bounty-5",
-    "summary": "How missing AudienceRestriction and expiry checks let an expired GitHub SAML assertion log straight into Slack.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 25 Dec 2026 04:41:49",
-    "score": 11,
-    "uid": "b3573918a33f9414"
-  },
-  {
     "title": "Advanced Authentication Bypass Detection",
     "url": "https://medium.com/@shadyfarouk1986/advanced-authentication-bypass-detection-a3b8199a2b75?source=rss------bug_bounty-5",
     "summary": "TL;DR. Authentication bypass means reaching an identity or a protected state without presenting valid credentials for it. The high-value&#x2026;Continue reading on Medium »",
@@ -338,6 +328,16 @@
     "published": "Fri, 25 Dec 2026 15:10:20",
     "score": 10,
     "uid": "ebc9c9954e9f9f8e"
+  },
+  {
+    "title": "Anthropic’s AI Scanner Is Now Your Competition in Open Source",
+    "url": "https://meetcyber.net/anthropics-ai-scanner-is-now-your-competition-in-open-source-8e61234acc80?source=rss------bug_bounty-5",
+    "summary": "In two months OSS Scanner sent 85,077 reports, 84% with a patch, and enrolled maintainers fixed 21,337 issues; Anthropic&#x2019;s own data shows&#x2026;Continue reading on MeetCyber »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 26 Dec 2026 04:07:11",
+    "score": 10,
+    "uid": "8ec99c10c5fa736f"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
