@@ -1,15 +1,5 @@
 [
   {
-    "title": "P3 Missing Rate Limiting on Authentication-Related API Endpoints",
-    "url": "https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5",
-    "summary": "Vulnerability Type: Insufficient Rate Limiting / Unrestricted Resource ConsumptionContinue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Wed, 02 Dec 2026 07:30:13",
-    "score": 11,
-    "uid": "0430630e49ce16b3"
-  },
-  {
     "title": "The Page IIS compiles for you",
     "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5",
     "summary": "An unauthenticated request made IIS compile source I controlled. Three hosts answered.Continue reading on OSINT Team »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 15 Oct 2026 00:00:00",
     "score": 5,
     "uid": "1ddf1fafa8c86db5"
+  },
+  {
+    "title": "Two Vulnerabilities, Two Attack Surfaces: A Deep Dive into CVE-2026-156565 and CVE-2026-156566",
+    "url": "https://medium.com/@sunnyjha62679/two-vulnerabilities-two-attack-surfaces-a-deep-dive-into-cve-2026-156565-and-cve-2026-156566-ae2c31756c16?source=rss------bug_bounty-5",
+    "summary": "How Stored Cross-Site Scripting and DNS Rebinding Can Expose Sensitive Data &#x2014; A Security Researcher&apos;s PerspectiveContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 27 Dec 2026 14:05:34",
+    "score": 5,
+    "uid": "59d19c63782cc1ea"
   }
 ]
