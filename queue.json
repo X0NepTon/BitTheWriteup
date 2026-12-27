@@ -1,15 +1,5 @@
 [
   {
-    "title": "The Page IIS compiles for you",
-    "url": "https://osintteam.blog/the-page-iis-compiles-for-you-a01992026ff0?source=rss------bug_bounty_writeup-5",
-    "summary": "An unauthenticated request made IIS compile source I controlled. Three hosts answered.Continue reading on OSINT Team »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Mon, 21 Dec 2026 21:35:22",
-    "score": 11,
-    "uid": "9ca3f955a5d55a28"
-  },
-  {
     "title": "Before the CVE: Reading Release Notes Like an Auditor",
     "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
     "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
@@ -1110,6 +1100,36 @@
     "uid": "99d2e1991fc5495e"
   },
   {
+    "title": "One Click Was Enough: From Reflected XSS to Account Takeover",
+    "url": "https://medium.com/@mohammadnavidatayee/one-click-was-enough-from-reflected-xss-to-account-takeover-297daf6bb58f?source=rss------bug_bounty-5",
+    "summary": "How a small reflected XSS in a payment page became a full account takeover with one clickContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 27 Dec 2026 18:52:46",
+    "score": 9,
+    "uid": "3879d24e0e7535d4"
+  },
+  {
+    "title": "Men Claude’ga 8 ta haqiqiy dasturiy xatolik hisobotini berdim.",
+    "url": "https://medium.com/@cyberstudy/men-claudega-8-ta-haqiqiy-dasturiy-xatolik-hisobotini-berdim-522d8a0a78bf?source=rss------bug_bounty-5",
+    "summary": "Dasturiy ta&#x2019;minotda xatolik paydo bo&#x2018;lganda, dasturchi oldida doim bir xil savol turadi: &#xAB;Muammoni qidirishni nimadan boshlash kerak?&#xBB;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 27 Dec 2026 15:57:16",
+    "score": 9,
+    "uid": "3cc91851ac73b75a"
+  },
+  {
+    "title": "Legal Requirements for External Website Security Testing: United States and Europe",
+    "url": "https://dev.to/uhaz/legal-requirements-for-external-website-security-testing-united-states-and-europe-lg2",
+    "summary": "Penetration Testing, Bug Bounty Programs, Vulnerability Disclosure Policies, and Regulatory Compliance Introduction Website security has become an important responsibility for organizations operating in the digital economy. Websites and web applications routinely process personal information, financial transactions, business records, authentication credentials, and other sensitive data. A security vulnerability can expose these assets to unauthorized access, data theft, service disruption, and financial losses. External security testing provides organizations with an independent perspective on",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Sun, 27 Dec 2026 16:59:34",
+    "score": 9,
+    "uid": "3507e7ad99aecf6f"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1978,25 +1998,5 @@
     "published": "Thu, 19 Nov 2026 00:00:00",
     "score": 6,
     "uid": "36cee909776fc3e7"
-  },
-  {
-    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
-    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
-    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 15 Oct 2026 00:00:00",
-    "score": 5,
-    "uid": "1ddf1fafa8c86db5"
-  },
-  {
-    "title": "Two Vulnerabilities, Two Attack Surfaces: A Deep Dive into CVE-2026-156565 and CVE-2026-156566",
-    "url": "https://medium.com/@sunnyjha62679/two-vulnerabilities-two-attack-surfaces-a-deep-dive-into-cve-2026-156565-and-cve-2026-156566-ae2c31756c16?source=rss------bug_bounty-5",
-    "summary": "How Stored Cross-Site Scripting and DNS Rebinding Can Expose Sensitive Data &#x2014; A Security Researcher&apos;s PerspectiveContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 27 Dec 2026 14:05:34",
-    "score": 5,
-    "uid": "59d19c63782cc1ea"
   }
 ]
