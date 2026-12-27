@@ -1,15 +1,5 @@
 [
   {
-    "title": "P3 Weak Password Policy Enforcement Through Direct API Requests",
-    "url": "https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5",
-    "summary": "Severity: P3 Medium Vulnerability Type: Improper Input Validation / Weak Authentication ControlsContinue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Sat, 28 Nov 2026 08:10:42",
-    "score": 11,
-    "uid": "25bc3df501dd84ac"
-  },
-  {
     "title": "P3 Missing Rate Limiting on Authentication-Related API Endpoints",
     "url": "https://medium.com/@akashmotkar001/p3-missing-rate-limiting-on-authentication-related-api-endpoints-637aa72bb28e?source=rss------bug_bounty_writeup-5",
     "summary": "Vulnerability Type: Insufficient Rate Limiting / Unrestricted Resource ConsumptionContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 19 Nov 2026 00:00:00",
     "score": 6,
     "uid": "36cee909776fc3e7"
+  },
+  {
+    "title": "What ID verification changes mean for public bug bounty programs at Intigriti",
+    "url": "https://www.intigriti.com/blog/business-insights/what-id-verification-changes-mean-for-public-bug-bounty-programs-at-intigriti",
+    "summary": "Across the bug bounty ecosystem, providers are moving ID verification on platforms earlier in the researcher journey. This is an industry-wide change. ID verification was historically a payout requirement, but it has now shifted to a submission requirement for programs that offer monetary rewards. Researchers who have completed ID verification tend to produce a higher signal ratio than researchers who have not. Moving verification before submission introduces friction at the point where platform…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 15 Oct 2026 00:00:00",
+    "score": 5,
+    "uid": "1ddf1fafa8c86db5"
   }
 ]
