@@ -1,15 +1,5 @@
 [
   {
-    "title": "How a 1 MB Image Caused a Denial of Service",
-    "url": "https://medium.com/@clocktower011/how-a-1-mb-image-caused-a-denial-of-service-dce8641fed79?source=rss------bug_bounty_writeup-5",
-    "summary": "A technical breakdown of image decompression, resource exhaustion, and an availability vulnerability in a ticketing application.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Fri, 20 Nov 2026 21:12:05",
-    "score": 11,
-    "uid": "71b943c1c56216b4"
-  },
-  {
     "title": "P3 Weak Password Policy Enforcement Through Direct API Requests",
     "url": "https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty_writeup-5",
     "summary": "Severity: P3 Medium Vulnerability Type: Improper Input Validation / Weak Authentication ControlsContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Fri, 25 Dec 2026 03:31:02",
     "score": 7,
     "uid": "9b70ec074ae6a737"
+  },
+  {
+    "title": "Hacking with AI: How to prevent your AI from going rogue",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
+    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 19 Nov 2026 00:00:00",
+    "score": 6,
+    "uid": "36cee909776fc3e7"
   }
 ]
