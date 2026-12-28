@@ -1,15 +1,5 @@
 [
   {
-    "title": "Before the CVE: Reading Release Notes Like an Auditor",
-    "url": "https://dev.to/aaannvv/before-the-cve-reading-release-notes-like-an-auditor-5c09",
-    "summary": "Most vulnerability hunters I know watch CVE feeds. That's fine, but here's the thing: every CVE was preceded by a commit, a tag, and usually a release note — often weeks before the advisory goes public. If you read release notes first, you're not racing the crowd. You're racing the CVE assigner. I've been auditing open-source Java middleware for a while — message brokers, frameworks, admin consoles — and release notes have become my single highest-signal feed. Not Twitter, not CVE/NVD. Release notes. Here's my working set of signals. Signal 1: \"Added authentication for X\" — new security code i",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Tue, 17 Nov 2026 02:56:06",
-    "score": 10,
-    "uid": "070ed1eea81701e7"
-  },
-  {
     "title": "SSRF Filters Bypass Using Redirects",
     "url": "https://osintteam.blog/ssrf-filters-bypass-using-redirects-007fe0151bac?source=rss------bug_bounty-5",
     "summary": "Read this and this report. What similarities do you see? Both are SSRF vulnerabilities. Both had filters in place that were bypassed using&#x2026;Continue reading on OSINT Team »",
@@ -1128,6 +1118,16 @@
     "published": "Sun, 27 Dec 2026 16:59:34",
     "score": 9,
     "uid": "3507e7ad99aecf6f"
+  },
+  {
+    "title": "The Manager Who Became Admin: Chaining a Stored XSS, a CSRF Bypass, and a CSP Gap into Full Org…",
+    "url": "https://medium.com/@tr0j3n155/the-manager-who-became-admin-chaining-a-stored-xss-a-csrf-bypass-and-a-csp-gap-into-full-org-01ef1e00b8b9?source=rss------bug_bounty-5",
+    "summary": "&#x627;&#x644;&#x652;&#x62D;&#x64E;&#x645;&#x652;&#x62F;&#x64F; &#x644;&#x650;&#x644;&#x651;&#x64E;&#x647;&#x650; &#x627;&#x644;&#x651;&#x64E;&#x630;&#x650;&#x64A; &#x647;&#x64E;&#x62F;&#x64E;&#x627;&#x646;&#x64E;&#x627; &#x644;&#x650;&#x647;&#x64E;&#x630;&#x64E;&#x627;&#x60C; &#x648;&#x64E;&#x645;&#x64E;&#x627; &#x643;&#x64F;&#x646;&#x651;&#x64E;&#x627; &#x644;&#x650;&#x646;&#x64E;&#x647;&#x652;&#x62A;&#x64E;&#x62F;&#x650;&#x64A;&#x64E; &#x644;&#x64E;&#x648;&#x652;&#x644;&#x64E;&#x627; &#x623;&#x64E;&#x646;&#x652; &#x647;&#x64E;&#x62F;&#x64E;&#x627;&#x646;&#x64E;&#x627; &#x627;&#x644;&#x644;&",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sun, 27 Dec 2026 21:27:36",
+    "score": 9,
+    "uid": "c49989b13260cacb"
   },
   {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
