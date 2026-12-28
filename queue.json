@@ -100,16 +100,6 @@
     "uid": "f330387fccfa5e75"
   },
   {
-    "title": "I Built a 23-Module Automated Recon Framework for Bug Bounty Hunting (Open Source)",
-    "url": "https://dev.to/sai_vishwaa/i-built-a-23-module-automated-recon-framework-for-bug-bounty-hunting-open-source-3kc8",
-    "summary": "SaiRecon: I Built a 23-Module Automated Recon Framework for Bug Bounty Hunting (Open Source) If you do bug bounty hunting or penetration testing, you know the pain. Before you even touch a vulnerability, you spend hours — sometimes days — running the same tools in the same order. Subfinder for subdomains. httpx to find what's alive. naabu for ports. Katana for URLs. WhatWeb for tech stack. Then you stitch all the outputs together manually in a text file, hoping you didn't miss anything. I got tired of it. So I built SaiRecon. What is SaiRecon? SaiRecon is an open-source, Python-based automated",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Mon, 30 Nov 2026 06:50:36",
-    "score": 10,
-    "uid": "fc888e4fdebb5138"
-  },
-  {
     "title": "Chain low-severity findings into one report that gets fixed",
     "url": "https://dev.to/rockyyy/chain-low-severity-findings-into-one-report-that-gets-fixed-4f61",
     "summary": "A scanner flags a reflected parameter as low. A separate finding says an image-fetching feature accepts arbitrary URLs, also low. Each ticket gets triaged on its own and each one ages in the backlog. The problem is not the findings. It is how they were reported. Why separate low findings get ignored Severity is usually scored per issue. That is correct for the issue and misleading for the system. Two lows that combine into account takeover or internal access are not two lows. Nobody can see that unless the report shows it. Build the chain on paper first Take your list of findings and, for each",
@@ -1988,6 +1978,16 @@
     "published": "Fri, 25 Dec 2026 03:31:02",
     "score": 7,
     "uid": "9b70ec074ae6a737"
+  },
+  {
+    "title": "Snapchat IDOR: $15K Spotlight Deletion Flaw",
+    "url": "https://masimshahzad.medium.com/snapchat-idor-15k-spotlight-deletion-flaw-8452a59a5bd0?source=rss------bug_bounty-5",
+    "summary": "How a delete request that trusted a client-supplied video ID let any user remove anyone else&#x2019;s Spotlight post.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 28 Dec 2026 04:47:03",
+    "score": 7,
+    "uid": "8b9cf84f85e7cbf2"
   },
   {
     "title": "Hacking with AI: How to prevent your AI from going rogue",
