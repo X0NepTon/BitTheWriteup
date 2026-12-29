@@ -1,13 +1,13 @@
 [
   {
-    "title": "Flickr Account Takeover: Critical Identity Mapping Flaw",
-    "url": "https://masimshahzad.medium.com/flickr-account-takeover-critical-identity-mapping-flaw-4067b0c0ce97?source=rss------bug_bounty-5",
-    "summary": "When an identity provider and the application disagree about which user is signing in.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 29 Dec 2026 04:51:08",
+    "title": "Blind SSRF via HTTP Redirects: Bypassing Ingestion IP Filters to Probe OCI Metadata",
+    "url": "https://infosecwriteups.com/blind-ssrf-via-http-redirects-bypassing-ingestion-ip-filters-to-probe-oci-metadata-937ee49a77ad?source=rss------bug_bounty_writeup-5",
+    "summary": "Blind SSRF in a private program on HackerOneContinue reading on InfoSec Write-ups »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Tue, 29 Dec 2026 16:14:46",
     "score": 12,
-    "uid": "c4c4c73b789ce591"
+    "uid": "47d7edc88a07e71f"
   },
   {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
@@ -308,6 +308,16 @@
     "published": "Mon, 28 Dec 2026 23:18:48",
     "score": 10,
     "uid": "590cccf24676e161"
+  },
+  {
+    "title": "Halo2Shell: One Anonymous Ticket Took Over the Help Desk Server",
+    "url": "https://medium.com/@vedanthore/halo2shell-one-anonymous-ticket-took-over-the-help-desk-server-2983d3231de3?source=rss------bug_bounty-5",
+    "summary": "A public no-login exploit forced Halo to take hosted HaloPSA offline - and self-hosted servers were being hit within a day.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 29 Dec 2026 13:01:04",
+    "score": 10,
+    "uid": "a3fdf47b6f149ace"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1160,6 +1170,16 @@
     "uid": "c49989b13260cacb"
   },
   {
+    "title": "Authentication Bypass Explained: Authentication Bypass via Flawed State Machine — PortSwigger Lab…",
+    "url": "https://medium.com/@majid.404.pk/authentication-bypass-explained-authentication-bypass-via-flawed-state-machine-portswigger-lab-89d1f3fa8079?source=rss------bug_bounty-5",
+    "summary": "Platform: PortSwigger Web Security Academy Category: Business Logic Difficulty: Practitioner Status: &#x2705; SolvedContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 29 Dec 2026 15:07:10",
+    "score": 9,
+    "uid": "154ffe31b1ab5bb9"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1558,6 +1578,16 @@
     "published": "Mon, 28 Dec 2026 18:46:01",
     "score": 8,
     "uid": "f51fbacbeaf60ffe"
+  },
+  {
+    "title": "The Server Will Fetch It for You: My SSRF Playbook",
+    "url": "https://thexssrat.medium.com/the-server-will-fetch-it-for-you-my-ssrf-playbook-188457778b61?source=rss------bug_bounty-5",
+    "summary": "How I go from &#x201C;it loaded my URL&#x201D; to a finding that somebody wants to pay for.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 29 Dec 2026 16:01:03",
+    "score": 8,
+    "uid": "328a4ad67a57ae12"
   },
   {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
@@ -1968,35 +1998,5 @@
     "published": "Thu, 10 Dec 2026 12:36:20",
     "score": 7,
     "uid": "19390e81bd9ad1ec"
-  },
-  {
-    "title": "Local Privilege Escalation in CyberGhost VPN for macOS",
-    "url": "https://medium.com/@diego.caridei/local-privilege-escalation-in-cyberghost-vpn-for-macos-d11f8e2e3743?source=rss------bug_bounty-5",
-    "summary": "Background: privileged helpers and the authentication problemContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 15 Dec 2026 15:30:59",
-    "score": 7,
-    "uid": "56fda164ae0d76d3"
-  },
-  {
-    "title": "CVE-2026–105519: The IIS Auth-Bypass That Shipped Alongside NemesIIS",
-    "url": "https://medium.com/@vigneshkumaroffsec/cve-2026-105519-the-iis-auth-bypass-that-shipped-alongside-nemesiis-f9f971523fe0?source=rss------bug_bounty-5",
-    "summary": "By Vignesh Kumar | Security ResearcherContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Dec 2026 02:24:48",
-    "score": 7,
-    "uid": "739c5f6d71d8ae55"
-  },
-  {
-    "title": "How a Simple IDOR Earned Me My First Bug Bounty (€920)",
-    "url": "https://medium.com/@ercenmelih/how-a-simple-idor-earned-me-my-first-bug-bounty-920-4581fe8053a3?source=rss------bug_bounty-5",
-    "summary": "Target: Redacted Enterprise Career PortalContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Dec 2026 14:07:51",
-    "score": 7,
-    "uid": "8631b35e679c8a71"
   }
 ]
