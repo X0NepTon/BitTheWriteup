@@ -1,5 +1,15 @@
 [
   {
+    "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
+    "url": "https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Mon, 28 Dec 2026 23:18:48",
+    "score": 11,
+    "uid": "306979eb375d0614"
+  },
+  {
     "title": "SSRF Filters Bypass Using Redirects",
     "url": "https://osintteam.blog/ssrf-filters-bypass-using-redirects-007fe0151bac?source=rss------bug_bounty-5",
     "summary": "Read this and this report. What similarities do you see? Both are SSRF vulnerabilities. Both had filters in place that were bypassed using&#x2026;Continue reading on OSINT Team »",
@@ -278,6 +288,16 @@
     "published": "Mon, 28 Dec 2026 08:47:00",
     "score": 10,
     "uid": "2d669ef3e44db755"
+  },
+  {
+    "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
+    "url": "https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 28 Dec 2026 23:18:48",
+    "score": 10,
+    "uid": "590cccf24676e161"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1520,6 +1540,16 @@
     "uid": "8a634ea505223fcb"
   },
   {
+    "title": "How to Find and Prove SSRF in Cloud Apps Step by Step",
+    "url": "https://systemweakness.com/how-to-find-and-prove-ssrf-in-cloud-apps-step-by-step-7b986317b074?source=rss------bug_bounty-5",
+    "summary": "Server-side request forgery turns a harmless URL field into a path to cloud metadata, and IMDSv2 only closes part of that door.Continue reading on System Weakness »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Mon, 28 Dec 2026 18:46:01",
+    "score": 8,
+    "uid": "f51fbacbeaf60ffe"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1968,35 +1998,5 @@
     "published": "Wed, 23 Dec 2026 23:55:38",
     "score": 7,
     "uid": "4d0f4d6766d595d1"
-  },
-  {
-    "title": "10 Valid Bugs in 10 Days: How Manual Hacking + AI Cracked a 3-Year-Old Program",
-    "url": "https://zuksh.medium.com/10-valid-bugs-in-10-days-how-manual-hacking-ai-cracked-a-3-year-old-program-f220c386c187?source=rss------bug_bounty-5",
-    "summary": "OAuth XSS, scope over-granting, and cross-tenant IDORs in a 10-day sprint &#x2014; finishing #2 on a 3-year-old bug bounty program.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 24 Dec 2026 11:06:47",
-    "score": 7,
-    "uid": "3e71d33b05ee3b45"
-  },
-  {
-    "title": "How to Detect SQL Injection and Assess Database Exposure",
-    "url": "https://gentilsecurity.medium.com/how-to-detect-sql-injection-and-assess-database-exposure-7ed3d6486dd1?source=rss------bug_bounty-5",
-    "summary": "Learn how SQLMap automates SQL injection testing, identifies database technologies, and helps security researchers assess database&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 24 Dec 2026 22:09:10",
-    "score": 7,
-    "uid": "76e9786490f761a0"
-  },
-  {
-    "title": "SQL Injection Still Works: Modern Detection Techniques for Web Pentesters",
-    "url": "https://nitingavhane.medium.com/sql-injection-still-works-modern-detection-techniques-for-web-pentesters-3f7017e46ce0?source=rss------bug_bounty-5",
-    "summary": "ORMs and WAFs did not kill SQL injection. Here is where it hides now and how I detect it safely.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 25 Dec 2026 03:31:02",
-    "score": 7,
-    "uid": "9b70ec074ae6a737"
   }
 ]
