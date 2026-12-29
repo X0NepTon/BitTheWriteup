@@ -1,5 +1,15 @@
 [
   {
+    "title": "Flickr Account Takeover: Critical Identity Mapping Flaw",
+    "url": "https://masimshahzad.medium.com/flickr-account-takeover-critical-identity-mapping-flaw-4067b0c0ce97?source=rss------bug_bounty-5",
+    "summary": "When an identity provider and the application disagree about which user is signing in.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Tue, 29 Dec 2026 04:51:08",
+    "score": 12,
+    "uid": "c4c4c73b789ce591"
+  },
+  {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
     "url": "https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Wed, 23 Dec 2026 14:07:51",
     "score": 7,
     "uid": "8631b35e679c8a71"
-  },
-  {
-    "title": "Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out",
-    "url": "https://z-cypher1337.medium.com/dead-on-arrival-my-first-sql-injection-was-hiding-in-the-subdomains-everyone-filters-out-8a3f63c08580?source=rss------bug_bounty-5",
-    "summary": "Everyone keeps the hosts that answer and throws the rest away. I did the opposite, and a login form that every scanner had written off&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 23 Dec 2026 23:55:38",
-    "score": 7,
-    "uid": "4d0f4d6766d595d1"
   }
 ]
