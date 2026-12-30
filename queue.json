@@ -1,15 +1,5 @@
 [
   {
-    "title": "Blind SSRF via HTTP Redirects: Bypassing Ingestion IP Filters to Probe OCI Metadata",
-    "url": "https://infosecwriteups.com/blind-ssrf-via-http-redirects-bypassing-ingestion-ip-filters-to-probe-oci-metadata-937ee49a77ad?source=rss------bug_bounty_writeup-5",
-    "summary": "Blind SSRF in a private program on HackerOneContinue reading on InfoSec Write-ups »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Tue, 29 Dec 2026 16:14:46",
-    "score": 12,
-    "uid": "47d7edc88a07e71f"
-  },
-  {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
     "url": "https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Thu, 10 Dec 2026 12:36:20",
     "score": 7,
     "uid": "19390e81bd9ad1ec"
+  },
+  {
+    "title": "Hacking with AI: How to prevent your AI from going rogue",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
+    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 19 Nov 2026 00:00:00",
+    "score": 6,
+    "uid": "36cee909776fc3e7"
   }
 ]
