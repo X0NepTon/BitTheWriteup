@@ -1,5 +1,15 @@
 [
   {
+    "title": "From a File Write to Full RCE: A Bug Chain Writeup",
+    "url": "https://zoidsec.medium.com/from-a-file-write-to-full-rce-a-bug-chain-writeup-1977406710e8?source=rss------bug_bounty-5",
+    "summary": "How this one startedContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 01:39:02",
+    "score": 14,
+    "uid": "2827b794955a2fb6"
+  },
+  {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
     "url": "https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -308,6 +318,16 @@
     "published": "Tue, 29 Dec 2026 13:01:04",
     "score": 10,
     "uid": "a3fdf47b6f149ace"
+  },
+  {
+    "title": "I Reported Bugs in 30+ MCP Servers With vetto. Google, Meta, Microsoft and SAP Were on my List.",
+    "url": "https://medium.com/@mustafaelsabahy/i-reported-bugs-in-30-mcp-servers-with-vetto-google-meta-microsoft-and-sap-were-on-my-list-ad8607b7a201?source=rss------bug_bounty-5",
+    "summary": "One line. No sign-up. No AI tokens. Open source. Here is what my QA tool found, and what the teams wrote back.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 02:19:07",
+    "score": 10,
+    "uid": "49da85287bd6647d"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1170,6 +1190,26 @@
     "uid": "154ffe31b1ab5bb9"
   },
   {
+    "title": "Roblox Account Takeover Risk From an Abandoned Subdomain",
+    "url": "https://masimshahzad.medium.com/roblox-account-takeover-risk-from-an-abandoned-subdomain-04ebf02907c3?source=rss------bug_bounty-5",
+    "summary": "A forgotten DNS record left a trusted web address available to someone outside the company.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 04:46:27",
+    "score": 9,
+    "uid": "3f92f447a4b3d9e6"
+  },
+  {
+    "title": "JWT Security Mistakes: How Broken Tokens Lead to Authentication Bypass",
+    "url": "https://nitingavhane.medium.com/jwt-security-mistakes-how-broken-tokens-lead-to-authentication-bypass-b45af32cd427?source=rss------bug_bounty-5",
+    "summary": "A JWT is only as safe as its signature check. Here are the six mistakes I test for first.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 03:31:01",
+    "score": 9,
+    "uid": "f38173cc1b079d6d"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1958,45 +1998,5 @@
     "published": "Sun, 06 Dec 2026 13:55:50",
     "score": 7,
     "uid": "a76bf170948e4fc1"
-  },
-  {
-    "title": "SQL Injection in a Windows Application Exposing Millions of Records",
-    "url": "https://medium.com/@dreadpacket/sql-injection-in-a-windows-application-exposing-millions-of-records-3814dda58b27?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Mon, 07 Dec 2026 13:09:23",
-    "score": 7,
-    "uid": "141c6c0ea1af069d"
-  },
-  {
-    "title": "How I Found My First Paid Bug ($250 IDOR): A Lesson in Persistence",
-    "url": "https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty_writeup-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Thu, 10 Dec 2026 12:36:20",
-    "score": 7,
-    "uid": "c9060ad79d027bd4"
-  },
-  {
-    "title": "How I Found My First Paid Bug ($250 IDOR): A Lesson in Persistence",
-    "url": "https://medium.com/@mohamedamineelguezdar/how-i-found-my-first-paid-bug-250-idor-a-lesson-in-persistence-58c16e0761c6?source=rss------bug_bounty-5",
-    "summary": "IntroductionContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 10 Dec 2026 12:36:20",
-    "score": 7,
-    "uid": "19390e81bd9ad1ec"
-  },
-  {
-    "title": "Hacking with AI: How to prevent your AI from going rogue",
-    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
-    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 19 Nov 2026 00:00:00",
-    "score": 6,
-    "uid": "36cee909776fc3e7"
   }
 ]
