@@ -20,6 +20,16 @@
     "uid": "f377d2f869554766"
   },
   {
+    "title": "Brute Force Attacks: How Weak Login Security Can Put User Accounts at Risk | By Samadhan Shimple",
+    "url": "https://medium.com/bug-bounty-hunting-explained/brute-force-attacks-how-weak-login-security-can-put-user-accounts-at-risk-by-samadhan-shimple-ca2c01444d53?source=rss------bug_bounty-5",
+    "summary": "Non-member Link: https://samadhanshimple.medium.com/ca2c01444d53?sk=25569512831a67b156ea7ccfb6344281Continue reading on Bug Bounty Hunting Explained »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 15:01:04",
+    "score": 12,
+    "uid": "1a2bd25b4e7dae34"
+  },
+  {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
     "url": "https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty_writeup-5",
     "summary": "IntroductionContinue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Sat, 05 Dec 2026 15:32:41",
     "score": 7,
     "uid": "d35dfcb8f72f57b5"
-  },
-  {
-    "title": "Lab #6 SQL injection UNION attack, retrieving multiple values in a single column",
-    "url": "https://m-abdullah-lab.medium.com/lab-6-sql-injection-union-attack-retrieving-multiple-values-in-a-single-column-a0547f77c89d?source=rss------bug_bounty-5",
-    "summary": "Post OverviewContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 05 Dec 2026 14:01:41",
-    "score": 7,
-    "uid": "05ae0406bdfc726b"
   }
 ]
