@@ -1,13 +1,23 @@
 [
   {
-    "title": "From a File Write to Full RCE: A Bug Chain Writeup",
-    "url": "https://zoidsec.medium.com/from-a-file-write-to-full-rce-a-bug-chain-writeup-1977406710e8?source=rss------bug_bounty-5",
-    "summary": "How this one startedContinue reading on Medium »",
+    "title": "How I Earned My First $200 Bug Bounty From a Program Everyone Told Me to Skip",
+    "url": "https://medium.com/@hasanmu/how-i-earned-my-first-200-bug-bounty-from-a-program-everyone-told-me-to-skip-6b07a82cd637?source=rss------bug_bounty-5",
+    "summary": "An LFI, a duplicate SSRF, and a lesson about not being greedy.Continue reading on Medium »",
     "source_id": "medium_bb",
     "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 30 Dec 2026 01:39:02",
-    "score": 14,
-    "uid": "2827b794955a2fb6"
+    "published": "Wed, 30 Dec 2026 15:00:04",
+    "score": 12,
+    "uid": "3199eaf3e1ee1ca9"
+  },
+  {
+    "title": "Rate Limit Bypass & OTP Brute-Force: Mastering Logic Bugs for Bug Bounty",
+    "url": "https://dev.to/techtrainer20/rate-limit-bypass-otp-brute-force-mastering-logic-bugs-for-bug-bounty-453k",
+    "summary": "| :--- | :--- | | X-Forwarded-For | IP Spoofing | பல ரேண்டம் IP-களைப் பயன்படுத்துங்கள் | | Null Payloads | Rate Limit Testing | சர்வர் எப்போது பிளாக் செய்கிறது எனப் பாருங்கள் | | Parameter Pollution | Logic Bypass | otp=1234&otp=5678 என அனுப்பிச் சோதியுங்கள் | | Trailing Spaces | Input Sanitization | 1234 என அனுப்பிச் சோதியுங்கள் | Common Mistakes & Pro Tips IP-based vs Account-based: உங்கள் IP பிளாக் செய்யப்பட்டால், அது வெறும் IP-based blocking. ஆனால் உங்கள் அக்கவுண்ட் லாக் செய்யப்பட்டால் மட்டுமே அது உண்மையான பாதுகாப்பு. இதை வேறுபடுத்திப் பார்க்கக் கற்றுக்கொள்ளுங்கள். Don't Spam: ஒரே நேரத்தில",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 11:04:41",
+    "score": 12,
+    "uid": "f377d2f869554766"
   },
   {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
@@ -328,6 +338,36 @@
     "published": "Wed, 30 Dec 2026 02:19:07",
     "score": 10,
     "uid": "49da85287bd6647d"
+  },
+  {
+    "title": "Brute Force Attacks: How Weak Login Security Can Put User Accounts at Risk | By Samadhan Shimple",
+    "url": "https://samadhanshimple.medium.com/brute-force-attacks-how-weak-login-security-can-put-user-accounts-at-risk-by-samadhan-shimple-ca2c01444d53?source=rss------bug_bounty-5",
+    "summary": "Non-member Link: https://samadhanshimple.medium.com/ca2c01444d53?sk=25569512831a67b156ea7ccfb6344281Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 15:01:04",
+    "score": 10,
+    "uid": "5eeea963553df486"
+  },
+  {
+    "title": "NSPIRES (NASA) - Account Takeover via client-trusted userId in password recovery",
+    "url": "https://infosecwriteups.com/nspires-nasa-account-takeover-via-client-trusted-userid-in-password-recovery-50f9340e42d0?source=rss------bug_bounty-5",
+    "summary": "0x01 - SummaryContinue reading on InfoSec Write-ups »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 11:20:19",
+    "score": 10,
+    "uid": "da593505ef2de4d7"
+  },
+  {
+    "title": "LoginMetadataBleed: Finding a Meteor DDP Data Leak in WeKan (GHSA-fcvq-hfx3-www6)",
+    "url": "https://medium.com/@chammarabid/loginmetadatableed-finding-a-meteor-ddp-data-leak-in-wekan-ghsa-fcvq-hfx3-www6-e9d53d9f0ea1?source=rss------bug_bounty-5",
+    "summary": "When auditing open-source web applications, it is easy to spend all your time fuzzing REST endpoints and miss the real-time layer.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 09:35:49",
+    "score": 10,
+    "uid": "7d77dcc4ee830fc5"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1210,6 +1250,16 @@
     "uid": "f38173cc1b079d6d"
   },
   {
+    "title": "Authentication Bypass Explained: Authentication Bypass via Information Disclosure — PortSwigger Lab…",
+    "url": "https://medium.com/@majid.404.pk/authentication-bypass-explained-authentication-bypass-via-information-disclosure-portswigger-lab-de85dc144ee5?source=rss------bug_bounty-5",
+    "summary": "Platform: PortSwigger Web Security Academy Category: Information Disclosure Difficulty: Apprentice Status: &#x2705; SolvedContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Wed, 30 Dec 2026 15:07:50",
+    "score": 9,
+    "uid": "9042a0ce9386a44f"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1948,55 +1998,5 @@
     "published": "Sat, 05 Dec 2026 14:01:41",
     "score": 7,
     "uid": "05ae0406bdfc726b"
-  },
-  {
-    "title": "IDOR and Broken Access Control: A Complete Guide for Bug Bounty Hunters | By Samadhan Shimple",
-    "url": "https://samadhanshimple.medium.com/idor-and-broken-access-control-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-8e4e7c16cb70?source=rss------bug_bounty-5",
-    "summary": "Learn how IDOR and Broken Access Control vulnerabilities work, how to identify them using Burp Suite, understand their impact, and report&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 06 Dec 2026 02:31:01",
-    "score": 7,
-    "uid": "c7cb4bbefc0d8489"
-  },
-  {
-    "title": "When Notification Preferences Became an Access Control Problem",
-    "url": "https://medium.com/@marwanmedhat0001/when-notification-preferences-became-an-access-control-problem-938f042a7840?source=rss------bug_bounty-5",
-    "summary": "How a seemingly harmless notification feature led to unauthorized access and privilege escalation.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 05 Dec 2026 23:14:25",
-    "score": 7,
-    "uid": "42d3f851464661a3"
-  },
-  {
-    "title": "CSRF is Dead? Only if You Believe the Marketing: Bypassing SameSite in 2026",
-    "url": "https://dev.to/shady_farouk_29a336d2aa9f/csrf-is-dead-only-if-you-believe-the-marketing-bypassing-samesite-in-2026-4g73",
-    "summary": "CSRF is Dead? Only if You Believe the Marketing: Bypassing SameSite in 2026 Published 2026-12-05 | Bug Bounty Series The Quick Takeaway SameSite cookies didn't kill CSRF; they just raised the barrier to entry. If you’re still looking for classic <form> submissions on modern apps, you’re failing—the real money is in finding GET-based state changes, SameSite=None misconfigurations in microservices, and exploiting top-level navigation quirks that \"Lax\" cookies still allow. Why This Still Matters in 2026 I remember back in 2020 when Chrome pushed the \"Lax by default\" update. Half the bug bounty co",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Sat, 05 Dec 2026 22:04:59",
-    "score": 7,
-    "uid": "9f70bafe956d685c"
-  },
-  {
-    "title": "Lab #7 SQL injection UNION attack, querying the database type and version on Oracle",
-    "url": "https://m-abdullah-lab.medium.com/lab-7-sql-injection-union-attack-querying-the-database-type-and-version-on-oracle-ec9388e84223?source=rss------bug_bounty-5",
-    "summary": "Post OverviewContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 06 Dec 2026 15:01:01",
-    "score": 7,
-    "uid": "c4b1301068a81ca4"
-  },
-  {
-    "title": "SQL Injection di Portal Pajak Nganjuk: Saat Satu Kolom NOP Membuka 55.479 Data Wajib Pajak",
-    "url": "https://medium.com/@galangrevolusi35/sql-injection-di-portal-pajak-nganjuk-saat-satu-kolom-nop-membuka-55-479-data-wajib-pajak-3d63875d4b4f?source=rss------bug_bounty-5",
-    "summary": "Penulis: Wisnandra&#xA0;Galang. Target: ebphtb.nganjukkab.go.id & esppt.nganjukkab.go.id (Badan Pendapatan Daerah Kabupaten Nganjuk). Endpoint&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sun, 06 Dec 2026 13:55:50",
-    "score": 7,
-    "uid": "a76bf170948e4fc1"
   }
 ]
