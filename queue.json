@@ -1,15 +1,5 @@
 [
   {
-    "title": "How I Earned My First $200 Bug Bounty From a Program Everyone Told Me to Skip",
-    "url": "https://medium.com/@hasanmu/how-i-earned-my-first-200-bug-bounty-from-a-program-everyone-told-me-to-skip-6b07a82cd637?source=rss------bug_bounty-5",
-    "summary": "An LFI, a duplicate SSRF, and a lesson about not being greedy.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Wed, 30 Dec 2026 15:00:04",
-    "score": 12,
-    "uid": "3199eaf3e1ee1ca9"
-  },
-  {
     "title": "Brute Force Attacks: How Weak Login Security Can Put User Accounts at Risk | By Samadhan Shimple",
     "url": "https://medium.com/bug-bounty-hunting-explained/brute-force-attacks-how-weak-login-security-can-put-user-accounts-at-risk-by-samadhan-shimple-ca2c01444d53?source=rss------bug_bounty-5",
     "summary": "Non-member Link: https://samadhanshimple.medium.com/ca2c01444d53?sk=25569512831a67b156ea7ccfb6344281Continue reading on Bug Bounty Hunting Explained »",
@@ -368,6 +358,16 @@
     "published": "Wed, 30 Dec 2026 09:35:49",
     "score": 10,
     "uid": "7d77dcc4ee830fc5"
+  },
+  {
+    "title": "I changed one word in the address and the admin page opened",
+    "url": "https://bharadwajkasturi.medium.com/i-changed-one-word-in-the-address-and-the-admin-page-opened-96db3cceea53?source=rss------bug_bounty-5",
+    "summary": "Forced browsing: when the menu hides a page but the server still serves itContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 31 Dec 2026 06:29:40",
+    "score": 10,
+    "uid": "3b8ab5718be5aa81"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1260,6 +1260,16 @@
     "uid": "9042a0ce9386a44f"
   },
   {
+    "title": "Starbucks Account Takeover: Shared Session Flaw",
+    "url": "https://masimshahzad.medium.com/starbucks-account-takeover-shared-session-flaw-9d91e5e9f7c9?source=rss------bug_bounty-5",
+    "summary": "A weakness on a separate Singapore website reached customer accounts because two applications trusted the same session credentials.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 31 Dec 2026 04:56:21",
+    "score": 9,
+    "uid": "29b1b8035434302b"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1988,15 +1998,5 @@
     "published": "Sat, 05 Dec 2026 15:32:41",
     "score": 7,
     "uid": "d35dfcb8f72f57b5"
-  },
-  {
-    "title": "Hacking with AI: How to prevent your AI from going rogue",
-    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
-    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
-    "source_id": "intigriti",
-    "source_name": "Intigriti Blog",
-    "published": "Thu, 19 Nov 2026 00:00:00",
-    "score": 6,
-    "uid": "36cee909776fc3e7"
   }
 ]
