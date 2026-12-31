@@ -1,15 +1,5 @@
 [
   {
-    "title": "One Contributor Account, Total Takeover of Another Site: Inside CVE-2026–155229",
-    "url": "https://medium.com/@sujalshihani/one-contributor-account-total-takeover-of-another-site-inside-cve-2026-155229-e69c57d4a58a?source=rss------bug_bounty_writeup-5",
-    "summary": "How a multisite blind spot in a WordPress plugin let a low-privileged user become Administrator of a different site &#x2014; and how I found it.Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Thu, 31 Dec 2026 11:22:55",
-    "score": 15,
-    "uid": "be803c2da0e67324"
-  },
-  {
     "title": "Escalating Stored-XSS to Single-Click Account Takeover | Bug Bounty WriteUp",
     "url": "https://medium.com/@zwet2022/escalating-stored-xss-to-single-click-account-takeover-bug-bounty-writeup-9db76eab05cd?source=rss------bug_bounty_writeup-5",
     "summary": "Continue reading on Medium »",
@@ -418,6 +408,16 @@
     "published": "Thu, 31 Dec 2026 15:13:05",
     "score": 10,
     "uid": "851744a7dd4f2ff3"
+  },
+  {
+    "title": "How to Find Exposed .git Folders, What Attackers Pull from Them and How to Fix It",
+    "url": "https://systemweakness.com/exposed-git-folders-find-and-fix-4dca7718520f?source=rss------bug_bounty-5",
+    "summary": "A deployed .git directory hands out your source code and commit history, and finding one on your own sites takes a single request.Continue reading on System Weakness »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 31 Dec 2026 20:01:02",
+    "score": 10,
+    "uid": "c9b917cb594314c4"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
