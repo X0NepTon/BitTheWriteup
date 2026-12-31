@@ -1,5 +1,25 @@
 [
   {
+    "title": "One Contributor Account, Total Takeover of Another Site: Inside CVE-2026–155229",
+    "url": "https://medium.com/@sujalshihani/one-contributor-account-total-takeover-of-another-site-inside-cve-2026-155229-e69c57d4a58a?source=rss------bug_bounty_writeup-5",
+    "summary": "How a multisite blind spot in a WordPress plugin let a low-privileged user become Administrator of a different site &#x2014; and how I found it.Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Thu, 31 Dec 2026 11:22:55",
+    "score": 15,
+    "uid": "be803c2da0e67324"
+  },
+  {
+    "title": "Escalating Stored-XSS to Single-Click Account Takeover | Bug Bounty WriteUp",
+    "url": "https://medium.com/@zwet2022/escalating-stored-xss-to-single-click-account-takeover-bug-bounty-writeup-9db76eab05cd?source=rss------bug_bounty_writeup-5",
+    "summary": "Continue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Thu, 31 Dec 2026 14:03:17",
+    "score": 13,
+    "uid": "3528f889f6714f42"
+  },
+  {
     "title": "Brute Force Attacks: How Weak Login Security Can Put User Accounts at Risk | By Samadhan Shimple",
     "url": "https://medium.com/bug-bounty-hunting-explained/brute-force-attacks-how-weak-login-security-can-put-user-accounts-at-risk-by-samadhan-shimple-ca2c01444d53?source=rss------bug_bounty-5",
     "summary": "Non-member Link: https://samadhanshimple.medium.com/ca2c01444d53?sk=25569512831a67b156ea7ccfb6344281Continue reading on Bug Bounty Hunting Explained »",
@@ -8,6 +28,26 @@
     "published": "Wed, 30 Dec 2026 15:01:04",
     "score": 12,
     "uid": "1a2bd25b4e7dae34"
+  },
+  {
+    "title": "One-Click Account Takeover Through an OAuth Callback Validation Bypass",
+    "url": "https://medium.com/@redhunter01/one-click-account-takeover-through-an-oauth-callback-validation-bypass-86259f848cf3?source=rss------bug_bounty_writeup-5",
+    "summary": "How inconsistent URL decoding exposed social-login authorization codesContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Thu, 31 Dec 2026 10:49:41",
+    "score": 12,
+    "uid": "2e0d20cada8550dc"
+  },
+  {
+    "title": "What Is SQL Injection? Examples and Prevention (Part 1)",
+    "url": "https://dev.to/penstera/what-is-sql-injection-examples-and-prevention-part-1-pgb",
+    "summary": "SQL injection (SQLi) is a web security vulnerability where attacker-supplied input changes the meaning of a database query. One small coding mistake can put all your user data at risk. This beginner-friendly guide covers how SQL injection works, a real code example and the right way to prevent it. A Simple Analogy Imagine handing a librarian a slip that says “Give me the book called ____”. The librarian follows whatever is written, without thinking. If someone fills the blank with “Python, and the keys to every cupboard”, they get the keys too. SQL injection is the same: data gets treated as a",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Thu, 31 Dec 2026 13:10:04",
+    "score": 12,
+    "uid": "1143fbfe5d205251"
   },
   {
     "title": "Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap",
@@ -368,6 +408,16 @@
     "published": "Thu, 31 Dec 2026 06:29:40",
     "score": 10,
     "uid": "3b8ab5718be5aa81"
+  },
+  {
+    "title": "G0DM0D3 AI: Explore the World of Unrestricted AI for Cybersecurity Research!",
+    "url": "https://medium.com/@pentesterclubpvtltd/g0dm0d3-ai-explore-the-world-of-unrestricted-ai-for-cybersecurity-research-1fc5a5a883d5?source=rss------bug_bounty-5",
+    "summary": "An open-source, multi-model AI experimentation platform bringing together jailbreak research, prompt red teaming, local LLMs, and&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 31 Dec 2026 15:13:05",
+    "score": 10,
+    "uid": "851744a7dd4f2ff3"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1680,6 +1730,16 @@
     "uid": "328a4ad67a57ae12"
   },
   {
+    "title": "How SSRF Actually Reaches Cloud Metadata (And 4 Defenses That Hold)",
+    "url": "https://medium.com/@kreggscode/how-ssrf-actually-reaches-cloud-metadata-and-4-defenses-that-hold-65b4cdb511c5?source=rss------bug_bounty-5",
+    "summary": "Tracing the request path from a webhook URL to IMDSv2, with fixes you can ship in an afternoon.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Thu, 31 Dec 2026 16:45:10",
+    "score": 8,
+    "uid": "7407c95cef38e86a"
+  },
+  {
     "title": "Insecure Direct Object Reference (IDOR) — Unauthorized Product Price Modification",
     "url": "https://medium.com/@mo.muwafak2001/insecure-direct-object-reference-idor-unauthorized-product-price-modification-4a4b3da74aad?source=rss------bug_bounty_writeup-5",
     "summary": "Hello fellow security researchers and bug bounty hunters!Continue reading on Medium »",
@@ -1938,65 +1998,5 @@
     "published": "Mon, 30 Nov 2026 15:59:31",
     "score": 7,
     "uid": "836e92f12837d20f"
-  },
-  {
-    "title": "Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp",
-    "url": "https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty_writeup-5",
-    "summary": "Doing bug bounty can sometimes be a roller coaster. The first vulnerability i got payed for, was 4 weeks after of my starting with bug&#x2026;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Mon, 30 Nov 2026 15:50:04",
-    "score": 7,
-    "uid": "3cec512ee1f35043"
-  },
-  {
-    "title": "20 Vulnerability Chains Every Bug Bounty Hunter Should Understand: Step-by-Step Guide to Real-World…",
-    "url": "https://medium.com/@verylazytech/20-vulnerability-chains-every-bug-bounty-hunter-should-understand-step-by-step-guide-to-real-world-fbdf9f3e81f1?source=rss------bug_bounty-5",
-    "summary": "Ever found a juicy, high-severity bug &#x2014; only to realize it&#x2019;s just the first domino? Most impactful security breaches aren&#x2019;t caused by a&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 04 Dec 2026 09:12:58",
-    "score": 7,
-    "uid": "aaa03ded2721e8cf"
-  },
-  {
-    "title": "How I Escalated to ROLE_ADMIN and Accessed the Internal Admin Panel on a Hackerone Program",
-    "url": "https://medium.com/@sebasvargas2/how-i-escalated-to-role-admin-and-accessed-the-internal-admin-panel-on-a-hackerone-program-5598bef05a09?source=rss------bug_bounty_writeup-5",
-    "summary": "UI-Level Privilege Escalation & Internal Information Disclosure via Cookie and response ManipulationContinue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Sat, 05 Dec 2026 12:31:45",
-    "score": 7,
-    "uid": "ff8cd54b4e53d23c"
-  },
-  {
-    "title": "P2 Broken Access Control Allows Unauthorized Access to Sensitive User Information (IDOR)",
-    "url": "https://medium.com/@akashmotkar001/p2-broken-access-control-allows-unauthorized-access-to-sensitive-user-information-idor-2cd0196cd297?source=rss------bug_bounty_writeup-5",
-    "summary": "Severity: P2 &#x2014; HighContinue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Sat, 05 Dec 2026 06:45:45",
-    "score": 7,
-    "uid": "ff3f66aee8445298"
-  },
-  {
-    "title": "P2 Broken Access Control Allows Unauthorized Access to Sensitive User Information (IDOR)",
-    "url": "https://medium.com/@akashmotkar001/p2-broken-access-control-allows-unauthorized-access-to-sensitive-user-information-idor-2cd0196cd297?source=rss------bug_bounty-5",
-    "summary": "Severity: P2 &#x2014; HighContinue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 05 Dec 2026 06:45:45",
-    "score": 7,
-    "uid": "0001ff8b5ddacfaa"
-  },
-  {
-    "title": "Microsoft Azure API Vulnerability (CVE-2026-139934) Explained",
-    "url": "https://rahulbodha.medium.com/microsoft-azure-api-vulnerability-cve-2026-139934-explained-0389043805c1?source=rss------bug_bounty-5",
-    "summary": "Learn how CVE-2026-139934 exposes API security risks and what ethical hackers and bug bounty hunters can learn from it.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 05 Dec 2026 15:32:41",
-    "score": 7,
-    "uid": "d35dfcb8f72f57b5"
   }
 ]
