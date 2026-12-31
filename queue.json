@@ -10,16 +10,6 @@
     "uid": "3199eaf3e1ee1ca9"
   },
   {
-    "title": "Rate Limit Bypass & OTP Brute-Force: Mastering Logic Bugs for Bug Bounty",
-    "url": "https://dev.to/techtrainer20/rate-limit-bypass-otp-brute-force-mastering-logic-bugs-for-bug-bounty-453k",
-    "summary": "| :--- | :--- | | X-Forwarded-For | IP Spoofing | பல ரேண்டம் IP-களைப் பயன்படுத்துங்கள் | | Null Payloads | Rate Limit Testing | சர்வர் எப்போது பிளாக் செய்கிறது எனப் பாருங்கள் | | Parameter Pollution | Logic Bypass | otp=1234&otp=5678 என அனுப்பிச் சோதியுங்கள் | | Trailing Spaces | Input Sanitization | 1234 என அனுப்பிச் சோதியுங்கள் | Common Mistakes & Pro Tips IP-based vs Account-based: உங்கள் IP பிளாக் செய்யப்பட்டால், அது வெறும் IP-based blocking. ஆனால் உங்கள் அக்கவுண்ட் லாக் செய்யப்பட்டால் மட்டுமே அது உண்மையான பாதுகாப்பு. இதை வேறுபடுத்திப் பார்க்கக் கற்றுக்கொள்ளுங்கள். Don't Spam: ஒரே நேரத்தில",
-    "source_id": "devto",
-    "source_name": "dev.to — Bug Bounty",
-    "published": "Wed, 30 Dec 2026 11:04:41",
-    "score": 12,
-    "uid": "f377d2f869554766"
-  },
-  {
     "title": "Brute Force Attacks: How Weak Login Security Can Put User Accounts at Risk | By Samadhan Shimple",
     "url": "https://medium.com/bug-bounty-hunting-explained/brute-force-attacks-how-weak-login-security-can-put-user-accounts-at-risk-by-samadhan-shimple-ca2c01444d53?source=rss------bug_bounty-5",
     "summary": "Non-member Link: https://samadhanshimple.medium.com/ca2c01444d53?sk=25569512831a67b156ea7ccfb6344281Continue reading on Bug Bounty Hunting Explained »",
@@ -1998,5 +1988,15 @@
     "published": "Sat, 05 Dec 2026 15:32:41",
     "score": 7,
     "uid": "d35dfcb8f72f57b5"
+  },
+  {
+    "title": "Hacking with AI: How to prevent your AI from going rogue",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
+    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 19 Nov 2026 00:00:00",
+    "score": 6,
+    "uid": "36cee909776fc3e7"
   }
 ]
