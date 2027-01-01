@@ -1,15 +1,5 @@
 [
   {
-    "title": "Zomato Authentication Bypass: $2K Partner OTP Flaw",
-    "url": "https://masimshahzad.medium.com/zomato-authentication-bypass-2k-partner-otp-flaw-de02b194fad2?source=rss------bug_bounty-5",
-    "summary": "One unchecked country-code field let a login code for a restaurant partner account reach a second phone number.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 01 Jan 2027 04:51:15",
-    "score": 20,
-    "uid": "be804350d04351a5"
-  },
-  {
     "title": "Yelp Account Takeover: $6K Cookie XSS Chain",
     "url": "https://masimshahzad.medium.com/yelp-account-takeover-6k-cookie-xss-chain-e2afa0837a76?source=rss------bug_bounty-5",
     "summary": "A cookie parsing quirk turned a harmless-looking self-XSS into persistent credential theft on Yelp&#x2019;s business login page.Continue reading on Medium »",
@@ -18,6 +8,16 @@
     "published": "Fri, 01 Jan 2027 04:42:59",
     "score": 14,
     "uid": "25242a686372159d"
+  },
+  {
+    "title": "Mastering IDOR: From One Small Number to Full Account Takeover — 29 Methods Explained",
+    "url": "https://santhosh-adiga-u.medium.com/mastering-idor-from-one-small-number-to-full-account-takeover-29-methods-explained-9ef387ae6949?source=rss------bug_bounty-5",
+    "summary": "In this article, I&#x2019;m going to take you from one small number in a link all the way to a full account takeover. We&#x2019;re going to open the&#x2026;Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 11:08:09",
+    "score": 14,
+    "uid": "eddf2be984d95b42"
   },
   {
     "title": "Escalating Stored-XSS to Single-Click Account Takeover | Bug Bounty WriteUp",
@@ -68,6 +68,16 @@
     "published": "Mon, 28 Dec 2026 23:18:48",
     "score": 11,
     "uid": "306979eb375d0614"
+  },
+  {
+    "title": "Priyanshu Kumar Thakur (gravion-ux) — Delhi NCR Cybersecurity Researcher: 2027 Profile",
+    "url": "https://dev.to/gravionux/priyanshu-kumar-thakur-gravion-ux-delhi-ncr-cybersecurity-researcher-2027-profile-3jnl",
+    "summary": "Namaste, main Priyanshu Kumar Thakur hoon — online gravion-ux, Delhi NCR, India se cybersecurity researcher, bug bounty hunter aur Gravion AI ka builder. Ye post 2027 ki shuruaat par mera verified profile hai — jo numbers yahan hain, woh public pages par check kiye ja sakte hain. Verified numbers (1 January 2027) 20 vendor changelog credits — responsibly disclosed vulnerabilities ke liye, vendors ke apne changelogs me naam ke saath. 9 public vendor reviews — GitHub par vendors ke likhe hue. 274 merged pull requests — inme 138 external repositories me merge hue hain. 69 authored open-source pro",
+    "source_id": "devto",
+    "source_name": "dev.to — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 13:28:22",
+    "score": 11,
+    "uid": "553861a11bdeb3a8"
   },
   {
     "title": "SSRF Filters Bypass Using Redirects",
@@ -448,6 +458,16 @@
     "published": "Fri, 01 Jan 2027 01:01:02",
     "score": 10,
     "uid": "636dab33ca996f9a"
+  },
+  {
+    "title": "AI Will Invent a CVE With a Straight Face. Run This 3-Step Check First.",
+    "url": "https://kd-200.medium.com/ai-will-invent-a-cve-with-a-straight-face-run-this-3-step-check-first-abbce43a5af5?source=rss------bug_bounty-5",
+    "summary": "Source, reproduce, prove: the habit that keeps hallucinations out of your reports.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 14:01:03",
+    "score": 10,
+    "uid": "3965c59400598144"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1978,25 +1998,5 @@
     "published": "Tue, 17 Nov 2026 05:48:03",
     "score": 7,
     "uid": "16ef66e89e8c9cc3"
-  },
-  {
-    "title": "I Ignored a NEXT_PUBLIC_ Token for a Week. Then It Unlocked Blind SQLi and the Whole Database",
-    "url": "https://medium.com/@akash.sundaramoorthi1/i-ignored-a-next-public-token-for-a-week-then-it-unlocked-blind-sqli-and-the-whole-database-6b61f3c1e07d?source=rss------bug_bounty-5",
-    "summary": "Hey everyone!Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 17 Nov 2026 05:48:03",
-    "score": 7,
-    "uid": "83c7dde68e426604"
-  },
-  {
-    "title": "Time-Based Blind SQL Injection: When the Database Talks in Seconds",
-    "url": "https://osintteam.blog/time-based-blind-sql-injection-when-the-database-talks-in-seconds-1fa3c19c899f?source=rss------bug_bounty-5",
-    "summary": "A complete guide to finding, confirming, and extracting data from time-based blind SQL injection &#x2014; with payloads for every database, Burp&#x2026;Continue reading on OSINT Team »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 19 Nov 2026 03:26:09",
-    "score": 7,
-    "uid": "7be4be52e96b2f85"
   }
 ]
