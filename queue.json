@@ -1,5 +1,25 @@
 [
   {
+    "title": "Zomato Authentication Bypass: $2K Partner OTP Flaw",
+    "url": "https://masimshahzad.medium.com/zomato-authentication-bypass-2k-partner-otp-flaw-de02b194fad2?source=rss------bug_bounty-5",
+    "summary": "One unchecked country-code field let a login code for a restaurant partner account reach a second phone number.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 04:51:15",
+    "score": 20,
+    "uid": "be804350d04351a5"
+  },
+  {
+    "title": "Yelp Account Takeover: $6K Cookie XSS Chain",
+    "url": "https://masimshahzad.medium.com/yelp-account-takeover-6k-cookie-xss-chain-e2afa0837a76?source=rss------bug_bounty-5",
+    "summary": "A cookie parsing quirk turned a harmless-looking self-XSS into persistent credential theft on Yelp&#x2019;s business login page.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 04:42:59",
+    "score": 14,
+    "uid": "25242a686372159d"
+  },
+  {
     "title": "Escalating Stored-XSS to Single-Click Account Takeover | Bug Bounty WriteUp",
     "url": "https://medium.com/@zwet2022/escalating-stored-xss-to-single-click-account-takeover-bug-bounty-writeup-9db76eab05cd?source=rss------bug_bounty_writeup-5",
     "summary": "Continue reading on Medium »",
@@ -418,6 +438,16 @@
     "published": "Thu, 31 Dec 2026 20:01:02",
     "score": 10,
     "uid": "c9b917cb594314c4"
+  },
+  {
+    "title": "9 Open-Source Tools to Practise Web, API and Cloud Hacking Legally in 2027",
+    "url": "https://systemweakness.com/practise-hacking-legally-open-source-vulnerable-labs-ddc288c4fc22?source=rss------bug_bounty-5",
+    "summary": "These deliberately vulnerable apps run on your own machine, so you can learn real attack techniques without touching anyone else&#x2019;s systems.Continue reading on System Weakness »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 01:01:02",
+    "score": 10,
+    "uid": "636dab33ca996f9a"
   },
   {
     "title": "Catatan tentang Penetrasi Keamanan Sistem Oracle Identity Manager di U.S.",
@@ -1320,6 +1350,16 @@
     "uid": "29b1b8035434302b"
   },
   {
+    "title": "Semrush OAuth Bypass: Lookalike Domain Token Risk",
+    "url": "https://masimshahzad.medium.com/semrush-oauth-bypass-lookalike-domain-token-risk-379a8ffd6365?source=rss------bug_bounty-5",
+    "summary": "A redirect URI check that treated Unicode lookalike characters as the real domain sent OAuth codes toward a registrable host.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Fri, 01 Jan 2027 04:54:45",
+    "score": 9,
+    "uid": "f68ecb6211a7d208"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1958,45 +1998,5 @@
     "published": "Thu, 19 Nov 2026 03:26:09",
     "score": 7,
     "uid": "7be4be52e96b2f85"
-  },
-  {
-    "title": "Behind the Delay: Discovering Time-Based Blind SQL Injection in a Live Web Application",
-    "url": "https://medium.com/@adarshnair135/behind-the-delay-discovering-time-based-blind-sql-injection-in-a-live-web-application-9dfa72513255?source=rss------bug_bounty-5",
-    "summary": "Not every vulnerability announces itself with a database error, an unexpected response, or a visible change in the application&#x2019;s behavior.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Thu, 19 Nov 2026 12:49:58",
-    "score": 7,
-    "uid": "11074c989742c9a1"
-  },
-  {
-    "title": "How I Find IDOR Vulnerabilities: My Complete Bug Bounty Hunting Methodology",
-    "url": "https://samadhanshimple.medium.com/how-i-find-idor-vulnerabilities-my-complete-bug-bounty-hunting-methodology-8344cbecfde8?source=rss------bug_bounty-5",
-    "summary": "IDOR (Insecure Direct Object Reference) is one of the most interesting vulnerabilities I look for during bug bounty hunting.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 20 Nov 2026 03:01:05",
-    "score": 7,
-    "uid": "9d3a52cf7bff06e6"
-  },
-  {
-    "title": "The $1000 IDOR Hiding Behind a Shared AI Chat",
-    "url": "https://medium.com/@kianoosh.9944/the-1000-idor-hiding-behind-a-shared-ai-chat-158bf4bd0a93?source=rss------bug_bounty-5",
-    "summary": "How a shared conversation exposed a private skill identifier, and an overlooked endpoint turned that identifier into confidential&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Sat, 21 Nov 2026 02:13:41",
-    "score": 7,
-    "uid": "16e6bd3e9ee6c509"
-  },
-  {
-    "title": "How a Dotted Key Led to Privilege Escalation",
-    "url": "https://medium.com/@dhaliaeid/how-a-dotted-key-led-to-privilege-escalation-18d26d5a2ab6?source=rss------bug_bounty_writeup-5",
-    "summary": "&#x628;&#x650;&#x633;&#x652;&#x645;&#x650; &#x627;&#x644;&#x644;&#x651;&#x64E;&#x640;&#x647;&#x650; &#x627;&#x644;&#x631;&#x651;&#x64E;&#x62D;&#x652;&#x645;&#x64E;&#x640;&#x670;&#x646;&#x650; &#x627;&#x644;&#x631;&#x651;&#x64E;&#x62D;&#x650;&#x64A;&#x645;&#x650;Continue reading on Medium »",
-    "source_id": "medium_wu",
-    "source_name": "Medium — Bug Bounty Writeup",
-    "published": "Mon, 30 Nov 2026 15:59:31",
-    "score": 7,
-    "uid": "836e92f12837d20f"
   }
 ]
