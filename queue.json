@@ -1,15 +1,5 @@
 [
   {
-    "title": "Advanced SSRF Detection: Finding the Server-Side Requests Nobody Tested",
-    "url": "https://medium.com/@shadyfarouk1986/advanced-ssrf-detection-finding-the-server-side-requests-nobody-tested-978d95a11df8?source=rss------bug_bounty-5",
-    "summary": "Webhook URLs, PDF generators, link previews and the Referer header. Where server-side request forgery hides in modern apps, and how to&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 01 Jan 2027 15:41:01",
-    "score": 17,
-    "uid": "f62c1cbc2cb5ddf2"
-  },
-  {
     "title": "Yelp Account Takeover: $6K Cookie XSS Chain",
     "url": "https://masimshahzad.medium.com/yelp-account-takeover-6k-cookie-xss-chain-e2afa0837a76?source=rss------bug_bounty-5",
     "summary": "A cookie parsing quirk turned a harmless-looking self-XSS into persistent credential theft on Yelp&#x2019;s business login page.Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Tue, 10 Nov 2026 06:23:08",
     "score": 7,
     "uid": "833eb9319227f5e9"
+  },
+  {
+    "title": "How I Used OpenCode and AI to Solve a Complete Cybersecurity Lab",
+    "url": "https://medium.com/@rahultandale024/how-i-used-opencode-and-ai-to-solve-a-complete-cybersecurity-lab-15705ff3713f?source=rss------bug_bounty-5",
+    "summary": "An agentic AI case study in reconnaissance, reverse engineering, and privilege escalation.Continue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 02 Jan 2027 04:50:31",
+    "score": 7,
+    "uid": "dfd0849b54107ec1"
   }
 ]
