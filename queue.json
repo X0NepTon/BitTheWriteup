@@ -1400,6 +1400,26 @@
     "uid": "f68ecb6211a7d208"
   },
   {
+    "title": "One Click to Full Account Takeover: Exploiting a JavaScript Link Injection in a Collaborative…",
+    "url": "https://medium.com/@redhunter01/one-click-to-full-account-takeover-exploiting-a-javascript-link-injection-in-a-collaborative-b7931584b98d?source=rss------bug_bounty_writeup-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_wu",
+    "source_name": "Medium — Bug Bounty Writeup",
+    "published": "Sat, 02 Jan 2027 01:26:46",
+    "score": 9,
+    "uid": "e8de80d7d61c7bd4"
+  },
+  {
+    "title": "One Click to Full Account Takeover: Exploiting a JavaScript Link Injection in a Collaborative…",
+    "url": "https://medium.com/@redhunter01/one-click-to-full-account-takeover-exploiting-a-javascript-link-injection-in-a-collaborative-b7931584b98d?source=rss------bug_bounty-5",
+    "summary": "IntroductionContinue reading on Medium »",
+    "source_id": "medium_bb",
+    "source_name": "Medium — Bug Bounty",
+    "published": "Sat, 02 Jan 2027 01:26:46",
+    "score": 9,
+    "uid": "9c4cd6c4339827f2"
+  },
+  {
     "title": "Four Server-Side Attacks Every Pentester Should Know: SSRF, SSTI, SSI & XSLT Injection.",
     "url": "https://medium.com/@kheang.sowat32/four-server-side-attacks-every-pentester-should-know-ssrf-ssti-ssi-xslt-injection-9f2106a17cdc?source=rss------bug_bounty-5",
     "summary": "How to spot, confirm, and fix SSRF, SSTI, SSI, and XSLT injection.Continue reading on Medium »",
@@ -1978,25 +1998,5 @@
     "published": "Tue, 10 Nov 2026 06:23:08",
     "score": 7,
     "uid": "833eb9319227f5e9"
-  },
-  {
-    "title": "P3 — Insecure Direct Object Reference (IDOR) in User Profile API",
-    "url": "https://medium.com/@akashmotkar001/p3-insecure-direct-object-reference-idor-in-user-profile-api-fc105aea6765?source=rss------bug_bounty-5",
-    "summary": "Severity: Medium (P3) Vulnerability Type: Broken Object-Level Authorization (BOLA / IDOR) CWE: CWE-639 &#x2014; Authorization Bypass Through&#x2026;Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Tue, 10 Nov 2026 06:23:08",
-    "score": 7,
-    "uid": "6ad6961efb6377d8"
-  },
-  {
-    "title": "From VDP to Bounty: How I Earned $250 by Finding an Open Redirect",
-    "url": "https://levelup.gitconnected.com/from-vdp-to-bounty-how-i-earned-250-by-finding-an-open-redirect-5ce5c996460d?source=rss------bug_bounty-5",
-    "summary": "Discover how you can earn an easy $100 in 5 minutes by discovering this unique bug in Quick & Easy $100 Bug That You Can Find In 5 minutesContinue reading on Level Up Coding »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 13 Nov 2026 17:35:52",
-    "score": 7,
-    "uid": "bdb8e2aa072c541e"
   }
 ]
