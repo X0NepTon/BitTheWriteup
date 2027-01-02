@@ -1,15 +1,5 @@
 [
   {
-    "title": "Yelp Account Takeover: $6K Cookie XSS Chain",
-    "url": "https://masimshahzad.medium.com/yelp-account-takeover-6k-cookie-xss-chain-e2afa0837a76?source=rss------bug_bounty-5",
-    "summary": "A cookie parsing quirk turned a harmless-looking self-XSS into persistent credential theft on Yelp&#x2019;s business login page.Continue reading on Medium »",
-    "source_id": "medium_bb",
-    "source_name": "Medium — Bug Bounty",
-    "published": "Fri, 01 Jan 2027 04:42:59",
-    "score": 14,
-    "uid": "25242a686372159d"
-  },
-  {
     "title": "Mastering IDOR: From One Small Number to Full Account Takeover — 29 Methods Explained",
     "url": "https://santhosh-adiga-u.medium.com/mastering-idor-from-one-small-number-to-full-account-takeover-29-methods-explained-9ef387ae6949?source=rss------bug_bounty-5",
     "summary": "In this article, I&#x2019;m going to take you from one small number in a link all the way to a full account takeover. We&#x2019;re going to open the&#x2026;Continue reading on Medium »",
@@ -1998,5 +1988,15 @@
     "published": "Sat, 02 Jan 2027 04:50:31",
     "score": 7,
     "uid": "dfd0849b54107ec1"
+  },
+  {
+    "title": "Hacking with AI: How to prevent your AI from going rogue",
+    "url": "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue",
+    "summary": "AI has reshaped many industries, including bug bounty. More and more security researchers are deploying AI to perform all sorts of web hacking tasks. From automating reconnaissance to identifying complex vulnerability chains, AI models have become a powerful addition to any researcher’s toolkit. However, as with many things, when used improperly, these models can cause serious damage through intrusive testing. An AI model without sufficient guardrails lacks context around program scope, doesn’t…",
+    "source_id": "intigriti",
+    "source_name": "Intigriti Blog",
+    "published": "Thu, 19 Nov 2026 00:00:00",
+    "score": 6,
+    "uid": "36cee909776fc3e7"
   }
 ]
